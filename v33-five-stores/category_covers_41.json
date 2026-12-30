@@ -1,0 +1,420 @@
+{
+  "generatedAt": "2026-12-29T15:33:56.210Z",
+  "uniqueCoverCount": 41,
+  "stores": [
+    {
+      "storeId": "store_01_hb21",
+      "ns": "hb21",
+      "handle": "pelx",
+      "domain": "https://pelx.shoppaas.com",
+      "brandMain": "霧域加熱所",
+      "categories": [
+        {
+          "cid": 3,
+          "slug": "hb21-cat-1",
+          "name": "IQOS感應主機專區",
+          "count": 3,
+          "code": "HNB-01",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/85636f2d3f314c5ed170534560679004.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/85636f2d3f314c5ed170534560679004.jpg"
+        },
+        {
+          "cid": 4,
+          "slug": "hb21-cat-2",
+          "name": "TEREA感應菸彈專區",
+          "count": 3,
+          "code": "HNB-04",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/277726278d523f56edd381b47511515e.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/277726278d523f56edd381b47511515e.jpg"
+        },
+        {
+          "cid": 5,
+          "slug": "hb21-cat-3",
+          "name": "二回機一彈兩抽專區",
+          "count": 11,
+          "code": "HNB-07",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/29539a8f469836c7a153316d87afee75.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/29539a8f469836c7a153316d87afee75.jpg"
+        },
+        {
+          "cid": 6,
+          "slug": "hb21-cat-4",
+          "name": "Ploom與GLO加熱專區",
+          "count": 4,
+          "code": "HNB-18",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/3354b0154e7fb45629f4cd9901fcded9.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/3354b0154e7fb45629f4cd9901fcded9.jpg"
+        },
+        {
+          "cid": 7,
+          "slug": "hb21-cat-5",
+          "name": "SP2S思博瑞全系",
+          "count": 9,
+          "code": "SP2-04",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615209166.jpg",
+          "relPath": "/uploads/36e589c546477389/1796615209166.jpg"
+        },
+        {
+          "cid": 8,
+          "slug": "hb21-cat-6",
+          "name": "RELX悅刻旗艦專區",
+          "count": 9,
+          "code": "RLX-02",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/f163ed72911430443c8acd7784e2487c.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/f163ed72911430443c8acd7784e2487c.jpg"
+        },
+        {
+          "cid": 9,
+          "slug": "hb21-cat-7",
+          "name": "開放式注油與空倉",
+          "count": 26,
+          "code": "VOO-02",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614959471.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614959471.jpg"
+        },
+        {
+          "cid": 10,
+          "slug": "hb21-cat-8",
+          "name": "大口數差旅拋棄式",
+          "count": 18,
+          "code": "ILI-06",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/6b9cb3a6a4bdc82e/e69f9203ef81f71ec564faa280fd88b6.jpg",
+          "relPath": "/uploads/6b9cb3a6a4bdc82e/e69f9203ef81f71ec564faa280fd88b6.jpg"
+        },
+        {
+          "cid": 11,
+          "slug": "hb21-cat-9",
+          "name": "人氣換彈與30mL丁鹽",
+          "count": 47,
+          "code": "ILI-02",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614942527.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614942527.jpg"
+        }
+      ]
+    },
+    {
+      "storeId": "store_02_rf48",
+      "ns": "rf48",
+      "handle": "dotarguspod",
+      "domain": "https://dotarguspod.shoppaas.com",
+      "brandMain": "芯研注油倉",
+      "categories": [
+        {
+          "cid": 3,
+          "slug": "rf48-cat-1",
+          "name": "Dotmod金屬開放旗艦",
+          "count": 9,
+          "code": "DOT-01",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/ec2228a95eff480798bb4f6852136d66.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/ec2228a95eff480798bb4f6852136d66.jpg"
+        },
+        {
+          "cid": 4,
+          "slug": "rf48-cat-2",
+          "name": "VOOPOO與Uwell注油機",
+          "count": 7,
+          "code": "VOO-01",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614960726.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614960726.jpg"
+        },
+        {
+          "cid": 5,
+          "slug": "rf48-cat-3",
+          "name": "小蠻牛與斯萊克生態",
+          "count": 12,
+          "code": "OXV-01",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/09fab50473d178e532d4e49708ef1191.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/09fab50473d178e532d4e49708ef1191.jpg"
+        },
+        {
+          "cid": 6,
+          "slug": "rf48-cat-4",
+          "name": "原廠替換注油空倉",
+          "count": 10,
+          "code": "SP2-09",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615151633.jpg",
+          "relPath": "/uploads/36e589c546477389/1796615151633.jpg"
+        },
+        {
+          "cid": 7,
+          "slug": "rf48-cat-5",
+          "name": "SP2S思博瑞核心系",
+          "count": 8,
+          "code": "SP2-02",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614954458.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614954458.jpg"
+        },
+        {
+          "cid": 8,
+          "slug": "rf48-cat-6",
+          "name": "30mL精品丁鹽煙油",
+          "count": 27,
+          "code": "ILI-07",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614953485.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614953485.jpg"
+        },
+        {
+          "cid": 9,
+          "slug": "rf48-cat-7",
+          "name": "封閉換彈與通配專區",
+          "count": 36,
+          "code": "RLX-04",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614956339.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614956339.jpg"
+        },
+        {
+          "cid": 10,
+          "slug": "rf48-cat-8",
+          "name": "大口數與魔盒拋棄式",
+          "count": 22,
+          "code": "KIS-05",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614952901.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614952901.jpg"
+        }
+      ]
+    },
+    {
+      "storeId": "store_03_te73",
+      "ns": "te73",
+      "handle": "shaqteaoil",
+      "domain": "https://shaqteaoil.shoppaas.com",
+      "brandMain": "茶韻霧化誌",
+      "categories": [
+        {
+          "cid": 3,
+          "slug": "te73-cat-1",
+          "name": "台灣無糖純茶丁鹽油",
+          "count": 5,
+          "code": "OIL-01",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615144327.jpg",
+          "relPath": "/uploads/36e589c546477389/1796615144327.jpg"
+        },
+        {
+          "cid": 4,
+          "slug": "te73-cat-2",
+          "name": "歐美熟成菸草與精品油",
+          "count": 4,
+          "code": "OIL-06",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/be7947a4cb6af48a0fe6b99018c96626.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/be7947a4cb6af48a0fe6b99018c96626.jpg"
+        },
+        {
+          "cid": 5,
+          "slug": "te73-cat-3",
+          "name": "清爽鮮果與冰感煙油",
+          "count": 17,
+          "code": "RLX-09",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614954614.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614954614.jpg"
+        },
+        {
+          "cid": 6,
+          "slug": "te73-cat-4",
+          "name": "高還原開放注油主機",
+          "count": 20,
+          "code": "DOT-02",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/01475f261b3b218d2196b38b31f4579e.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/01475f261b3b218d2196b38b31f4579e.jpg"
+        },
+        {
+          "cid": 7,
+          "slug": "te73-cat-5",
+          "name": "低積碳原廠注油空倉",
+          "count": 17,
+          "code": "DOT-06",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/d3040cb8e7e064d228ca0998f9e6a1b9.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/d3040cb8e7e064d228ca0998f9e6a1b9.jpg"
+        },
+        {
+          "cid": 8,
+          "slug": "te73-cat-6",
+          "name": "SP2S思博瑞人氣系",
+          "count": 8,
+          "code": "SP2-03",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614953483.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614953483.jpg"
+        },
+        {
+          "cid": 9,
+          "slug": "te73-cat-7",
+          "name": "封閉式茶果換彈專區",
+          "count": 41,
+          "code": "RLX-05",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614954593.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614954593.jpg"
+        },
+        {
+          "cid": 10,
+          "slug": "te73-cat-8",
+          "name": "原廠感應加熱與輕旅",
+          "count": 14,
+          "code": "HNB-02",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/78e66d0354de00f2269a7d8c9b05155e.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/78e66d0354de00f2269a7d8c9b05155e.jpg"
+        }
+      ]
+    },
+    {
+      "storeId": "store_04_cp92",
+      "ns": "cp92",
+      "handle": "ilialanapod",
+      "domain": "https://ilialanapod.shoppaas.com",
+      "brandMain": "潮彈通配站",
+      "categories": [
+        {
+          "cid": 3,
+          "slug": "cp92-cat-1",
+          "name": "SP2S一代與New Max",
+          "count": 9,
+          "code": "SP2-05",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614940106.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614940106.jpg"
+        },
+        {
+          "cid": 4,
+          "slug": "cp92-cat-2",
+          "name": "ILIA哩亞全代通配",
+          "count": 7,
+          "code": "ILI-01",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614944854.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614944854.jpg"
+        },
+        {
+          "cid": 5,
+          "slug": "cp92-cat-3",
+          "name": "LANA拉娜發光系列",
+          "count": 6,
+          "code": "LAN-01",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614943254.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614943254.jpg"
+        },
+        {
+          "cid": 6,
+          "slug": "cp92-cat-4",
+          "name": "KIS5鎧斯一代與五代",
+          "count": 6,
+          "code": "KIS-01",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614955369.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614955369.jpg"
+        },
+        {
+          "cid": 7,
+          "slug": "cp92-cat-5",
+          "name": "MEHA與多代換彈主機",
+          "count": 12,
+          "code": "MEH-01",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614947620.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614947620.jpg"
+        },
+        {
+          "cid": 8,
+          "slug": "cp92-cat-6",
+          "name": "RELX與SPUMY思邦迷",
+          "count": 15,
+          "code": "RLX-03",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/0648c50f39f091787e8a8d96ca6545c4.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/0648c50f39f091787e8a8d96ca6545c4.jpg"
+        },
+        {
+          "cid": 9,
+          "slug": "cp92-cat-7",
+          "name": "大口數與魔盒拋棄式",
+          "count": 19,
+          "code": "TOK-02",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614942747.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614942747.jpg"
+        },
+        {
+          "cid": 10,
+          "slug": "cp92-cat-8",
+          "name": "開放注油煙油與感應菸",
+          "count": 59,
+          "code": "HNB-05",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/a12739c34e14259b3a9639426b9d2db9.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/a12739c34e14259b3a9639426b9d2db9.jpg"
+        }
+      ]
+    },
+    {
+      "storeId": "store_05_pf64",
+      "ns": "pf64",
+      "handle": "geekbarbox",
+      "domain": "https://geekbarbox.shoppaas.com",
+      "brandMain": "續航行旅社",
+      "categories": [
+        {
+          "cid": 3,
+          "slug": "pf64-cat-1",
+          "name": "萬口以上調壓拋棄式",
+          "count": 10,
+          "code": "SP2-08",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/6b9cb3a6a4bdc82e/5e234cac845791e7364c2ccbdb97d972.jpg",
+          "relPath": "/uploads/6b9cb3a6a4bdc82e/5e234cac845791e7364c2ccbdb97d972.jpg"
+        },
+        {
+          "cid": 4,
+          "slug": "pf64-cat-2",
+          "name": "輕巧口袋型拋棄式",
+          "count": 16,
+          "code": "SP2-07",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/6b9cb3a6a4bdc82e/fe83302bea2c2c2cc863703e3b1dec39.jpg",
+          "relPath": "/uploads/6b9cb3a6a4bdc82e/fe83302bea2c2c2cc863703e3b1dec39.jpg"
+        },
+        {
+          "cid": 5,
+          "slug": "pf64-cat-3",
+          "name": "RELX悅刻積木與六代",
+          "count": 5,
+          "code": "RLX-01",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/0365f134002692dda5bf3fd891497867.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/0365f134002692dda5bf3fd891497867.jpg"
+        },
+        {
+          "cid": 6,
+          "slug": "pf64-cat-4",
+          "name": "東京魔盒與帝刻專區",
+          "count": 6,
+          "code": "TOK-01",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614952185.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614952185.jpg"
+        },
+        {
+          "cid": 7,
+          "slug": "pf64-cat-5",
+          "name": "SPUMY思邦迷全系列",
+          "count": 4,
+          "code": "SPM-01",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/f6e39ed6b9161b42b9c59dc25f371ea6.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/f6e39ed6b9161b42b9c59dc25f371ea6.jpg"
+        },
+        {
+          "cid": 8,
+          "slug": "pf64-cat-6",
+          "name": "SP2S思博瑞精選核心",
+          "count": 7,
+          "code": "SP2-01",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614939654.jpg",
+          "relPath": "/uploads/36e589c546477389/1796614939654.jpg"
+        },
+        {
+          "cid": 9,
+          "slug": "pf64-cat-7",
+          "name": "高鐵輕旅加熱菸專區",
+          "count": 16,
+          "code": "HNB-03",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/3552fd54ad751233c7fd5a44e7f712da.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/3552fd54ad751233c7fd5a44e7f712da.jpg"
+        },
+        {
+          "cid": 10,
+          "slug": "pf64-cat-8",
+          "name": "換彈通配與隨行丁鹽",
+          "count": 63,
+          "code": "DOT-03",
+          "imgUrl": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/329180fffe48bd62a65b3825e0c22d6d.jpg",
+          "relPath": "/uploads/f4637d1cfa74c485/329180fffe48bd62a65b3825e0c22d6d.jpg"
+        }
+      ]
+    }
+  ]
+}

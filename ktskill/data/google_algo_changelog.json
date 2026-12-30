@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "1.1",
+  "skillVersion": "KTskill V3.3",
+  "cadenceDays": 15,
+  "timezone": "Asia/Taipei",
+  "lastReviewedAt": "2026-12-28",
+  "nextScheduledCheckHint": "每月 1 日與 16 日 09:00 Asia/Taipei（啟用定時任務後自動執行）",
+  "officialUpdates": [
+    {
+      "id": "google-2026-12-core",
+      "name": "December 2026 Core Update",
+      "type": "core",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-18",
+      "status": "completed",
+      "keyImpact": "電商真實商品詳情頁（PDP）搭配原創圖、具體規格、差異化對比與直答摘要大幅受益（可見度顯著提升）；僅換 Logo／換站名的同質部落格與高度模板化的電商站內商品頁遭到明顯降權。",
+      "ktskillAdaptation": "KTskill V2.1 新增站內 PDP 去重紅線（check_cross_store_dup.mjs --mode intra-pdp，avg <35% / max <48%）、6 大品類差異化 PDP 文案架構與全站 DOM/CSS 命名空間去指紋隔離。"
+    },
+    {
+      "id": "google-2026-12-spam",
+      "name": "December 2026 Spam Update",
+      "type": "spam",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-09",
+      "status": "completed",
+      "keyImpact": "與 12 月核心更新重疊釋出，重點打擊 Scaled Content Abuse（規模化模板生成）、刻意為迎合 AI Overviews 而生硬切塊（artificial chunking）之低質頁面，以及虛假自誇排行軟文。",
+      "ktskillAdaptation": "lint_seo_geo.mjs V2.1 新增自誇排行禁詞扣分、真實體驗與評測方法論（First-E）檢查，並全面禁止以單一店內公版套印 100 筆 PDP。"
+    },
+    {
+      "id": "google-2026-11-core",
+      "name": "November 2026 Core Update",
+      "type": "core",
+      "startDate": "2026-11-10",
+      "endDate": "2026-11-24",
+      "status": "completed",
+      "keyImpact": "強化主題權威與實體一致性（價格、庫存、規格在頁面可見文案與 JSON-LD 必須 100% 一致），並獎勵具備清楚結構與高密度事實參數之原創選購指南。",
+      "ktskillAdaptation": "全站採用單一淨化版事實主庫（data/taiwan_145_facts_db.json），強制價格、原價、變體、JSON-LD、商品卡與比較表 100% 單源同步。"
+    },
+    {
+      "id": "google-2026-09-spam",
+      "name": "September 2026 Spam Update",
+      "type": "spam",
+      "startDate": "2026-09-24",
+      "endDate": "2026-10-08",
+      "status": "completed",
+      "keyImpact": "針對大量複製站群與站點聲譽濫用加強跨站指紋關聯識別。",
+      "ktskillAdaptation": "升級全站 DOM/CSS/Data 屬性命名空間隔離（pre_deploy_gate.mjs 強制擋掉 12 個共享指紋標記），保留 19+81 百品差異、0% 同價撞車與 140/140 圖位零重疊。"
+    },
+    {
+      "id": "google-2026-02-discover-core",
+      "name": "February 2026 Discover Core Update",
+      "type": "discover",
+      "startDate": "2026-02-05",
+      "endDate": "2026-02-27",
+      "status": "completed",
+      "keyImpact": "強調台灣在地關聯性、反標題黨與深度專題權威，要求高品質大圖（og:image / 1024px+）。",
+      "ktskillAdaptation": "強制全站 og:image + twitter:card=summary_large_image、60 組差異化分類頁 SSR Title/Meta、台灣在地評測視角與 1024×1024 第一方實拍圖。"
+    },
+    {
+      "id": "google-2027-01-core-preannounced",
+      "name": "January 2027 Core Update (Pre-announced Freshness Focus)",
+      "type": "core-upcoming",
+      "startDate": "2027-01-01",
+      "endDate": null,
+      "status": "pre-announced",
+      "keyImpact": "Google 罕見提前預告 2027 年 1 月核心更新將聚焦「複雜多條件查詢（longer, more complex queries）的內容鮮度」，獎勵真正更新實測數據與規格之頁面，嚴打僅改日期戳（fake date bumps）卻無實質更新的作弊行為。",
+      "ktskillAdaptation": "KTskill V2.1 規範僅在有實質行情／口味／規格更新時才同步更新 dateModified 與更新摘要；每 15 天自動排程監控更新上線狀況並於真正有變動時產出具體差異修訂建議。"
+    }
+  ],
+  "structuredDataRules2026": {
+    "prioritize": [
+      "OnlineStore (Organization subtype with 128x128 ImageObject logo, alternateName, knowsAbout, areaServed, hasMerchantReturnPolicy)",
+      "Product + ProductGroup (hasVariant / variesBy for multi-flavor & multi-color SKUs)",
+      "Offer + OfferShippingDetails (TW) + MerchantReturnPolicy (TW)",
+      "hasAdultConsideration: https://schema.org/TobaccoNicotineConsideration (Google official property for age-restricted vape/nicotine e-commerce)",
+      "Article + Person author/editor attribution + truthful dateModified (only updated on substantive edits)",
+      "BreadcrumbList + CollectionPage on category pages (verified zero JS scope errors)"
+    ],
+    "geoOnly": [
+      "FAQPage JSON-LD (rich results deprecated for general sites in Search Console, retained strictly paired with visible FAQs for AI Overviews / GEO passage extraction)"
+    ],
+    "retiredAvoid": [
+      "Book Actions",
+      "Course Info",
+      "Claim Review",
+      "Estimated Salary",
+      "Learning Video",
+      "Special Announcement",
+      "Vehicle Listings"
+    ]
+  },
+  "coreWebVitals2026": {
+    "lcpTargetMs": 2000,
+    "lcpGoogleGoodMs": 2500,
+    "clsTarget": 0.05,
+    "clsGoogleGood": 0.1,
+    "inpTargetMs": 200,
+    "inpGoogleGoodMs": 200,
+    "notes": "2026 起 INP（Interaction to Next Paint <= 200ms）全面取代 FID 作為互動性核心指標；頁尾腳本不得在點擊／抽屜切換／搜尋／展開更多時執行阻塞主執行緒之長同步迴圈，並應優先渲染首屏 Hero 以壓低 LCP 至 2,000ms 內。"
+  },
+  "reviewHistory": [
+    {
+      "date": "2026-12-28",
+      "summary": "完成 KTskill V2.0 → V2.1 演算法深度對齊基準審計：補齊 2026 全年 10 次核心／垃圾更新＋2027/1 鮮度更新預告，修復站內 PDP 70.5% 重複度、12 個跨站共享 DOM 指紋、分類頁 fillCatAlts 作用域錯誤與 145 主庫價格／錯字異常。",
+      "reportPath": "algo-reports/2026-12-28_google-algo-adaptation-report.md"
+    },
+    {
+      "date": "2026-12-28 (Test Run)",
+      "summary": "完成每 15 天排程任務首次實跑驗證：二次確認 2026-12 Core (12/2–12/18) 與 Spam (12/8–12/9) 結束後暫無新增官方更新、2027/1 鮮度核心更新維持預告狀態；補入台灣 2026 前 30 SERP 行情（SP2S/RELX 通配、OXVA Xlim Pro 2、VOOPOO Argus G2、鹽博士茶香 30mL、閃紅燈／漏油排障）與現役五站唯讀巡檢結果。",
+      "reportPath": "algo-reports/2026-12-28_google-algo-adaptation-report.md"
+    },
+    {
+      "date": "2026-12-28 (V3.3 Fusion)",
+      "summary": "將《台灣獨立站高規格內容與全站驗收手冊 V3.3 終極標準版》全面融合進 KTskill V3.3（Windows 零依賴版）：新增 2026-W51 八大品牌矩陣、4 套 <3.5KB 互動小工具與標題清洗器、lint_seo_geo --v3 (pdp/blog/category 100 分計分)、Gate 1 站內同品類 <35%／跨品類 <20%／獨立骨架 >=4、Gate 4 V3.3 8 大視覺零殘留檢查、Gate 6 TWNIC RFC-8484 DoH 0% 封鎖檢測與 Gate 7 雙端全頁捲動驗收。",
+      "reportPath": "algo-reports/2026-12-28_google-algo-adaptation-report.md"
+    }
+  ]
+}

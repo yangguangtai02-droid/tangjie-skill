@@ -1,0 +1,1096 @@
+{
+  "generatedAt": "2026-12-28",
+  "totalToHarvest": 82,
+  "note": "全部为 12 仓实库有货、但现有 145 图库中尚缺高清主图的品项（含 21 款加热烟＋36 款新电子烟）；下一步可直接从公开独立站批量采集并规范化为 1024×1024 第一方 CDN（<=203字元）",
+  "items": [
+    {
+      "queueNo": 1,
+      "code": "HNB-01",
+      "brandGroup": "IQOS/TEREA",
+      "cat": "hnb_device",
+      "nameZhTW": "IQOS ILUMA i PRIME 旗艦感應加熱主機",
+      "warehouses": [
+        "倉2"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 4280,
+      "searchQuery": "IQOS ILUMA i PRIME official product image"
+    },
+    {
+      "queueNo": 2,
+      "code": "HNB-02",
+      "brandGroup": "IQOS/TEREA",
+      "cat": "hnb_device",
+      "nameZhTW": "IQOS ILUMA i 標準版感應加熱主機",
+      "warehouses": [
+        "倉2"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 3280,
+      "searchQuery": "IQOS ILUMA i standard kit product image"
+    },
+    {
+      "queueNo": 3,
+      "code": "HNB-03",
+      "brandGroup": "IQOS/TEREA",
+      "cat": "hnb_device",
+      "nameZhTW": "IQOS ILUMA i ONE 一體式加熱主機",
+      "warehouses": [
+        "倉2",
+        "倉9"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 2480,
+      "searchQuery": "IQOS ILUMA i ONE midnight black violet product image"
+    },
+    {
+      "queueNo": 4,
+      "code": "HNB-04",
+      "brandGroup": "IQOS/TEREA",
+      "cat": "hnb_stick",
+      "nameZhTW": "日本版 TEREA 感應加熱煙彈（爆珠／原味／黑冰全系）",
+      "warehouses": [
+        "倉1",
+        "倉2",
+        "倉9"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 2580,
+      "searchQuery": "IQOS TEREA Japan Oasis Pearl Sun Pearl product image"
+    },
+    {
+      "queueNo": 5,
+      "code": "HNB-05",
+      "brandGroup": "IQOS/TEREA",
+      "cat": "hnb_stick",
+      "nameZhTW": "韓國版 TEREA 感應加熱煙彈（強涼爆珠／花果全系）",
+      "warehouses": [
+        "倉1",
+        "倉2",
+        "倉9"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 2350,
+      "searchQuery": "IQOS TEREA Korea Oasis Pearl Black Purple product image"
+    },
+    {
+      "queueNo": 6,
+      "code": "HNB-06",
+      "brandGroup": "IQOS/TEREA",
+      "cat": "hnb_stick",
+      "nameZhTW": "亞洲版 TEREA 感應加熱煙彈（丁香／太陽爆珠）",
+      "warehouses": [
+        "倉1"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 2150,
+      "searchQuery": "IQOS TEREA Asia Sun Pearl clove product image"
+    },
+    {
+      "queueNo": 7,
+      "code": "HNB-07",
+      "brandGroup": "Fasoul二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "Fasoul C2 皮革質感 TEREA 二回機（一彈兩抽）",
+      "warehouses": [
+        "倉2",
+        "倉9"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 2880,
+      "searchQuery": "Fasoul C2 heated tobacco device product image"
+    },
+    {
+      "queueNo": 8,
+      "code": "HNB-08",
+      "brandGroup": "Fasoul二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "Fasoul Q1 Pro 液晶全屏二回機",
+      "warehouses": [
+        "倉2"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 2250,
+      "searchQuery": "Fasoul Q1 Pro device TEREA product image"
+    },
+    {
+      "queueNo": 9,
+      "code": "HNB-09",
+      "brandGroup": "Fasoul二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "Fasoul STELLAR 3D 星空曲面屏二回機",
+      "warehouses": [
+        "倉2",
+        "倉3"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 2380,
+      "searchQuery": "Fasoul Stellar 3D screen device product image"
+    },
+    {
+      "queueNo": 10,
+      "code": "HNB-10",
+      "brandGroup": "Fasoul二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "Fasoul Mate Air（Rejo Mate Air）3D 熱氣流二回機",
+      "warehouses": [
+        "倉2"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 2780,
+      "searchQuery": "Fasoul Mate Air Rejo heated device product image"
+    },
+    {
+      "queueNo": 11,
+      "code": "HNB-11",
+      "brandGroup": "HiTASTE二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "HiTASTE F2 3200mAh 經典二回機",
+      "warehouses": [
+        "倉2",
+        "倉3"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 1980,
+      "searchQuery": "HiTASTE F2 TEREA compatible device product image"
+    },
+    {
+      "queueNo": 12,
+      "code": "HNB-12",
+      "brandGroup": "HiTASTE二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "HiTASTE L1 輕量通勤二回機",
+      "warehouses": [
+        "倉2",
+        "倉3"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 1580,
+      "searchQuery": "HiTASTE L1 TEREA device product image"
+    },
+    {
+      "queueNo": 13,
+      "code": "HNB-13",
+      "brandGroup": "HiTASTE二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "HiTASTE K3 3200mAh 雙模式彩屏二回機",
+      "warehouses": [
+        "倉2"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 2150,
+      "searchQuery": "HiTASTE K3 TEREA device product image"
+    },
+    {
+      "queueNo": 14,
+      "code": "HNB-14",
+      "brandGroup": "HiTASTE二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "HiTASTE E40 Pro 旗艦感應二回機（50支超長續航）",
+      "warehouses": [
+        "倉2",
+        "倉3"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 2280,
+      "searchQuery": "HiTASTE E40 Pro induction device product image"
+    },
+    {
+      "queueNo": 15,
+      "code": "HNB-15",
+      "brandGroup": "HiTASTE二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "HiTASTE F3 升級款二回機",
+      "warehouses": [
+        "倉2"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 2080,
+      "searchQuery": "HiTASTE F3 heated tobacco device product image"
+    },
+    {
+      "queueNo": 16,
+      "code": "HNB-16",
+      "brandGroup": "其他二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "SIXHILLS1 全家通用二回機",
+      "warehouses": [
+        "倉3"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 1680,
+      "searchQuery": "SIXHILLS1 heated tobacco device product image"
+    },
+    {
+      "queueNo": 17,
+      "code": "HNB-17",
+      "brandGroup": "其他二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "IRAVE 二回機（黑色大貨款）",
+      "warehouses": [
+        "倉9"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 1580,
+      "searchQuery": "IRAVE heated tobacco device TEREA product image"
+    },
+    {
+      "queueNo": 18,
+      "code": "HNB-18",
+      "brandGroup": "Ploom/GLO",
+      "cat": "hnb_device",
+      "nameZhTW": "Ploom AURA 第四代藍牙智慧加熱主機",
+      "warehouses": [
+        "倉2"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 2180,
+      "searchQuery": "Ploom AURA device JTI navy black rose gold product image"
+    },
+    {
+      "queueNo": 19,
+      "code": "HNB-19",
+      "brandGroup": "Ploom/GLO",
+      "cat": "hnb_stick",
+      "nameZhTW": "Ploom 七星（MEVIUS）＆ 駱駝（CAMEL）加熱煙彈",
+      "warehouses": [
+        "倉1"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 2480,
+      "searchQuery": "Ploom MEVIUS CAMEL sticks Japan product image"
+    },
+    {
+      "queueNo": 20,
+      "code": "HNB-20",
+      "brandGroup": "Ploom/GLO",
+      "cat": "hnb_stick",
+      "nameZhTW": "EVO 加熱煙彈（Ploom 專用爆珠系列）",
+      "warehouses": [
+        "倉1"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 2550,
+      "searchQuery": "EVO Ploom tobacco sticks banana berry product image"
+    },
+    {
+      "queueNo": 21,
+      "code": "HNB-21",
+      "brandGroup": "Ploom/GLO",
+      "cat": "hnb_device",
+      "nameZhTW": "GLO HYPER PRO ＆ PRO+ 螢幕加熱主機",
+      "warehouses": [
+        "倉2"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 2580,
+      "searchQuery": "GLO HYPER PRO device black blue product image"
+    },
+    {
+      "queueNo": 22,
+      "code": "RLX-01",
+      "brandGroup": "RELX悅刻",
+      "cat": "device",
+      "nameZhTW": "RELX 悅刻 E2 主機（二段調壓）",
+      "warehouses": [
+        "倉6"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 650,
+      "searchQuery": "RELX Essential 2 E2 pod device black grey product image"
+    },
+    {
+      "queueNo": 23,
+      "code": "RLX-02",
+      "brandGroup": "RELX悅刻",
+      "cat": "refillable",
+      "nameZhTW": "RELX PRIME 悅刻開放式煙油主機",
+      "warehouses": [
+        "倉6"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 1150,
+      "searchQuery": "RELX Prime open pod kit matte black blue product image"
+    },
+    {
+      "queueNo": 24,
+      "code": "RLX-03",
+      "brandGroup": "RELX悅刻",
+      "cat": "empty_pod",
+      "nameZhTW": "RELX PRIME 開放式空倉（0.6Ω／0.8Ω）",
+      "warehouses": [
+        "倉6"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 380,
+      "searchQuery": "RELX Prime replacement pod cartridge 0.6 0.8 ohm product image"
+    },
+    {
+      "queueNo": 25,
+      "code": "DOT-01",
+      "brandGroup": "Dotmod",
+      "cat": "refillable",
+      "nameZhTW": "Dotmod DotPod Max Lite 60W 注油主機套裝",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 1680,
+      "searchQuery": "Dotmod DotPod Max Lite kit official product photo"
+    },
+    {
+      "queueNo": 26,
+      "code": "DOT-02",
+      "brandGroup": "Dotmod",
+      "cat": "refillable",
+      "nameZhTW": "Dotmod DotPod Plus 35W 彩屏注油主機套裝",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 1480,
+      "searchQuery": "Dotmod DotPod Plus pod kit official product photo"
+    },
+    {
+      "queueNo": 27,
+      "code": "DOT-03",
+      "brandGroup": "Dotmod",
+      "cat": "refillable",
+      "nameZhTW": "Dotmod DotPod GO 3000mAh 磁吸充電盒套裝",
+      "warehouses": [
+        "倉6"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 1880,
+      "searchQuery": "Dotmod DotPod Go powerbank kit product photo"
+    },
+    {
+      "queueNo": 28,
+      "code": "DOT-04",
+      "brandGroup": "Dotmod",
+      "cat": "refillable",
+      "nameZhTW": "Dotmod DotPod Pro 35W OLED 注油主機",
+      "warehouses": [
+        "倉6"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 1380,
+      "searchQuery": "Dotmod DotPod Pro pod kit official product photo"
+    },
+    {
+      "queueNo": 29,
+      "code": "DOT-05",
+      "brandGroup": "Dotmod",
+      "cat": "refillable",
+      "nameZhTW": "Dotmod DotPod Lite 30W 輕量注油主機",
+      "warehouses": [
+        "倉6"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 1120,
+      "searchQuery": "Dotmod DotPod Lite pod kit gold product photo"
+    },
+    {
+      "queueNo": 30,
+      "code": "DOT-06",
+      "brandGroup": "Dotmod",
+      "cat": "empty_pod",
+      "nameZhTW": "Dotmod DotPod 通用空倉（0.6/0.8/1.0Ω）",
+      "warehouses": [
+        "倉6"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 420,
+      "searchQuery": "Dotmod DotPod replacement pods 0.6 0.8 1.0 ohm product photo"
+    },
+    {
+      "queueNo": 31,
+      "code": "DOT-07",
+      "brandGroup": "Dotmod",
+      "cat": "empty_pod",
+      "nameZhTW": "Dotmod DotPod Plus 空倉（0.4/0.8/1.2Ω 二入）",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 440,
+      "searchQuery": "Dotmod DotPod Plus replacement pods 3ml product photo"
+    },
+    {
+      "queueNo": 32,
+      "code": "DOT-08",
+      "brandGroup": "Dotmod",
+      "cat": "empty_pod",
+      "nameZhTW": "Dotmod DotPod Max 一體成型倉芯（0.4/0.6/1.0Ω 二入）",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 460,
+      "searchQuery": "Dotmod DotPod Max pods 5ml 0.4 0.6 1.0 product photo"
+    },
+    {
+      "queueNo": 33,
+      "code": "KIS-03",
+      "brandGroup": "KIS5鎧斯",
+      "cat": "device",
+      "nameZhTW": "KIS5 鎧斯五代專用主機",
+      "warehouses": [
+        "倉9"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 620,
+      "searchQuery": "KIS5 鎧斯五代主機 台灣 獨立站 商品圖"
+    },
+    {
+      "queueNo": 34,
+      "code": "TOK-03",
+      "brandGroup": "東京魔盒/帝刻",
+      "cat": "disposable",
+      "nameZhTW": "東京魔盒拋棄式（40+ 口味含無涼＆極冰冰沙）",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 420,
+      "searchQuery": "東京魔盒 拋棄式 電子煙 商品圖"
+    },
+    {
+      "queueNo": 35,
+      "code": "TOK-04",
+      "brandGroup": "東京魔盒/帝刻",
+      "cat": "oil",
+      "nameZhTW": "東京魔盒 30mL 丁鹽煙油",
+      "warehouses": [
+        "倉6"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 390,
+      "searchQuery": "東京魔盒 30ml 煙油 商品圖"
+    },
+    {
+      "queueNo": 36,
+      "code": "TOK-05",
+      "brandGroup": "東京魔盒/帝刻",
+      "cat": "pod",
+      "nameZhTW": "TOKYO 東京一代通用煙彈",
+      "warehouses": [
+        "倉6"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 310,
+      "searchQuery": "TOKYO 東京 一代通用煙彈 商品圖"
+    },
+    {
+      "queueNo": 37,
+      "code": "TOK-06",
+      "brandGroup": "東京魔盒/帝刻",
+      "cat": "refillable",
+      "nameZhTW": "TOKYO 東京帝刻開放式煙油主機套裝",
+      "warehouses": [
+        "倉6",
+        "倉11主機"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 780,
+      "searchQuery": "TOKYO 東京帝刻 開放式主機 商品圖"
+    },
+    {
+      "queueNo": 38,
+      "code": "TOK-07",
+      "brandGroup": "東京魔盒/帝刻",
+      "cat": "empty_pod",
+      "nameZhTW": "TOKYO 東京帝刻開放式空倉（0.6Ω／0.8Ω）",
+      "warehouses": [
+        "倉6",
+        "倉11主機"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 340,
+      "searchQuery": "TOKYO 東京帝刻 空倉 0.6 0.8 商品圖"
+    },
+    {
+      "queueNo": 39,
+      "code": "SPM-01",
+      "brandGroup": "SPUMY思邦迷",
+      "cat": "device",
+      "nameZhTW": "SPUMY Relpod 四五六代通用主機",
+      "warehouses": [
+        "倉6"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 580,
+      "searchQuery": "SPUMY Relpod 主機 台灣 商品圖"
+    },
+    {
+      "queueNo": 40,
+      "code": "SPM-02",
+      "brandGroup": "SPUMY思邦迷",
+      "cat": "pod",
+      "nameZhTW": "SPUMY Relpod 四五六代通用煙彈（2.5mL）",
+      "warehouses": [
+        "倉6"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 420,
+      "searchQuery": "SPUMY Relpod 煙彈 四五六代通用 商品圖"
+    },
+    {
+      "queueNo": 41,
+      "code": "SPM-03",
+      "brandGroup": "SPUMY思邦迷",
+      "cat": "disposable",
+      "nameZhTW": "SPUMY 7500口（特規滿二送主機）",
+      "warehouses": [
+        "倉6"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 360,
+      "searchQuery": "SPUMY 7500口 電子煙 商品圖"
+    },
+    {
+      "queueNo": 42,
+      "code": "SPM-04",
+      "brandGroup": "SPUMY思邦迷",
+      "cat": "disposable",
+      "nameZhTW": "SPUMY TR 12000口拋棄式",
+      "warehouses": [
+        "倉6",
+        "倉11其他"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 420,
+      "searchQuery": "SPUMY TR12000 拋棄式 商品圖"
+    },
+    {
+      "queueNo": 43,
+      "code": "SPM-06",
+      "brandGroup": "SPUMY思邦迷",
+      "cat": "oil",
+      "nameZhTW": "SPUMY 系列 40mL 大容量煙油",
+      "warehouses": [
+        "倉6"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 490,
+      "searchQuery": "SPUMY 40ml 煙油 台灣 商品圖"
+    },
+    {
+      "queueNo": 44,
+      "code": "VOO-03",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "refillable",
+      "nameZhTW": "VOOPOO VMATE E 皮革防塵蓋主機",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 1180,
+      "searchQuery": "VOOPOO VMATE E leather pod kit official product photo"
+    },
+    {
+      "queueNo": 45,
+      "code": "VOO-04",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "empty_pod",
+      "nameZhTW": "VOOPOO VMATE 空倉（0.4/0.7/1.0Ω）",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 360,
+      "searchQuery": "VOOPOO VMATE top fill cartridge 0.4 0.7 1.0 product photo"
+    },
+    {
+      "queueNo": 46,
+      "code": "UWL-01",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "refillable",
+      "nameZhTW": "Uwell Caliburn G4 咖哩棒四代注油主機",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 1180,
+      "searchQuery": "Uwell Caliburn G4 pod kit official product photo"
+    },
+    {
+      "queueNo": 47,
+      "code": "UWL-02",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "empty_pod",
+      "nameZhTW": "Uwell Caliburn G3/G4 通用空倉（0.4/0.6/0.9Ω）",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 380,
+      "searchQuery": "Uwell Caliburn G3 G4 GPP replacement pods product photo"
+    },
+    {
+      "queueNo": 48,
+      "code": "UWL-03",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "refillable",
+      "nameZhTW": "Uwell Caliburn Explorer 雙油倉切換主機",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 1150,
+      "searchQuery": "Uwell Caliburn Explorer dual pod kit product photo"
+    },
+    {
+      "queueNo": 49,
+      "code": "UWL-04",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "empty_pod",
+      "nameZhTW": "Uwell Caliburn Explorer 雙空倉（2入）＆ G2 霧化芯（0.8/1.0Ω 4入）",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 380,
+      "searchQuery": "Uwell Caliburn Explorer empty pod G2 coils product photo"
+    },
+    {
+      "queueNo": 50,
+      "code": "ASP-01",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "refillable",
+      "nameZhTW": "Aspire Fluffi 酪梨寶寶 1500mAh 注油主機",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 1080,
+      "searchQuery": "Aspire Fluffi 1500mAh pod kit official product photo"
+    },
+    {
+      "queueNo": 51,
+      "code": "ASP-02",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "empty_pod",
+      "nameZhTW": "Aspire Fluffi 酪梨寶寶空倉（0.6/1.0Ω 2入）",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 320,
+      "searchQuery": "Aspire Fluffi replacement pods 0.6 1.0 product photo"
+    },
+    {
+      "queueNo": 52,
+      "code": "ASP-03",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "refillable",
+      "nameZhTW": "Aspire Minican 4 輕巧注油主機套裝",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 680,
+      "searchQuery": "Aspire Minican 4 pod kit official product photo"
+    },
+    {
+      "queueNo": 53,
+      "code": "ASP-04",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "empty_pod",
+      "nameZhTW": "Aspire Minican 4 空倉（0.8Ω 二入）",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 290,
+      "searchQuery": "Aspire Minican 4 top fill pods 0.8 ohm product photo"
+    },
+    {
+      "queueNo": 54,
+      "code": "GKV-01",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "refillable",
+      "nameZhTW": "GeekVape PEAK 巔峰 20W 注油主機套裝",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 880,
+      "searchQuery": "GeekVape Peak 20W pod kit official product photo"
+    },
+    {
+      "queueNo": 55,
+      "code": "GKV-02",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "empty_pod",
+      "nameZhTW": "GeekVape PEAK 20W 空倉（0.8Ω 二入）",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 320,
+      "searchQuery": "GeekVape Peak replacement pod 4ml 0.8 ohm product photo"
+    },
+    {
+      "queueNo": 56,
+      "code": "OXV-01",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "empty_pod",
+      "nameZhTW": "OXVA 小蠻牛原廠空倉（0.4/0.6/0.8/1.2Ω）",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 360,
+      "searchQuery": "OXVA Xlim V3 top fill replacement pods 0.4 0.6 0.8 1.2 product photo"
+    },
+    {
+      "queueNo": 57,
+      "code": "OXV-02",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "empty_pod",
+      "nameZhTW": "小蠻牛通配空倉（ARMOR / 袋裝三入 / BIA 副廠）",
+      "warehouses": [
+        "倉2",
+        "倉3",
+        "倉8",
+        "倉11主機"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 280,
+      "searchQuery": "ARMOR Xlim compatible pod cartridge product photo"
+    },
+    {
+      "queueNo": 58,
+      "code": "OXV-03",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "refillable",
+      "nameZhTW": "OAX2 ＆ itpod O-Shadow SE 小蠻牛通用主機",
+      "warehouses": [
+        "倉2",
+        "倉11主機"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 620,
+      "searchQuery": "itpod O-Shadow SE OAX2 pod kit product photo"
+    },
+    {
+      "queueNo": 59,
+      "code": "SLX-03",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "empty_pod",
+      "nameZhTW": "斯萊克 Slyeek 二代（0.9/1.2Ω）＆ 三代（0.8/1.2Ω）空倉",
+      "warehouses": [
+        "倉8",
+        "倉11主機"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 340,
+      "searchQuery": "SLYEEK 斯萊克 二代 三代 空倉 商品圖"
+    },
+    {
+      "queueNo": 60,
+      "code": "AIR-02",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "refillable",
+      "nameZhTW": "Airscream AirsPops Pro Lite 氣泡輕量版主機",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 520,
+      "searchQuery": "Airscream AirsPops Pro Lite pod kit product photo"
+    },
+    {
+      "queueNo": 61,
+      "code": "AIR-03",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "empty_pod",
+      "nameZhTW": "Airscream AirsPops Pro 原廠倉 ＆ 1.0Ω 霧化芯",
+      "warehouses": [
+        "倉8",
+        "倉11主機"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 350,
+      "searchQuery": "Airscream AirsPops Pro 1.0 ohm coil pod product photo"
+    },
+    {
+      "queueNo": 62,
+      "code": "EEQ-01",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "refillable",
+      "nameZhTW": "EEQ 開放式注油主機 ＋ EEQ 專用空倉",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 650,
+      "searchQuery": "EEQ 開放式主機 電子煙 商品圖"
+    },
+    {
+      "queueNo": 63,
+      "code": "MIS-01",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "empty_pod",
+      "nameZhTW": "大蠻牛倉（0.8/1.2Ω）＆ A3S 成品彈（0.8Ω）",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 320,
+      "searchQuery": "A3S 0.8 ohm pod cartridge product photo"
+    },
+    {
+      "queueNo": 64,
+      "code": "OTH-02",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "device",
+      "nameZhTW": "DODO 一代通用主機（500支大貨款）",
+      "warehouses": [
+        "倉11其他"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 420,
+      "searchQuery": "DODO 一代通用 電子煙主機 商品圖"
+    },
+    {
+      "queueNo": 65,
+      "code": "OTH-03",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "device",
+      "nameZhTW": "SWAG 皮革一代通用主機",
+      "warehouses": [
+        "倉7"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 580,
+      "searchQuery": "SWAG 皮革 電子煙主機 一代通用 商品圖"
+    },
+    {
+      "queueNo": 66,
+      "code": "OTH-04",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "device",
+      "nameZhTW": "I.G 一代通用主機",
+      "warehouses": [
+        "倉3",
+        "倉9"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 480,
+      "searchQuery": "IG 一代通用 電子煙主機 商品圖"
+    },
+    {
+      "queueNo": 67,
+      "code": "OTH-05",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "device",
+      "nameZhTW": "EVO 鬼滅之刃聯名一代主機",
+      "warehouses": [
+        "倉5"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 560,
+      "searchQuery": "EVO 鬼滅之刃 電子煙主機 商品圖"
+    },
+    {
+      "queueNo": 68,
+      "code": "OTH-08",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "device",
+      "nameZhTW": "UP 一代通用主機",
+      "warehouses": [
+        "倉5"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 450,
+      "searchQuery": "UP 電子煙主機 一代通用 商品圖"
+    },
+    {
+      "queueNo": 69,
+      "code": "OTH-09",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "pod",
+      "nameZhTW": "TNT 一代通用煙彈（19口味全齊）",
+      "warehouses": [
+        "倉11其他"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 290,
+      "searchQuery": "TNT 一代煙彈 糖果 台灣 商品圖"
+    },
+    {
+      "queueNo": 70,
+      "code": "OTH-11",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "pod",
+      "nameZhTW": "廚師煙彈（買二送主機清倉活動組）",
+      "warehouses": [
+        "倉3"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 320,
+      "searchQuery": "廚師 電子煙 換彈 主機 商品圖"
+    },
+    {
+      "queueNo": 71,
+      "code": "DSP-01",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "比亞 BIA 35000口超大口數拋棄式",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 620,
+      "searchQuery": "BIA 比亞 35000口 拋棄式電子煙 商品圖"
+    },
+    {
+      "queueNo": 72,
+      "code": "DSP-03",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "FASHION VAPE 16000口拋棄式",
+      "warehouses": [
+        "倉11其他"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 460,
+      "searchQuery": "FASHION VAPE 16000 puffs disposable product photo"
+    },
+    {
+      "queueNo": 73,
+      "code": "DSP-04",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "MO 魔盒 12000口拋棄式",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 410,
+      "searchQuery": "MO魔盒 12000口 拋棄式 商品圖"
+    },
+    {
+      "queueNo": 74,
+      "code": "DSP-05",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "鯊克 SALT SHAQ 7000口拋棄式",
+      "warehouses": [
+        "倉3"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 360,
+      "searchQuery": "SALT SHAQ 鯊克 7000口 拋棄式 商品圖"
+    },
+    {
+      "queueNo": 75,
+      "code": "DSP-10",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "油侍 6000口拋棄式（日本都道府縣茶果味）",
+      "warehouses": [
+        "倉11其他"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 340,
+      "searchQuery": "日本油侍 6000口 拋棄式 電子煙 商品圖"
+    },
+    {
+      "queueNo": 76,
+      "code": "OIL-06",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "Five Pawns 五子棋 30mL 美國旗艦煙油",
+      "warehouses": [
+        "倉11油"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 680,
+      "searchQuery": "Five Pawns 30ml salt nic e-liquid product photo"
+    },
+    {
+      "queueNo": 77,
+      "code": "OIL-07",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "SANDI MCLIN 米其林 30mL / 35mg 甜點菸草煙油",
+      "warehouses": [
+        "倉8",
+        "倉11油"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 580,
+      "searchQuery": "SANDI MCLIN 米其林 30ml 煙油 商品圖"
+    },
+    {
+      "queueNo": 78,
+      "code": "OIL-08",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "ROYALE PUFF 皇家 40mL 大容量煙油",
+      "warehouses": [
+        "倉6",
+        "倉11油"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 520,
+      "searchQuery": "ROYALE PUFF 皇家 40ml 煙油 商品圖"
+    },
+    {
+      "queueNo": 79,
+      "code": "OIL-09",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "INCA 星冰樂系列 30mL 煙油",
+      "warehouses": [
+        "倉6",
+        "倉11油"
+      ],
+      "hasExcelEmbeddedPhoto": true,
+      "suggestedBasePriceTwd": 520,
+      "searchQuery": "INCA 星冰樂 30ml 煙油 商品圖"
+    },
+    {
+      "queueNo": 80,
+      "code": "OIL-10",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "TNT 35mg 經典純菸草系列 30mL",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 460,
+      "searchQuery": "TNT 35mg 菸草 30ml 煙油 商品圖"
+    },
+    {
+      "queueNo": 81,
+      "code": "OIL-21",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "0mg 調配涼感添加劑（冰角涼劑 30cc ／ 美國犀牛 30cc）",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 320,
+      "searchQuery": "RTVP 冰角涼劑 30ml 0mg 添加劑 商品圖"
+    },
+    {
+      "queueNo": 82,
+      "code": "OIL-22",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "EEQ 系列 30cc / 35mg 純菸草煙油",
+      "warehouses": [
+        "倉8"
+      ],
+      "hasExcelEmbeddedPhoto": false,
+      "suggestedBasePriceTwd": 420,
+      "searchQuery": "EEQ 30ml 35mg 菸草煙油 商品圖"
+    }
+  ]
+}

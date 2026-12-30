@@ -1,0 +1,134 @@
+{
+  "generatedAt": "2026-12-28",
+  "standard": "KTskill V3.3",
+  "scopeFilter": "僅保留純電子煙產品（device / pod / refillable / empty_pod / disposable / oil）；嚴格排除加熱菸、紙菸、檳榔、螺螄粉與鼻吸棒",
+  "sourceMasterDb": "~/.gemini/config/skills/ktskill/data/taiwan_145_facts_db.json",
+  "excludedNonVape": {
+    "heatedTobaccoDevicesAndDualUse": [
+      "IQOS ILUMA i / ONE / PRIME（含 BEYOND / SKYLENS / 美人魚限定色，倉2、倉9）",
+      "PLOOM AURA 主機（倉1、倉2）",
+      "GLO HYPER PRO / HYPER PRO+（倉1、倉2）",
+      "HiTASTE F2 / F3 / L1 / K3 / E40 Pro 二回機（倉2、倉3）",
+      "Fasoul Q1 / Q1 Pro / C2 / Stellar 3D / Mate Air / Rejo Mate Air 二回機（倉2、倉3、倉9）",
+      "SIXHILLS1 全家通用二回機（倉1、倉2、倉3）",
+      "IRAVE 二回機（倉9）"
+    ],
+    "heatedTobaccoSticks": [
+      "日本版 TEREA（條裝／單包，倉1、倉2、倉9）",
+      "韓版 TEREA（條裝／單包，倉1、倉2、倉9）",
+      "亞版 TEREA（倉1）",
+      "PLOOM 七星（倉1、倉2）",
+      "PLOOM 駱駝（倉1）",
+      "EVO 加熱菸彈（倉1、倉2；註：已與倉5『EVO 鬼滅之刃』電子煙主機精準區分）"
+    ],
+    "traditionalCigarettes": [
+      "🇯🇵日本島內紙菸（七星 MEVIUS、黑七星 SevenStars、卡斯特 Caster、和平 Peace，倉1）",
+      "机场免稅紙菸（日機峰、卡斯特、七星、和平鐵盒，倉1）"
+    ],
+    "nonVapeMisc": [
+      "和成天下檳榔（倉2）",
+      "富有天下檳榔（倉9）",
+      "螺螄粉（好歡螺／李子柒，倉3）",
+      "I.G 夏威夷清涼能量鼻吸棒（倉9）"
+    ]
+  },
+  "warehouseLogisticsNotes": [
+    "倉11（倉11主機／倉11油／倉11其他產品）：可同單號合併出貨；週一至週五 14:00 前單隔天進店，週五 13:00 後及週末至週一 14:00 前單週二進店；倉11油標註運費 80。",
+    "倉10（暴脾氣／鹽博士／鯊克買五送一）：標註『出貨 10 天』，前台交期須預留或優先改由倉3／倉8現貨出貨。",
+    "倉3：廚師煙彈（買二送主機）屬清倉促銷品；鯊克油／Yoko(ILIA)油標註買五送一。",
+    "倉8：鯊克尼 40mg 部分熱門口味標註限購（2–5 瓶），且標明可用同口味『鯊蒂 40mg』替代；部分主機屬倉芯分離（如 Airscream、Caliburn Explorer）。"
+  ],
+  "dbComparisonSummary": {
+    "masterDbTotal": 145,
+    "matchedInWarehouseLines": 92,
+    "dbOnlyOrOutOfStockLines": 45,
+    "missingNewVapeProductLines": 56,
+    "missingByV33Category": {
+      "device": 11,
+      "pod": 5,
+      "refillable": 15,
+      "empty_pod": 14,
+      "disposable": 11,
+      "oil": 11
+    }
+  },
+  "dbOnlyOrWatchlistWarning": [
+    { "sids": [16, 17, 25, 32, 34, 88, 89, 96], "group": "SP2S 舊庫無倉位款（MAX 主機/專彈、Alpha、天王星主機/空倉、SP2S 煙油、5000口、GEM 9000口）", "action": "本批 12 倉無庫存紀錄；建站前須確認是否由既有備援倉供貨，否則改用倉庫有貨之 SP2S 鈦主機/國際版/Pro/聖誕款/一代彈/7000口/12000口" },
+    { "sids": [2, 8, 21, 35, 57, 83, 84, 74, 75, 29, 5, 94], "group": "145 庫有對應但倉庫全色/全味『待補貨或 0』", "action": "RELX 六代主機(倉6待補)、OXVA Xlim SQ Pro 2(倉11暫0)、ILIA 布紋(待補)、LUCKIN(0)、Fog Trap/Marbo 9000/Geek Bar 15000/LANA PIX 20000(待補) — 上架前須先核對補貨時間" },
+    { "sids": [51, 60, 77, 78, 90, 95], "group": "舊世代開放主機（Lana Jet Max、Uwell GK3/Crown D、Voopoo Vmate Pro 2、VAPTIO Avocado Baby）", "action": "倉庫已全面換代為 Uwell G4 / Explorer、VOOPOO VMATE E、Aspire Fluffi 1500mAh、Dotmod 全系、GeekVape PEAK、Aspire Minican 4，建議升級替換" },
+    { "sids": [55, 64, 71, 118, 119, 123, 125, 127, 130, 131, 132, 135, 138, 145], "group": "無倉位之冷門煙油／舊拋棄式（莫蘭迪、假日鹽、獨角獸、冰凍實驗、DER、WDG、MEEL、DIS、DIYA/LANA/MEHA 煙油、滿天星）", "action": "建議下線或降為預購，改以倉6/8/11大量現貨的 Five Pawns 五子棋、ROYALE PUFF 40ml、MCLIN 米其林、TNT 菸草、鯊蒂、東京魔盒油取代" }
+  ],
+  "missingNewVapeProducts": [
+    { "id": "NEW-DEV-01", "v33Cat": "device", "priority": "P0", "name": "KIS5 鎧斯五代專用主機", "warehouses": ["倉9"], "liveStock": "大量現貨（9色合計 300+ 支）", "verifiedSpecs": ["專利磁吸防漏接口", "對應 KIS5 五代 2.8mL 煙彈", "限用 5V/1A 慢充"], "antiMismatch": "屬五代專用槽口，與一代通用彈（SP2S/LANA/KIS5一代）互不相容", "suggestedBasePriceTwd": 620, "reason": "145主庫已有五代煙彈(SID 022)卻缺主機，必補閉環！" },
+    { "id": "NEW-DEV-02", "v33Cat": "device", "priority": "P0", "name": "RELX 悅刻 E2 主機（二段調壓）", "warehouses": ["倉6"], "liveStock": "現貨（黑／灰有貨）", "verifiedSpecs": ["380mAh 內建電池", "二段功率切換（約 10W）", "相容 RELX 4/5/6 代 2.0mL 煙彈", "限用 5V/1A 慢充"], "antiMismatch": "屬輕量二段調壓款，與六代 Infinity 2 三段調壓定位區隔；不支援一代槽口", "suggestedBasePriceTwd": 650, "reason": "倉6六代主機缺貨時最強悅刻官方現貨替代主力！" },
+    { "id": "NEW-DEV-03", "v33Cat": "device", "priority": "P0", "name": "SPUMY Relpod 換彈主機", "warehouses": ["倉6"], "liveStock": "現貨（5色全有貨）", "verifiedSpecs": ["四五六代通用磁吸槽口", "配對 SPUMY 2.5mL 陶瓷芯煙彈", "限用 5V/1A 慢充"], "antiMismatch": "屬四五六代通用規格，不可強插一代通用彈", "suggestedBasePriceTwd": 580, "reason": "與倉6現貨 SPUMY Relpod 煙彈成套銷售" },
+    { "id": "NEW-DEV-04", "v33Cat": "device", "priority": "P0", "name": "冰熊 ZGAR 卡帶主機（搭配15000口卡帶）", "warehouses": ["倉6"], "liveStock": "現貨（藍/綠/黃/紅 4色全有貨）", "verifiedSpecs": ["磁吸卡帶換彈系統", "對應冰熊卡帶 15000 口大倉彈", "限用 5V/1A 慢充"], "antiMismatch": "屬卡帶專用拼接系統，非傳統一代小煙彈接口", "suggestedBasePriceTwd": 420, "reason": "高流量拼裝換彈系統，10口味卡帶全有貨" },
+    { "id": "NEW-DEV-05", "v33Cat": "device", "priority": "P1", "name": "SWAG 皮革質感一代通用主機", "warehouses": ["倉7"], "liveStock": "現貨（6色全有貨）", "verifiedSpecs": ["皮革包覆機身", "一代通用磁吸槽口", "限用 5V/1A 慢充"], "antiMismatch": "對應一代通用彈，不可插五六代專彈", "suggestedBasePriceTwd": 580, "reason": "高顏值皮革款全色現貨" },
+    { "id": "NEW-DEV-06", "v33Cat": "device", "priority": "P1", "name": "I.G 一代通用主機", "warehouses": ["倉3", "倉9"], "liveStock": "現貨（6色合計 85 支）", "verifiedSpecs": ["一代通用槽口", "輕量便攜鋁合金機身", "限用 5V/1A 慢充"], "antiMismatch": "僅支援一代通用彈", "suggestedBasePriceTwd": 480, "reason": "雙倉穩定供貨之高 CP 一代備機" },
+    { "id": "NEW-DEV-07", "v33Cat": "device", "priority": "P1", "name": "EVO 鬼滅之刃聯名一代主機", "warehouses": ["倉5"], "liveStock": "現貨（7色全有貨）", "verifiedSpecs": ["動漫聯名外觀（善逸/炭治郎/禰豆子/伊之助）", "一代通用槽口", "限用 5V/1A 慢充"], "antiMismatch": "屬電子煙一代換彈主機，與 EVO 加熱菸彈完全無關", "suggestedBasePriceTwd": 560, "reason": "差異化動漫禮品款，與 NINGA 形成聯名專區" },
+    { "id": "NEW-DEV-08", "v33Cat": "device", "priority": "P1", "name": "DODO 一代通用主機", "warehouses": ["倉11其他"], "liveStock": "超大量現貨（5色各100＝500支）", "verifiedSpecs": ["一代通用磁吸接口", "多色入門機身", "限用 5V/1A 慢充"], "antiMismatch": "一代通用介面，不支援五代專彈", "suggestedBasePriceTwd": 420, "reason": "倉11可同單號合併出貨之 500 支超大庫存入門機" },
+    { "id": "NEW-DEV-09", "v33Cat": "device", "priority": "P2", "name": "UP 一代通用主機", "warehouses": ["倉5"], "liveStock": "現貨（4色有貨）", "verifiedSpecs": ["一代通用槽口", "單獨出庫", "限用 5V/1A 慢充"], "antiMismatch": "倉5單獨出庫款，下單配送需留意分倉", "suggestedBasePriceTwd": 450, "reason": "平價備用機型" },
+    { "id": "NEW-DEV-10", "v33Cat": "device", "priority": "P2", "name": "LANA 15000口換彈主機（單主機）", "warehouses": ["倉7"], "liveStock": "現貨（灰/藍/綠有貨；彈暫待補）", "verifiedSpecs": ["對應 LANA 15000 口大倉換彈系統", "限用 5V/1A 慢充"], "antiMismatch": "須搭配 LANA 15000 專彈，與一代通用彈不相容", "suggestedBasePriceTwd": 380, "reason": "可與 SID 143 聯動補齊單主機SKU" },
+    { "id": "NEW-DEV-11", "v33Cat": "device", "priority": "P2", "name": "Lyze 萊茲主機（東京魔盒通用）", "warehouses": ["倉2"], "liveStock": "暫待補貨", "verifiedSpecs": ["相容東京魔盒系統"], "antiMismatch": "待補貨確認後再上架", "suggestedBasePriceTwd": 450, "reason": "暫列觀察池" },
+
+    { "id": "NEW-POD-01", "v33Cat": "pod", "priority": "P0", "name": "TNT 一代通用煙彈（3顆裝）", "warehouses": ["倉9", "倉11其他"], "liveStock": "大量現貨（倉11 19口味全有貨）", "verifiedSpecs": ["一代通用槽口", "多款茶果與涼感口味", "陶瓷霧化芯"], "antiMismatch": "對應一代主機，不適用五六代主機", "suggestedBasePriceTwd": 290, "reason": "倉11 19味全有貨，可同單出貨" },
+    { "id": "NEW-POD-02", "v33Cat": "pod", "priority": "P0", "name": "SPUMY Relpod 四五六代通用煙彈", "warehouses": ["倉6"], "liveStock": "現貨（8口味有貨）", "verifiedSpecs": ["2.5mL 高密度陶瓷芯", "四五六代通用（相容 RELX 4/5/6代與 SPUMY 主機）", "3% 丁鹽"], "antiMismatch": "四五六代槽口，不可插一代通用主機", "suggestedBasePriceTwd": 420, "reason": "解決 RELX 六代彈缺味時的最佳四五六代通配替代！" },
+    { "id": "NEW-POD-03", "v33Cat": "pod", "priority": "P0", "name": "TOKYO 東京一代通用煙彈", "warehouses": ["倉6"], "liveStock": "現貨（9口味全有貨）", "verifiedSpecs": ["一代標準槽口", "9款經典果茶菸草口味"], "antiMismatch": "屬一代標準煙彈，請勿與『東京魔盒』專用彈混淆", "suggestedBasePriceTwd": 310, "reason": "高辨識度一代現貨彈" },
+    { "id": "NEW-POD-04", "v33Cat": "pod", "priority": "P1", "name": "廚師煙彈（買二送主機清倉版）", "warehouses": ["倉3"], "liveStock": "大量清倉現貨（9口味＋4色主機數百件）", "verifiedSpecs": ["專用換彈系統", "附清倉贈主機方案"], "antiMismatch": "屬清倉引流專區，須確認專屬槽口不與一代混插", "suggestedBasePriceTwd": 320, "reason": "適合做 L1 預算站高轉換引流品" },
+    { "id": "NEW-POD-05", "v33Cat": "pod", "priority": "P2", "name": "DIYA 叮啞一代煙彈", "warehouses": ["倉9"], "liveStock": "暫缺貨觀察", "verifiedSpecs": ["一代通用槽口"], "antiMismatch": "待倉9補貨後上架", "suggestedBasePriceTwd": 300, "reason": "可與 SID 113 叮啞主機成套" },
+
+    { "id": "NEW-REF-01", "v33Cat": "refillable", "priority": "P0", "name": "Dotmod DotPod Max Lite 注油主機套裝", "warehouses": ["倉11主機"], "liveStock": "現貨（6色全有貨＋0.4/0.6/1.0Ω一體芯有貨）", "verifiedSpecs": ["2100mAh 超大電池", "5–60W 可調功率", "5.0mL 大容量油倉", "支援 0.4/0.6/1.0Ω 一體倉", "限用 5V/1A 慢充"], "antiMismatch": "使用 DotPod Max 專屬倉芯，與小機身 DotPod 2mL 倉互不相容", "suggestedBasePriceTwd": 1680, "reason": "美系精品旗艦大電量主機，毛利與品牌權威極高！" },
+    { "id": "NEW-REF-02", "v33Cat": "refillable", "priority": "P0", "name": "Dotmod DotPod Plus 注油主機套裝", "warehouses": ["倉11主機"], "liveStock": "現貨（4色有貨＋0.4/0.8/1.2Ω空倉有貨）", "verifiedSpecs": ["1500mAh 電池", "最高 35W 彩屏輸出", "3.0mL 五層防漏倉", "支援 0.4/0.8/1.2Ω", "限用 5V/1A 慢充"], "antiMismatch": "須配對 DotPod Plus 3.0mL 專屬空倉", "suggestedBasePriceTwd": 1480, "reason": "2026 美系精品主力機，倉11主機＋空倉齊全" },
+    { "id": "NEW-REF-03", "v33Cat": "refillable", "priority": "P0", "name": "Dotmod DotPod GO 磁吸充電盒套裝", "warehouses": ["倉6"], "liveStock": "現貨（5色全有貨＋0.6/0.8/1.0Ω倉有貨）", "verifiedSpecs": ["主機 650mAh ＋ 磁吸行動電源盒 2350mAh（合計 3000mAh）", "16–22W 自動匹配", "2.0mL DotPod 通用倉", "限用 5V/1A 慢充"], "antiMismatch": "與 DotPod Pro/Lite 共用 2.0mL 空倉，不可混用 Max/Plus 倉", "suggestedBasePriceTwd": 1880, "reason": "3000mAh 充電盒超強差異化亮點，絕佳 4,700 字旗艦評測題材！" },
+    { "id": "NEW-REF-04", "v33Cat": "refillable", "priority": "P0", "name": "Dotmod DotPod Pro ＆ DotPod Lite 注油主機", "warehouses": ["倉6"], "liveStock": "現貨（Pro 3色 / Lite 2色有貨）", "verifiedSpecs": ["1000mAh 電池", "Pro：5–35W OLED 屏／Lite：30W 無鍵輕量", "共用 2.0mL 側注倉（0.6/0.8/1.0Ω）", "限用 5V/1A 慢充"], "antiMismatch": "共用 DotPod 2.0mL 通用倉", "suggestedBasePriceTwd": 1250, "reason": "補齊美系 Dotmod 全價格帶階梯" },
+    { "id": "NEW-REF-05", "v33Cat": "refillable", "priority": "P0", "name": "Uwell Caliburn G4 咖哩棒四代注油主機", "warehouses": ["倉8"], "liveStock": "現貨（紋金有貨＋G3/G4 0.4/0.6/0.9Ω 通用倉全有貨）", "verifiedSpecs": ["1300mAh 大電量", "最高 35W", "向下相容 G3/GPP 頂注空倉（0.4/0.6/0.9Ω）", "Pro-FOCS 茶果還原", "限用 5V/1A 慢充"], "antiMismatch": "可通用 G3 空倉，不可與舊版 G2 換芯倉混用", "suggestedBasePriceTwd": 1180, "reason": "V3.3 2026-W51 品牌矩陣重點新款！" },
+    { "id": "NEW-REF-06", "v33Cat": "refillable", "priority": "P0", "name": "Uwell Caliburn Explorer 雙油倉切換主機", "warehouses": ["倉8"], "liveStock": "現貨（3色＋專用雙倉＋G2 0.8/1.0Ω 芯全有貨）", "verifiedSpecs": ["1000mAh 電池", "最高 32W", "獨家雙獨立油倉一鍵切換／混抽雙口味", "相容 Caliburn G/G2 霧化芯（0.8/1.0Ω）", "限用 5V/1A 慢充"], "antiMismatch": "採倉芯分離雙倉設計，需使用 G/G2 霧化芯而非 G3 一體倉", "suggestedBasePriceTwd": 1150, "reason": "雙油倉獨創機構，超強 SEO/GEO 差異化單品！" },
+    { "id": "NEW-REF-07", "v33Cat": "refillable", "priority": "P0", "name": "Aspire Fluffi 酪梨寶寶 1500mAh 注油主機", "warehouses": ["倉8"], "liveStock": "現貨（5色＋0.6/1.0Ω 空倉全有貨）", "verifiedSpecs": ["1500mAh 大續航電池", "5–20W 螢幕可調功率", "可拆防護蓋＋3.5mL 側視油窗", "0.6Ω / 1.0Ω 網狀芯一體倉", "限用 5V/1A 慢充"], "antiMismatch": "請勿與舊庫 VAPTIO Avocado Baby 混淆（倉庫現貨為 Aspire Fluffi 1500mAh）", "suggestedBasePriceTwd": 1080, "reason": "修正舊庫機型偏差，主機＋空倉雙現貨" },
+    { "id": "NEW-REF-08", "v33Cat": "refillable", "priority": "P0", "name": "VOOPOO VMATE E 皮革防塵蓋注油主機", "warehouses": ["倉8"], "liveStock": "超齊全現貨（10色＋0.4/0.7/1.0Ω空倉全有貨）", "verifiedSpecs": ["1200mAh 電池", "最高 20W", "3.0mL 頂／側注空倉（0.4/0.7/1.0Ω）", "5A 抗菌防塵蓋＋皮革機身", "限用 5V/1A 慢充"], "antiMismatch": "使用 VMATE 系列空倉，與 ARGUS 系列空倉互不相容", "suggestedBasePriceTwd": 1180, "reason": "10 色全現貨＋全阻值空倉齊備，取代缺貨之 Vmate Pro 2" },
+    { "id": "NEW-REF-09", "v33Cat": "refillable", "priority": "P0", "name": "RELX PRIME 悅刻開放式注油主機", "warehouses": ["倉6"], "liveStock": "現貨（啞黑/灰藍＋0.6/0.8Ω 空倉全有貨）", "verifiedSpecs": ["1000mAh 電池", "最高 35W 可調功率", "2.0–3.0mL Dual Mesh 雙網格開放空倉（0.6/0.8Ω）", "限用 5V/1A 慢充"], "antiMismatch": "屬悅刻開放注油生態，與封閉式 4/5/6 代煙彈互不相容", "suggestedBasePriceTwd": 1150, "reason": "悅刻品牌高流量轉注油省錢首選！" },
+    { "id": "NEW-REF-10", "v33Cat": "refillable", "priority": "P0", "name": "GeekVape PEAK 巔峰 20W 注油主機套裝", "warehouses": ["倉11主機"], "liveStock": "現貨（5色全有貨＋0.8Ω空倉有貨）", "verifiedSpecs": ["1300mAh 電池", "15–20W 三段調壓", "4.0mL 超大油倉", "0.8Ω 網狀芯一體倉", "限用 5V/1A 慢充"], "antiMismatch": "使用 PEAK 4mL 專屬頂注空倉", "suggestedBasePriceTwd": 880, "reason": "4mL 大倉＋1300mAh 高 CP 入門注油機" },
+    { "id": "NEW-REF-11", "v33Cat": "refillable", "priority": "P0", "name": "Aspire Minican 4 輕巧注油主機套裝", "warehouses": ["倉11主機"], "liveStock": "現貨（8色全有貨＋0.8Ω空倉有貨）", "verifiedSpecs": ["700mAh 電池", "3段恆壓輸出", "3.0mL 頂注 0.8Ω 網狀芯（全系 Minican 倉通用）", "限用 5V/1A 慢充"], "antiMismatch": "相容全 Minican 系列空倉（最高 1.2Ω）", "suggestedBasePriceTwd": 680, "reason": "8 色齊備之入門高 CP 開放小煙" },
+    { "id": "NEW-REF-12", "v33Cat": "refillable", "priority": "P0", "name": "TOKYO 東京帝刻開放式煙油主機", "warehouses": ["倉6", "倉11主機"], "liveStock": "雙倉現貨（5色＋0.6/0.8Ω空倉全有貨）", "verifiedSpecs": ["開放式可注油系統", "對應 0.6Ω / 0.8Ω 專屬空倉", "限用 5V/1A 慢充"], "antiMismatch": "屬開放注油主機，不可插東京魔盒預注煙彈", "suggestedBasePriceTwd": 780, "reason": "雙倉現貨＋空倉齊備" },
+    { "id": "NEW-REF-13", "v33Cat": "refillable", "priority": "P1", "name": "Airscream AirsPops Pro Lite 氣泡輕量版主機", "warehouses": ["倉8"], "liveStock": "現貨（5色全有貨＋1.0Ω氣泡芯有貨）", "verifiedSpecs": ["700mAh 電池", "3.7V 恆壓輸出", "2.0mL 倉芯分離（1.0Ω 成品芯）", "限用 5V/1A 慢充"], "antiMismatch": "採倉芯分離設計，日常主要更換 1.0Ω 霧化芯", "suggestedBasePriceTwd": 520, "reason": "平價換芯小煙，搭 313 數字油絕配" },
+    { "id": "NEW-REF-14", "v33Cat": "refillable", "priority": "P1", "name": "小蠻牛通用平替主機（OAX2 單主機／itpod O-Shadow SE／BIA／MO BOSS）", "warehouses": ["倉2", "倉8", "倉11主機"], "liveStock": "大量現貨（倉2 OAX2 6色共90支、倉11 itpod 現貨）", "verifiedSpecs": ["100% 相容 OXVA Xlim V2/V3 與 ARMOR 0.4–1.2Ω 空倉", "限用 5V/1A 慢充"], "antiMismatch": "須誠實標註為『小蠻牛通配主機』而非 OXVA 原廠主機，杜絕虛標", "suggestedBasePriceTwd": 620, "reason": "OXVA 原廠機暫缺時直接承接小蠻牛搜尋流量！" },
+    { "id": "NEW-REF-15", "v33Cat": "refillable", "priority": "P2", "name": "EEQ 開放式注油主機", "warehouses": ["倉8"], "liveStock": "現貨（4色＋EEQ倉有貨）", "verifiedSpecs": ["輕巧注油系統", "專用 EEQ 空倉", "限用 5V/1A 慢充"], "antiMismatch": "搭配 EEQ 專屬空倉與 EEQ 菸草油", "suggestedBasePriceTwd": 650, "reason": "倉8完整生態鏈補充" },
+
+    { "id": "NEW-EMP-01", "v33Cat": "empty_pod", "priority": "P0", "name": "OXVA 小蠻牛原廠空倉（0.4/0.6/0.8/1.2Ω）", "warehouses": ["倉11主機"], "liveStock": "全阻值現貨", "verifiedSpecs": ["OXVA 原廠頂注防漏倉", "0.4/0.6/0.8/1.2Ω 全阻值", "首次注油八分滿靜置 10 分鐘"], "antiMismatch": "適用 Xlim Pro / Pro 2 / SQ Pro / SQ Pro 2 及通配機", "suggestedBasePriceTwd": 360, "reason": "台灣注油小煙第一搜尋復購耗材！" },
+    { "id": "NEW-EMP-02", "v33Cat": "empty_pod", "priority": "P0", "name": "小蠻牛通用空倉（ARMOR / 袋裝三入 / BIA 副廠）", "warehouses": ["倉2", "倉3", "倉8", "倉11主機"], "liveStock": "四倉海量現貨（0.4/0.6/0.8/1.2Ω）", "verifiedSpecs": ["相容 OXVA Xlim 全系列", "高 CP 副廠／袋裝三入選項"], "antiMismatch": "誠實標註副廠通配屬性與建議瓦數上限", "suggestedBasePriceTwd": 280, "reason": "四倉海量現貨、L1 省錢站核心復購品" },
+    { "id": "NEW-EMP-03", "v33Cat": "empty_pod", "priority": "P0", "name": "Uwell Caliburn G3/G4 通用空倉（0.4/0.6/0.9Ω）", "warehouses": ["倉8"], "liveStock": "全阻值現貨", "verifiedSpecs": ["Pro-FOCS 網狀芯", "0.4/0.6/0.9Ω", "通用 G3 / G3 Pro / GK3 / G4"], "antiMismatch": "不適用於舊版 G2 換芯系統", "suggestedBasePriceTwd": 380, "reason": "配套 Uwell G4 必備復購空倉" },
+    { "id": "NEW-EMP-04", "v33Cat": "empty_pod", "priority": "P0", "name": "VOOPOO VMATE 空倉（0.4/0.7/1.0Ω）", "warehouses": ["倉8"], "liveStock": "全阻值現貨", "verifiedSpecs": ["3.0mL 容量", "0.4/0.7/1.0Ω 全阻值", "通用 VMATE E / Pro / Max"], "antiMismatch": "與 ARGUS 空倉接口不同，不可混用", "suggestedBasePriceTwd": 360, "reason": "配套 10 色 VMATE E 主機" },
+    { "id": "NEW-EMP-05", "v33Cat": "empty_pod", "priority": "P0", "name": "Dotmod DotPod 系列空倉（2mL通用／Plus 3mL／Max 一體芯）", "warehouses": ["倉6", "倉11主機"], "liveStock": "全阻值現貨", "verifiedSpecs": ["DotPod 2mL(0.6/0.8/1.0Ω)", "DotPod Plus 3mL(0.4/0.8/1.2Ω)", "DotPod Max 一體芯(0.4/0.6/1.0Ω)"], "antiMismatch": "三系列空倉尺寸各自獨立，務必核對主機型號", "suggestedBasePriceTwd": 420, "reason": "配套 Dotmod 全家族主機" },
+    { "id": "NEW-EMP-06", "v33Cat": "empty_pod", "priority": "P0", "name": "斯萊克 Slyeek 二代（0.9/1.2Ω）＆ 三代（0.8/1.2Ω）空倉", "warehouses": ["倉8", "倉11主機"], "liveStock": "雙倉全阻值現貨", "verifiedSpecs": ["二代 0.9/1.2Ω", "三代 0.8/1.2Ω（通用 FITPOD X SLYEEK 3）"], "antiMismatch": "二代與三代空倉不可混插", "suggestedBasePriceTwd": 340, "reason": "145主庫已有斯萊克二三四代主機卻缺空倉，必補！" },
+    { "id": "NEW-EMP-07", "v33Cat": "empty_pod", "priority": "P0", "name": "RELX PRIME 開放式空倉（0.6/0.8Ω）", "warehouses": ["倉6"], "liveStock": "全阻值現貨", "verifiedSpecs": ["Dual Mesh 雙網芯", "0.6Ω / 0.8Ω"], "antiMismatch": "僅適用於 RELX PRIME 開放式主機", "suggestedBasePriceTwd": 380, "reason": "配套 RELX PRIME 主機" },
+    { "id": "NEW-EMP-08", "v33Cat": "empty_pod", "priority": "P1", "name": "Aspire Fluffi（0.6/1.0Ω）＆ Minican 4（0.8Ω）空倉", "warehouses": ["倉8", "倉11主機"], "liveStock": "全阻值現貨", "verifiedSpecs": ["Fluffi 2入(0.6/1.0Ω)", "Minican 4 2入(0.8Ω 3.0mL)"], "antiMismatch": "兩款機型空倉各自獨立", "suggestedBasePriceTwd": 320, "reason": "配套 Aspire 雙機型" },
+    { "id": "NEW-EMP-09", "v33Cat": "empty_pod", "priority": "P1", "name": "Uwell Caliburn Explorer 雙倉（2入）＆ G2 霧化芯（4入）", "warehouses": ["倉8"], "liveStock": "現貨（0.8/1.0Ω）", "verifiedSpecs": ["雙腔空倉 1盒2顆", "G2 替換芯 0.8/1.0Ω 1盒4顆"], "antiMismatch": "Explorer 採倉芯分離，耗材可單買霧化芯更省錢", "suggestedBasePriceTwd": 380, "reason": "配套 Caliburn Explorer 雙倉主機" },
+    { "id": "NEW-EMP-10", "v33Cat": "empty_pod", "priority": "P1", "name": "GeekVape PEAK 空倉（0.8Ω 2入）＆ AONE ZEUS 空倉（0.6/0.8/1.2Ω 3入）", "warehouses": ["倉11主機"], "liveStock": "全有貨", "verifiedSpecs": ["PEAK 4mL 0.8Ω 2入", "ZEUS 0.6/0.8/1.2Ω 3入"], "antiMismatch": "依對應主機型號選購", "suggestedBasePriceTwd": 340, "reason": "配套倉11兩款現貨套裝機" },
+    { "id": "NEW-EMP-11", "v33Cat": "empty_pod", "priority": "P1", "name": "TOKYO 東京帝刻開放式空倉（0.6/0.8Ω）", "warehouses": ["倉6", "倉11主機"], "liveStock": "雙倉全有貨", "verifiedSpecs": ["0.6Ω / 0.8Ω 開放注油空倉"], "antiMismatch": "僅適用於東京帝刻開放式主機", "suggestedBasePriceTwd": 340, "reason": "配套東京帝刻主機" },
+    { "id": "NEW-EMP-12", "v33Cat": "empty_pod", "priority": "P1", "name": "Airscream AirsPops Pro 原廠倉 ＆ 1.0Ω 替換芯", "warehouses": ["倉8", "倉11主機"], "liveStock": "雙倉現貨", "verifiedSpecs": ["原廠空倉", "1.0Ω 網狀替換芯"], "antiMismatch": "通用 AirsPops Pro II 與 Pro Lite", "suggestedBasePriceTwd": 350, "reason": "補齊現有 SID 072/091 之耗材斷鏈" },
+    { "id": "NEW-EMP-13", "v33Cat": "empty_pod", "priority": "P2", "name": "大蠻牛倉（0.8/1.2Ω）、A3S 成品彈（0.8Ω）、EEQ 倉、奧尼奧倉", "warehouses": ["倉8"], "liveStock": "部分阻值現貨", "verifiedSpecs": ["各型號專屬耗材空倉"], "antiMismatch": "進階老機耗材，務必精準對應原機型號", "suggestedBasePriceTwd": 320, "reason": "長尾耗材搜尋收割" },
+
+    { "id": "NEW-DSP-01", "v33Cat": "disposable", "priority": "P0", "name": "比亞 BIA 35000口大口數拋棄式", "warehouses": ["倉8"], "liveStock": "現貨（8口味全有貨）", "verifiedSpecs": ["標稱 35000 口（0.65 係數實測差旅超高續航）", "850mAh Type-C 可充", "大小霧氣調節", "限用 5V/1A 慢充"], "antiMismatch": "大容量機身略重，飯店補電每次限 25 分鐘 5V/1A 防焦芯", "suggestedBasePriceTwd": 620, "reason": "35000 口超大續航話題新品，倉8全味現貨！" },
+    { "id": "NEW-DSP-02", "v33Cat": "disposable", "priority": "P0", "name": "FASHION VAPE 16000口拋棄式", "warehouses": ["倉11其他"], "liveStock": "現貨（20口味全有貨）", "verifiedSpecs": ["標稱 16000 口", "Type-C 可充電大儲油", "20款茶果冰沙口味", "限用 5V/1A 慢充"], "antiMismatch": "一體成型不可注油，焦味即更換", "suggestedBasePriceTwd": 460, "reason": "倉11 20 口味全有貨且可同單出貨！" },
+    { "id": "NEW-DSP-03", "v33Cat": "disposable", "priority": "P0", "name": "MO 魔盒 12000口拋棄式", "warehouses": ["倉8"], "liveStock": "現貨（19口味全有貨）", "verifiedSpecs": ["標稱 12000 口（約 15mL）", "盒式便攜設計", "19款奶茶茶果口味", "限用 5V/1A 慢充"], "antiMismatch": "注意區分『MO 魔盒 12000 拋棄/大倉』與『東京魔盒標準換彈』", "suggestedBasePriceTwd": 410, "reason": "倉8 19 味全有貨，含麥香奶茶／冬瓜茶等台灣人氣味" },
+    { "id": "NEW-DSP-04", "v33Cat": "disposable", "priority": "P0", "name": "鯊克 SALT SHAQ 7000口拋棄式", "warehouses": ["倉3"], "liveStock": "超大量現貨（11口味數百支）", "verifiedSpecs": ["標稱 7000 口", "500mAh 可充電池", "1.0Ω 霧化芯", "限用 5V/1A 慢充"], "antiMismatch": "一體拋棄式，與鯊克 30ml 煙油(SID 073)區分", "suggestedBasePriceTwd": 360, "reason": "倉3單口味庫存 200–450 支，現貨極度充沛！" },
+    { "id": "NEW-DSP-05", "v33Cat": "disposable", "priority": "P0", "name": "東京魔盒拋棄式（含無涼經典與極冰冰沙款）", "warehouses": ["倉8"], "liveStock": "超齊全現貨（40+ 口味全有貨）", "verifiedSpecs": ["大容量拋棄式設計", "同時提供無涼菸草款與極冰優格冰沙款", "限用 5V/1A 慢充"], "antiMismatch": "與可換彈東京魔盒煙彈(SID 007)明確區分", "suggestedBasePriceTwd": 420, "reason": "40+ 口味全有貨，覆蓋無涼與極冰兩端客群" },
+    { "id": "NEW-DSP-06", "v33Cat": "disposable", "priority": "P1", "name": "油侍 6000口拋棄式（日本都道府縣限定風味）", "warehouses": ["倉11其他"], "liveStock": "現貨（9口味有貨）", "verifiedSpecs": ["標稱 6000 口", "650mAh 可充電", "日系茶果地方風味（秋田鐵觀音/奈良桂花烏龍/高知蜂蜜柚子）", "限用 5V/1A 慢充"], "antiMismatch": "中小口數輕巧差旅款（約 10–12 天輕中度使用）", "suggestedBasePriceTwd": 340, "reason": "極高顏值日系茶果特色款，倉11可同單出貨" },
+    { "id": "NEW-DSP-07", "v33Cat": "disposable", "priority": "P1", "name": "SPUMY 7500口（滿二送主機特規）＆ SPUMY TR 12000口", "warehouses": ["倉6", "倉11其他"], "liveStock": "7500口 10味全有貨／TR 12000口 2味有貨", "verifiedSpecs": ["7500口特規換彈活動組", "TR 12000口大口數", "限用 5V/1A 慢充"], "antiMismatch": "7500口為滿二送主機特規結構，須標示規格邊界", "suggestedBasePriceTwd": 390, "reason": "搭配 SPUMY Relpod 形成品牌專區" },
+    { "id": "NEW-DSP-08", "v33Cat": "disposable", "priority": "P1", "name": "梟客 XIAOKE 8500口拋棄式", "warehouses": ["倉6"], "liveStock": "現貨（7口味有貨）", "verifiedSpecs": ["標稱 8500 口升級續航版", "限用 5V/1A 慢充"], "antiMismatch": "與 145 主庫 7500 口(SID 049)區分口數與價格", "suggestedBasePriceTwd": 340, "reason": "同品牌主力升級版" },
+    { "id": "NEW-DSP-09", "v33Cat": "disposable", "priority": "P1", "name": "風暴 5000口拋棄式（新品買五送一）", "warehouses": ["倉5"], "liveStock": "現貨（12口味全有貨）", "verifiedSpecs": ["標稱 5000 口輕巧款", "12種茶果口味", "限用 5V/1A 慢充"], "antiMismatch": "V3.3 提醒 5000 口屬短途輕量級，適合作平價嚐鮮引流", "suggestedBasePriceTwd": 260, "reason": "低門檻多入組合促銷引流品" },
+    { "id": "NEW-DSP-10", "v33Cat": "disposable", "priority": "P2", "name": "喜貝 HEBAT 15000口（升級版）＆ BANG 60000口（超大容量）", "warehouses": ["倉9", "倉4"], "liveStock": "少量現貨（喜貝2味86支 / BANG 1味4支）", "verifiedSpecs": ["HEBAT 15000口升級版", "BANG 60000口超高續航（機身較重）"], "antiMismatch": "建議更新擴充現有 SID 061/108 規格描述或獨立新品頁", "suggestedBasePriceTwd": 480, "reason": "對齊倉庫實際口數版本防規格誤導" },
+    { "id": "NEW-DSP-11", "v33Cat": "disposable", "priority": "P2", "name": "Lyze 萊茲 10000口 ＆ AONE Casino X 16000口", "warehouses": ["倉2"], "liveStock": "暫待補貨／無倉位", "verifiedSpecs": ["10000口／16000口"], "antiMismatch": "待實庫到貨後再行上架", "suggestedBasePriceTwd": 420, "reason": "列入二線觀察池" },
+
+    { "id": "NEW-OIL-01", "v33Cat": "oil", "priority": "P0", "name": "Five Pawns 五子棋 30ml 美國精品煙油", "warehouses": ["倉11油"], "liveStock": "現貨（10款經典風味全有貨）", "verifiedSpecs": ["30mL / 30mg 丁鹽", "美國高端層次特調（旋轉苦行僧/甜紅茶/奶奶檸檬蛋糕/牛仔/黑水等）", "建議 0.8–1.2Ω 空倉、靜置 10 分鐘"], "antiMismatch": "屬美系厚重甜點／木質菸草調，較易積碳且建議與無糖純茶油區分空倉", "suggestedBasePriceTwd": 680, "reason": "煙油界最高權威旗艦美油，倉11 10味全齊！" },
+    { "id": "NEW-OIL-02", "v33Cat": "oil", "priority": "P0", "name": "ROYALE PUFF 皇家 40ml 大容量煙油", "warehouses": ["倉6", "倉11油"], "liveStock": "雙倉現貨（7口味全有貨）", "verifiedSpecs": ["40mL 超值大容量 / 30mg 丁鹽", "7款特調（胡椒博士/日落晚風/朗姆燻痕/冰霜柚梨等）", "建議 0.6–1.0Ω"], "antiMismatch": "容量較一般 30mL 多出 33%，開瓶後須陰涼避光保存", "suggestedBasePriceTwd": 520, "reason": "雙倉齊備＋40mL 高 CP 特色賣點" },
+    { "id": "NEW-OIL-03", "v33Cat": "oil", "priority": "P0", "name": "SANDI MCLIN 米其林 30ml/35mg 甜點菸草煙油", "warehouses": ["倉8", "倉11油"], "liveStock": "雙倉現貨（7–8口味全有貨）", "verifiedSpecs": ["30mL / 35–36mg 丁鹽", "濃郁奶香甜點與菸草系（爆米花/謎團煙草/牛奶海洋/起司蛋糕/檸檬蛋塔）", "建議 0.8–1.0Ω"], "antiMismatch": "奶香甜點調偏甜，建議每 5–7 天檢視空倉積碳狀況", "suggestedBasePriceTwd": 580, "reason": "與 SANDI 梵茶形成同廠雙強矩陣（清茶 vs 甜點）" },
+    { "id": "NEW-OIL-04", "v33Cat": "oil", "priority": "P0", "name": "TNT 35mg 經典菸草系列 30ml 煙油", "warehouses": ["倉8"], "liveStock": "現貨（7口味有貨）", "verifiedSpecs": ["30mL / 35mg 丁鹽", "專攻不甜不涼／微甜老菸草（888葡萄萬寶路/428古香雪茄/857爆冰黑煙/619濃縮菸草）", "建議 1.0–1.2Ω MTL"], "antiMismatch": "主打還原烤菸／雪茄不涼感，不適合尋求高甜水果冰沙玩家", "suggestedBasePriceTwd": 460, "reason": "補齊 145 主庫稀缺的『高還原無甜菸草油』大藍海！" },
+    { "id": "NEW-OIL-05", "v33Cat": "oil", "priority": "P0", "name": "鯊蒂 40mg ＆ 彩鯊克 35mg 煙油", "warehouses": ["倉8"], "liveStock": "超齊全現貨（鯊蒂 30+ 味全有貨、彩鯊克 5 味有貨）", "verifiedSpecs": ["30mL / 40mg（鯊蒂，倉8標明與鯊克同味平替）", "30mL / 35mg（彩鯊克果冰系）", "建議 0.8–1.2Ω"], "antiMismatch": "40mg 擊喉感較強，新手建議從 30–35mg 或小功率 1.0–1.2Ω 起步", "suggestedBasePriceTwd": 360, "reason": "解決倉8鯊克限購痛點的無縫現貨主力！" },
+    { "id": "NEW-OIL-06", "v33Cat": "oil", "priority": "P0", "name": "東京魔盒 30ml 煙油", "warehouses": ["倉6"], "liveStock": "現貨（14口味全有貨）", "verifiedSpecs": ["30mL 丁鹽小煙油", "還原東京魔盒人氣口味（龍井茶/白葡萄/紅牛/礦泉水/芒果火龍果等）", "建議 0.8–1.0Ω"], "antiMismatch": "適用開放式注油小煙，不可直接注入封閉一次彈", "suggestedBasePriceTwd": 390, "reason": "承接東京魔盒玩家轉注油省錢高轉換流量" },
+    { "id": "NEW-OIL-07", "v33Cat": "oil", "priority": "P0", "name": "INCA 星冰樂系列 30ml 煙油", "warehouses": ["倉6", "倉11油"], "liveStock": "雙倉現貨（巧克力/抹茶星冰樂有貨）", "verifiedSpecs": ["30mL / 30–35mg", "冰沙飲品調（巧克力可可／抹茶／香草星冰樂）", "建議 0.8Ω"], "antiMismatch": "含奶香可可基底，建議搭配中低瓦數並縮短換倉週期", "suggestedBasePriceTwd": 520, "reason": "高辨識度星冰樂飲品長尾關鍵詞" },
+    { "id": "NEW-OIL-08", "v33Cat": "oil", "priority": "P1", "name": "SPUMY 系列 40ml 大容量煙油", "warehouses": ["倉6"], "liveStock": "現貨（17口味全有貨）", "verifiedSpecs": ["40mL 大容量", "17款人氣果飲茶味（紅喉沙士/石榴黑加侖/三重芒果等）"], "antiMismatch": "與 30mL SPUMY 蘇打系列(SID 126)獨立區隔容量與售價", "suggestedBasePriceTwd": 480, "reason": "40mL 大容量高性價比熱銷油" },
+    { "id": "NEW-OIL-09", "v33Cat": "oil", "priority": "P1", "name": "0mg 涼感添加劑（冰角涼劑 30cc ／ 美國犀牛 30cc）", "warehouses": ["倉8"], "liveStock": "雙款現貨", "verifiedSpecs": ["30cc / 0mg 無尼古丁涼度調配添加劑", "每次滴入 2–3 滴逐步微調涼度"], "antiMismatch": "屬調配用高濃縮涼劑，嚴禁未稀釋直接純抽！", "suggestedBasePriceTwd": 320, "reason": "極佳差異化長尾詞（『煙油不夠涼怎麼辦』）＋高附帶加購率！" },
+    { "id": "NEW-OIL-10", "v33Cat": "oil", "priority": "P1", "name": "EEQ 系列 30cc 35mg 菸草煙油", "warehouses": ["倉8"], "liveStock": "現貨（4款菸草全有貨）", "verifiedSpecs": ["30cc / 35mg", "黑乃／VCT／經典／雪茄 4 款純菸草調"], "antiMismatch": "主打純菸草系，建議 1.0–1.2Ω MTL 細品", "suggestedBasePriceTwd": 420, "reason": "強化菸草油專區厚度" },
+    { "id": "NEW-OIL-11", "v33Cat": "oil", "priority": "P2", "name": "LIMI 30ml 煙油", "warehouses": ["倉4"], "liveStock": "17口味目前待補貨", "verifiedSpecs": ["30mL 丁鹽小煙油"], "antiMismatch": "待倉4到貨後啟用", "suggestedBasePriceTwd": 380, "reason": "列入補貨追蹤清單" }
+  ]
+}

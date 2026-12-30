@@ -1,0 +1,19 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Node / Build Temp
+node_modules/
+.tmp_img_build/
+*.log
+*.tmp
+
+# Local Secrets (Never commit credentials)
+.env
+.env.*
+*.pem
+*.key
+cookies*.json

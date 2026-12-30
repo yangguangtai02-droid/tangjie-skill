@@ -1,0 +1,1075 @@
+{
+  "storeId": "store_01_hb21",
+  "ns": "hb21",
+  "domain": "https://pelx.shoppaas.com",
+  "brandMain": "霧域加熱所",
+  "brandSub": "台灣加熱菸與二回機實測館",
+  "seoTitle": "霧域加熱所｜台灣加熱菸與二回機實測館",
+  "seoDesc": "霧域加熱所提供 130 款台灣實拍規格評測、防買錯相容對照與 5V/1A 電氣安全指南。",
+  "totalSkus": 130,
+  "excludedBrandSeries": [
+    "Dotmod",
+    "東京魔盒/帝刻",
+    "SPUMY思邦迷"
+  ],
+  "currency": "TWD",
+  "defaultLang": "繁體中文",
+  "shippingZone": "TW-SG-MY",
+  "codEnabled": true,
+  "blog": {
+    "title": "2026 台灣加熱菸與二回機「一彈兩抽」省半實測精算指南：IQOS ILUMA i / Fasoul / HiTASTE 全系對決",
+    "slug": "taiwan-2026-hnb-dual-use-budget-guide",
+    "htmlFile": "v33-five-stores/blogs/store_01_hb21_blog.html"
+  },
+  "theme": {
+    "headFile": "v33-five-stores/themes/store_01_hb21_head.html",
+    "footerFile": "v33-five-stores/themes/store_01_hb21_footer.html"
+  },
+  "shopifyCsvBatches": [
+    "v33-five-stores/shopify_csv/store_01_hb21_shopify_part1_50.csv",
+    "v33-five-stores/shopify_csv/store_01_hb21_shopify_part2_50.csv",
+    "v33-five-stores/shopify_csv/store_01_hb21_shopify_part3_30.csv"
+  ],
+  "categories": [
+    {
+      "idx": 1,
+      "name": "IQOS感應主機專區",
+      "slug": "hb21-cat-1",
+      "expectedCount": 3,
+      "htmlFile": "v33-five-stores/categories/store_01_hb21/hb21-cat-1.html"
+    },
+    {
+      "idx": 2,
+      "name": "TEREA感應菸彈專區",
+      "slug": "hb21-cat-2",
+      "expectedCount": 3,
+      "htmlFile": "v33-five-stores/categories/store_01_hb21/hb21-cat-2.html"
+    },
+    {
+      "idx": 3,
+      "name": "二回機一彈兩抽專區",
+      "slug": "hb21-cat-3",
+      "expectedCount": 11,
+      "htmlFile": "v33-five-stores/categories/store_01_hb21/hb21-cat-3.html"
+    },
+    {
+      "idx": 4,
+      "name": "Ploom與GLO加熱專區",
+      "slug": "hb21-cat-4",
+      "expectedCount": 4,
+      "htmlFile": "v33-five-stores/categories/store_01_hb21/hb21-cat-4.html"
+    },
+    {
+      "idx": 5,
+      "name": "SP2S思博瑞全系",
+      "slug": "hb21-cat-5",
+      "expectedCount": 9,
+      "htmlFile": "v33-five-stores/categories/store_01_hb21/hb21-cat-5.html"
+    },
+    {
+      "idx": 6,
+      "name": "RELX悅刻旗艦專區",
+      "slug": "hb21-cat-6",
+      "expectedCount": 9,
+      "htmlFile": "v33-five-stores/categories/store_01_hb21/hb21-cat-6.html"
+    },
+    {
+      "idx": 7,
+      "name": "開放式注油與空倉",
+      "slug": "hb21-cat-7",
+      "expectedCount": 26,
+      "htmlFile": "v33-five-stores/categories/store_01_hb21/hb21-cat-7.html"
+    },
+    {
+      "idx": 8,
+      "name": "大口數差旅拋棄式",
+      "slug": "hb21-cat-8",
+      "expectedCount": 18,
+      "htmlFile": "v33-five-stores/categories/store_01_hb21/hb21-cat-8.html"
+    },
+    {
+      "idx": 9,
+      "name": "人氣換彈與30mL丁鹽",
+      "slug": "hb21-cat-9",
+      "expectedCount": 47,
+      "htmlFile": "v33-five-stores/categories/store_01_hb21/hb21-cat-9.html"
+    }
+  ],
+  "categoryAssignmentByIdx": {
+    "1": {
+      "catIdx": 1,
+      "catSlug": "hb21-cat-1",
+      "catName": "IQOS感應主機專區",
+      "slugs": [
+        "hb21-hnb-01-iqos-iluma-i-prime",
+        "hb21-hnb-02-iqos-iluma-i",
+        "hb21-hnb-03-iqos-iluma-i-one"
+      ]
+    },
+    "2": {
+      "catIdx": 2,
+      "catSlug": "hb21-cat-2",
+      "catName": "TEREA感應菸彈專區",
+      "slugs": [
+        "hb21-hnb-04-terea",
+        "hb21-hnb-05-terea",
+        "hb21-hnb-06-terea"
+      ]
+    },
+    "3": {
+      "catIdx": 3,
+      "catSlug": "hb21-cat-3",
+      "catName": "二回機一彈兩抽專區",
+      "slugs": [
+        "hb21-hnb-07-fasoul-c2-terea",
+        "hb21-hnb-08-fasoul-q1-pro",
+        "hb21-hnb-09-fasoul-stellar-3d",
+        "hb21-hnb-10-fasoul-mate-air-rejo-mate-ai",
+        "hb21-hnb-11-hitaste-f2-3200mah",
+        "hb21-hnb-12-hitaste-l1",
+        "hb21-hnb-13-hitaste-k3-3200mah",
+        "hb21-hnb-14-hitaste-e40-pro-50",
+        "hb21-hnb-15-hitaste-f3",
+        "hb21-hnb-16-sixhills1",
+        "hb21-hnb-17-irave"
+      ]
+    },
+    "4": {
+      "catIdx": 4,
+      "catSlug": "hb21-cat-4",
+      "catName": "Ploom與GLO加熱專區",
+      "slugs": [
+        "hb21-hnb-18-ploom-aura",
+        "hb21-hnb-19-ploom-mevius-camel",
+        "hb21-hnb-20-evo-ploom",
+        "hb21-hnb-21-glo-hyper-pro-pro"
+      ]
+    },
+    "5": {
+      "catIdx": 5,
+      "catSlug": "hb21-cat-5",
+      "catName": "SP2S思博瑞全系",
+      "slugs": [
+        "hb21-sp2-01-sp2s-a2",
+        "hb21-sp2-02-sp2s-legend-s",
+        "hb21-sp2-03-sp2s",
+        "hb21-sp2-04-sp2s-pro",
+        "hb21-sp2-05-sp2s",
+        "hb21-sp2-06-sp2s",
+        "hb21-sp2-07-sp2s-glo-7000",
+        "hb21-sp2-08-sp2s-12000",
+        "hb21-sp2-09-tutx-1-3-1-6ml-lana-1-6ml-2"
+      ]
+    },
+    "6": {
+      "catIdx": 6,
+      "catSlug": "hb21-cat-6",
+      "catName": "RELX悅刻旗艦專區",
+      "slugs": [
+        "hb21-rlx-01-relx-e2",
+        "hb21-rlx-02-relx-prime",
+        "hb21-rlx-03-relx-prime-0-6-0-8",
+        "hb21-rlx-04-relx",
+        "hb21-rlx-05-relx-creator-22000",
+        "hb21-rlx-06-relx-x-box-16000-29",
+        "hb21-rlx-07-relx-sg-12000",
+        "hb21-rlx-08-relx-ga-8000",
+        "hb21-rlx-09-relx-30ml-35mg"
+      ]
+    },
+    "7": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "slugs": [
+        "hb21-voo-01-voopoo-argus-g2-30w",
+        "hb21-voo-02-voopoo-argus-0-4-0-7-1-2",
+        "hb21-voo-03-voopoo-vmate-e",
+        "hb21-voo-04-voopoo-vmate-0-4-0-7-1-0",
+        "hb21-uwl-01-uwell-caliburn-g4",
+        "hb21-uwl-02-uwell-caliburn-g3-g4-0-4-0-6",
+        "hb21-uwl-03-uwell-caliburn-explorer",
+        "hb21-uwl-04-uwell-caliburn-explorer-2-g2",
+        "hb21-asp-01-aspire-fluffi-1500mah",
+        "hb21-asp-02-aspire-fluffi-0-6-1-0-2",
+        "hb21-asp-03-aspire-minican-4",
+        "hb21-asp-04-aspire-minican-4-0-8",
+        "hb21-gkv-01-geekvape-peak-20w",
+        "hb21-gkv-02-geekvape-peak-20w-0-8",
+        "hb21-oxv-01-oxva-0-4-0-6-0-8-1-2",
+        "hb21-oxv-02-armor-bia",
+        "hb21-oxv-03-oax2-itpod-o-shadow-se",
+        "hb21-slx-01-slyeek-fitpod-x-slyeek-3",
+        "hb21-slx-02-slyeek",
+        "hb21-slx-03-slyeek-0-9-1-2-0-8-1-2",
+        "hb21-air-01-airscream-airspops-pro-ii",
+        "hb21-air-02-airscream-airspops-pro-lite",
+        "hb21-air-03-airscream-airspops-pro-1-0",
+        "hb21-aon-01-aone-zeus-0-6-0-8-1-2",
+        "hb21-eeq-01-eeq-eeq",
+        "hb21-mis-01-0-8-1-2-a3s-0-8"
+      ]
+    },
+    "8": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "slugs": [
+        "hb21-ili-06-ilia-bar-4-6500",
+        "hb21-kis-05-kis5-6500",
+        "hb21-kis-06-wagoo-kis5-6500",
+        "hb21-lan-03-lana-7000",
+        "hb21-lan-04-lana-zolt-8000",
+        "hb21-lan-05-lana-9000",
+        "hb21-dsp-01-bia-35000",
+        "hb21-dsp-02-geek-bar-pulse-x-25000",
+        "hb21-dsp-03-fashion-vape-16000",
+        "hb21-dsp-04-mo-12000",
+        "hb21-dsp-05-salt-shaq-7000",
+        "hb21-dsp-06-mso-7800",
+        "hb21-dsp-07-mist-x-6500-chill-8800",
+        "hb21-dsp-08-xiaoke-7500-8500",
+        "hb21-dsp-09-meme-7000-limi-7000",
+        "hb21-dsp-10-6000",
+        "hb21-dsp-11-5000-inf-7500-vaka-7500",
+        "hb21-dsp-12-hebat-15000-bang-60000-7500"
+      ]
+    },
+    "9": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "slugs": [
+        "hb21-ili-01-ilia",
+        "hb21-ili-02-ilia",
+        "hb21-ili-03-ilia-ultra-5",
+        "hb21-ili-04-ilia",
+        "hb21-ili-05-ilia",
+        "hb21-ili-07-yoko-ilia-30ml",
+        "hb21-kis-01-kis5",
+        "hb21-kis-02-kis5",
+        "hb21-kis-03-kis5",
+        "hb21-kis-04-kis5-2-8ml",
+        "hb21-lan-01-lana",
+        "hb21-lan-02-lana",
+        "hb21-lan-06-lana-15000",
+        "hb21-meh-01-meha",
+        "hb21-oth-01-zgar-15000",
+        "hb21-oth-02-dodo-500",
+        "hb21-oth-03-swag",
+        "hb21-oth-04-i-g",
+        "hb21-oth-05-evo",
+        "hb21-oth-06-ninga",
+        "hb21-oth-07-diya",
+        "hb21-oth-08-up",
+        "hb21-oth-09-tnt-19",
+        "hb21-oth-10-tutx",
+        "hb21-oth-11",
+        "hb21-oil-01-salt-shaq-40mg-40mg-35mg",
+        "hb21-oil-02-dr-hi-salt-lbs-30ml",
+        "hb21-oil-03-teacream",
+        "hb21-oil-04-30ml-30mg",
+        "hb21-oil-05-sandi-fancha-30ml-35mg",
+        "hb21-oil-06-five-pawns-30ml",
+        "hb21-oil-07-sandi-mclin-30ml-35mg",
+        "hb21-oil-08-royale-puff-40ml",
+        "hb21-oil-09-inca-30ml",
+        "hb21-oil-10-tnt-35mg-30ml",
+        "hb21-oil-11-airscream-313-30ml",
+        "hb21-oil-12-30ml-30mg",
+        "hb21-oil-13-bia-30ml-35-50mg-0mg",
+        "hb21-oil-14-lh-lhvapemy-30ml-0mg-35mg",
+        "hb21-oil-15-hot-head-30ml",
+        "hb21-oil-16-the-chef-s-brew-30ml",
+        "hb21-oil-17-spaceman-30ml-35mg",
+        "hb21-oil-18-genesis-30ml-0-30-50mg",
+        "hb21-oil-19-samele-pure-fruit-summit",
+        "hb21-oil-20-maple-leaf-airwaves-frozen-x",
+        "hb21-oil-21-0mg-30cc-30cc",
+        "hb21-oil-22-eeq-30cc-35mg"
+      ]
+    }
+  },
+  "categoryAssignmentBySlug": {
+    "hb21-hnb-01-iqos-iluma-i-prime": {
+      "catIdx": 1,
+      "catSlug": "hb21-cat-1",
+      "catName": "IQOS感應主機專區",
+      "title": "IQOS ILUMA i PRIME 旗艦感應加熱主機 感應現貨版"
+    },
+    "hb21-hnb-02-iqos-iluma-i": {
+      "catIdx": 1,
+      "catSlug": "hb21-cat-1",
+      "catName": "IQOS感應主機專區",
+      "title": "IQOS ILUMA i 標準版感應加熱主機 感應現貨版"
+    },
+    "hb21-hnb-03-iqos-iluma-i-one": {
+      "catIdx": 1,
+      "catSlug": "hb21-cat-1",
+      "catName": "IQOS感應主機專區",
+      "title": "IQOS ILUMA i ONE 一體式加熱主機 感應現貨版"
+    },
+    "hb21-hnb-04-terea": {
+      "catIdx": 2,
+      "catSlug": "hb21-cat-2",
+      "catName": "TEREA感應菸彈專區",
+      "title": "日本版 TEREA 感應加熱煙彈（爆珠／原味／黑冰全系） 原裝批次彈"
+    },
+    "hb21-hnb-05-terea": {
+      "catIdx": 2,
+      "catSlug": "hb21-cat-2",
+      "catName": "TEREA感應菸彈專區",
+      "title": "韓國版 TEREA 感應加熱煙彈（強涼爆珠／花果全系） 原裝批次彈"
+    },
+    "hb21-hnb-06-terea": {
+      "catIdx": 2,
+      "catSlug": "hb21-cat-2",
+      "catName": "TEREA感應菸彈專區",
+      "title": "亞洲版 TEREA 感應加熱煙彈（丁香／太陽爆珠） 原裝批次彈"
+    },
+    "hb21-hnb-07-fasoul-c2-terea": {
+      "catIdx": 3,
+      "catSlug": "hb21-cat-3",
+      "catName": "二回機一彈兩抽專區",
+      "title": "Fasoul C2 皮革質感 TEREA 二回機（一彈兩抽） 感應現貨版"
+    },
+    "hb21-hnb-08-fasoul-q1-pro": {
+      "catIdx": 3,
+      "catSlug": "hb21-cat-3",
+      "catName": "二回機一彈兩抽專區",
+      "title": "Fasoul Q1 Pro 液晶全屏二回機 感應現貨版"
+    },
+    "hb21-hnb-09-fasoul-stellar-3d": {
+      "catIdx": 3,
+      "catSlug": "hb21-cat-3",
+      "catName": "二回機一彈兩抽專區",
+      "title": "Fasoul STELLAR 3D 星空曲面屏二回機 感應現貨版"
+    },
+    "hb21-hnb-10-fasoul-mate-air-rejo-mate-ai": {
+      "catIdx": 3,
+      "catSlug": "hb21-cat-3",
+      "catName": "二回機一彈兩抽專區",
+      "title": "Fasoul Mate Air（Rejo Mate Air）3D 熱氣流二回機 感應現貨版"
+    },
+    "hb21-hnb-11-hitaste-f2-3200mah": {
+      "catIdx": 3,
+      "catSlug": "hb21-cat-3",
+      "catName": "二回機一彈兩抽專區",
+      "title": "HiTASTE F2 3200mAh 經典二回機 感應現貨版"
+    },
+    "hb21-hnb-12-hitaste-l1": {
+      "catIdx": 3,
+      "catSlug": "hb21-cat-3",
+      "catName": "二回機一彈兩抽專區",
+      "title": "HiTASTE L1 輕量通勤二回機 感應現貨版"
+    },
+    "hb21-hnb-13-hitaste-k3-3200mah": {
+      "catIdx": 3,
+      "catSlug": "hb21-cat-3",
+      "catName": "二回機一彈兩抽專區",
+      "title": "HiTASTE K3 3200mAh 雙模式彩屏二回機 感應現貨版"
+    },
+    "hb21-hnb-14-hitaste-e40-pro-50": {
+      "catIdx": 3,
+      "catSlug": "hb21-cat-3",
+      "catName": "二回機一彈兩抽專區",
+      "title": "HiTASTE E40 Pro 旗艦感應二回機（50支超長續航） 感應現貨版"
+    },
+    "hb21-hnb-15-hitaste-f3": {
+      "catIdx": 3,
+      "catSlug": "hb21-cat-3",
+      "catName": "二回機一彈兩抽專區",
+      "title": "HiTASTE F3 升級款二回機 感應現貨版"
+    },
+    "hb21-hnb-16-sixhills1": {
+      "catIdx": 3,
+      "catSlug": "hb21-cat-3",
+      "catName": "二回機一彈兩抽專區",
+      "title": "SIXHILLS1 全家通用二回機 感應現貨版"
+    },
+    "hb21-hnb-17-irave": {
+      "catIdx": 3,
+      "catSlug": "hb21-cat-3",
+      "catName": "二回機一彈兩抽專區",
+      "title": "IRAVE 二回機（黑色大貨款） 感應現貨版"
+    },
+    "hb21-hnb-18-ploom-aura": {
+      "catIdx": 4,
+      "catSlug": "hb21-cat-4",
+      "catName": "Ploom與GLO加熱專區",
+      "title": "Ploom AURA 第四代藍牙智慧加熱主機 感應現貨版"
+    },
+    "hb21-hnb-19-ploom-mevius-camel": {
+      "catIdx": 4,
+      "catSlug": "hb21-cat-4",
+      "catName": "Ploom與GLO加熱專區",
+      "title": "Ploom 七星（MEVIUS）＆ 駱駝（CAMEL）加熱煙彈 原裝批次彈"
+    },
+    "hb21-hnb-20-evo-ploom": {
+      "catIdx": 4,
+      "catSlug": "hb21-cat-4",
+      "catName": "Ploom與GLO加熱專區",
+      "title": "EVO 加熱煙彈（Ploom 專用爆珠系列） 原裝批次彈"
+    },
+    "hb21-hnb-21-glo-hyper-pro-pro": {
+      "catIdx": 4,
+      "catSlug": "hb21-cat-4",
+      "catName": "Ploom與GLO加熱專區",
+      "title": "GLO HYPER PRO ＆ PRO+ 螢幕加熱主機 感應現貨版"
+    },
+    "hb21-sp2-01-sp2s-a2": {
+      "catIdx": 5,
+      "catSlug": "hb21-cat-5",
+      "catName": "SP2S思博瑞全系",
+      "title": "SP2S 一代通用煙彈（含英文版／A2倉現貨） 人氣實價彈"
+    },
+    "hb21-sp2-02-sp2s-legend-s": {
+      "catIdx": 5,
+      "catSlug": "hb21-cat-5",
+      "catName": "SP2S思博瑞全系",
+      "title": "SP2S 鈦金屬主機（Legend S 傳奇鈦） 換彈現貨機"
+    },
+    "hb21-sp2-03-sp2s": {
+      "catIdx": 5,
+      "catSlug": "hb21-cat-5",
+      "catName": "SP2S思博瑞全系",
+      "title": "SP2S 國際版／英文版一代主機 換彈現貨機"
+    },
+    "hb21-sp2-04-sp2s-pro": {
+      "catIdx": 5,
+      "catSlug": "hb21-cat-5",
+      "catName": "SP2S思博瑞全系",
+      "title": "SP2S Pro 陽極噴砂／國際發光主機 換彈現貨機"
+    },
+    "hb21-sp2-05-sp2s": {
+      "catIdx": 5,
+      "catSlug": "hb21-cat-5",
+      "catName": "SP2S思博瑞全系",
+      "title": "SP2S 一代經典主機 換彈現貨機"
+    },
+    "hb21-sp2-06-sp2s": {
+      "catIdx": 5,
+      "catSlug": "hb21-cat-5",
+      "catName": "SP2S思博瑞全系",
+      "title": "SP2S 聖誕限定版主機 換彈現貨機"
+    },
+    "hb21-sp2-07-sp2s-glo-7000": {
+      "catIdx": 5,
+      "catSlug": "hb21-cat-5",
+      "catName": "SP2S思博瑞全系",
+      "title": "SP2S GLO 7000口拋棄式電子煙 省費高續航"
+    },
+    "hb21-sp2-08-sp2s-12000": {
+      "catIdx": 5,
+      "catSlug": "hb21-cat-5",
+      "catName": "SP2S思博瑞全系",
+      "title": "SP2S 12000口大口數拋棄式 省費高續航"
+    },
+    "hb21-sp2-09-tutx-1-3-1-6ml-lana-1-6ml-2": {
+      "catIdx": 5,
+      "catSlug": "hb21-cat-5",
+      "catName": "SP2S思博瑞全系",
+      "title": "一代通用注油空倉全系（TUTX 1.3・1.6ml・LANA 1.6ml・2.0ml側灌・五代1.2ml） 耐抽替換倉"
+    },
+    "hb21-rlx-01-relx-e2": {
+      "catIdx": 6,
+      "catSlug": "hb21-cat-6",
+      "catName": "RELX悅刻旗艦專區",
+      "title": "RELX 悅刻 E2 主機（二段調壓） 換彈現貨機"
+    },
+    "hb21-rlx-02-relx-prime": {
+      "catIdx": 6,
+      "catSlug": "hb21-cat-6",
+      "catName": "RELX悅刻旗艦專區",
+      "title": "RELX PRIME 悅刻開放式煙油主機 省半注油組"
+    },
+    "hb21-rlx-03-relx-prime-0-6-0-8": {
+      "catIdx": 6,
+      "catSlug": "hb21-cat-6",
+      "catName": "RELX悅刻旗艦專區",
+      "title": "RELX PRIME 開放式空倉（0.6Ω／0.8Ω） 耐抽替換倉"
+    },
+    "hb21-rlx-04-relx": {
+      "catIdx": 6,
+      "catSlug": "hb21-cat-6",
+      "catName": "RELX悅刻旗艦專區",
+      "title": "RELX 悅刻六代煙彈（四五六代通用） 人氣實價彈"
+    },
+    "hb21-rlx-05-relx-creator-22000": {
+      "catIdx": 6,
+      "catSlug": "hb21-cat-6",
+      "catName": "RELX悅刻旗艦專區",
+      "title": "RELX Creator 悅刻積木 22000口（主機／煙彈／套裝全齊） 省費高續航"
+    },
+    "hb21-rlx-06-relx-x-box-16000-29": {
+      "catIdx": 6,
+      "catSlug": "hb21-cat-6",
+      "catName": "RELX悅刻旗艦專區",
+      "title": "RELX 悅刻 X-BOX 換彈式 16000口（主機＋29口味全齊） 省費高續航"
+    },
+    "hb21-rlx-07-relx-sg-12000": {
+      "catIdx": 6,
+      "catSlug": "hb21-cat-6",
+      "catName": "RELX悅刻旗艦專區",
+      "title": "RELX 悅刻 SG 12000口拋棄式 省費高續航"
+    },
+    "hb21-rlx-08-relx-ga-8000": {
+      "catIdx": 6,
+      "catSlug": "hb21-cat-6",
+      "catName": "RELX悅刻旗艦專區",
+      "title": "RELX 悅刻 GA 8000口拋棄式 省費高續航"
+    },
+    "hb21-rlx-09-relx-30ml-35mg": {
+      "catIdx": 6,
+      "catSlug": "hb21-cat-6",
+      "catName": "RELX悅刻旗艦專區",
+      "title": "RELX 悅刻 30mL ・ 35mg 丁鹽煙油 30mL實價瓶"
+    },
+    "hb21-ili-01-ilia": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "ILIA 哩亞一代普通主機 換彈現貨機"
+    },
+    "hb21-ili-02-ilia": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "ILIA 哩亞皮革主機（含新版二段式調壓） 換彈現貨機"
+    },
+    "hb21-ili-03-ilia-ultra-5": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "ILIA Ultra 5 五代主機 換彈現貨機"
+    },
+    "hb21-ili-04-ilia": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "ILIA 哩亞一代通用煙彈 人氣實價彈"
+    },
+    "hb21-ili-05-ilia": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "ILIA 哩亞五代煙彈 人氣實價彈"
+    },
+    "hb21-ili-06-ilia-bar-4-6500": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "ILIA BAR 4 哩亞四代 6500口拋棄式 省費高續航"
+    },
+    "hb21-ili-07-yoko-ilia-30ml": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "YOKO（ILIA 哩亞）30mL 煙油（買五送一） 30mL實價瓶"
+    },
+    "hb21-kis-01-kis5": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "KIS5 鎧斯一代主機（含鈦色／寶寶色） 換彈現貨機"
+    },
+    "hb21-kis-02-kis5": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "KIS5 鎧斯一代煙彈（糖果） 人氣實價彈"
+    },
+    "hb21-kis-03-kis5": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "KIS5 鎧斯五代專用主機 換彈現貨機"
+    },
+    "hb21-kis-04-kis5-2-8ml": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "KIS5 鎧斯五代專用煙彈（2.8mL） 人氣實價彈"
+    },
+    "hb21-kis-05-kis5-6500": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "KIS5 鎧斯 6500口拋棄式 省費高續航"
+    },
+    "hb21-kis-06-wagoo-kis5-6500": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "哇酷 WAGOO × KIS5 聯名 6500口拋棄式 省費高續航"
+    },
+    "hb21-lan-01-lana": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "LANA 拉娜一代透明發光煙彈 人氣實價彈"
+    },
+    "hb21-lan-02-lana": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "LANA 拉娜皮革主機 換彈現貨機"
+    },
+    "hb21-lan-03-lana-7000": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "LANA 拉娜 7000口拋棄式 省費高續航"
+    },
+    "hb21-lan-04-lana-zolt-8000": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "LANA Zolt 8000口拋棄式 省費高續航"
+    },
+    "hb21-lan-05-lana-9000": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "LANA 拉娜 9000口拋棄式 省費高續航"
+    },
+    "hb21-lan-06-lana-15000": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "LANA 15000口直桿換彈主機 換彈現貨機"
+    },
+    "hb21-meh-01-meha": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "MEHA 魅嗨一代 ＆ 五代煙彈 人氣實價彈"
+    },
+    "hb21-voo-01-voopoo-argus-g2-30w": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "VOOPOO ARGUS G2 30W 阿格斯彩屏主機 省半注油組"
+    },
+    "hb21-voo-02-voopoo-argus-0-4-0-7-1-2": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "VOOPOO ARGUS 一體成型頂注空倉（0.4・0.7・1.2Ω） 耐抽替換倉"
+    },
+    "hb21-voo-03-voopoo-vmate-e": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "VOOPOO VMATE E 皮革防塵蓋主機 省半注油組"
+    },
+    "hb21-voo-04-voopoo-vmate-0-4-0-7-1-0": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "VOOPOO VMATE 空倉（0.4・0.7・1.0Ω） 耐抽替換倉"
+    },
+    "hb21-uwl-01-uwell-caliburn-g4": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "Uwell Caliburn G4 咖哩棒四代注油主機 省半注油組"
+    },
+    "hb21-uwl-02-uwell-caliburn-g3-g4-0-4-0-6": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "Uwell Caliburn G3・G4 通用空倉（0.4・0.6・0.9Ω） 耐抽替換倉"
+    },
+    "hb21-uwl-03-uwell-caliburn-explorer": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "Uwell Caliburn Explorer 雙油倉切換主機 省半注油組"
+    },
+    "hb21-uwl-04-uwell-caliburn-explorer-2-g2": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "Uwell Caliburn Explorer 雙空倉（2入）＆ G2 霧化芯（0.8・1.0Ω 4入） 耐抽替換倉"
+    },
+    "hb21-asp-01-aspire-fluffi-1500mah": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "Aspire Fluffi 酪梨寶寶 1500mAh 注油主機 省半注油組"
+    },
+    "hb21-asp-02-aspire-fluffi-0-6-1-0-2": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "Aspire Fluffi 酪梨寶寶空倉（0.6・1.0Ω 2入） 耐抽替換倉"
+    },
+    "hb21-asp-03-aspire-minican-4": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "Aspire Minican 4 輕巧注油主機套裝 省半注油組"
+    },
+    "hb21-asp-04-aspire-minican-4-0-8": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "Aspire Minican 4 空倉（0.8Ω 二入） 耐抽替換倉"
+    },
+    "hb21-gkv-01-geekvape-peak-20w": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "GeekVape PEAK 巔峰 20W 注油主機套裝 省半注油組"
+    },
+    "hb21-gkv-02-geekvape-peak-20w-0-8": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "GeekVape PEAK 20W 空倉（0.8Ω 二入） 耐抽替換倉"
+    },
+    "hb21-oxv-01-oxva-0-4-0-6-0-8-1-2": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "OXVA 小蠻牛原廠空倉（0.4・0.6・0.8・1.2Ω） 耐抽替換倉"
+    },
+    "hb21-oxv-02-armor-bia": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "小蠻牛通配空倉（ARMOR ・ 袋裝三入 ・ BIA 副廠） 耐抽替換倉"
+    },
+    "hb21-oxv-03-oax2-itpod-o-shadow-se": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "OAX2 ＆ itpod O-Shadow SE 小蠻牛通用主機 省半注油組"
+    },
+    "hb21-slx-01-slyeek-fitpod-x-slyeek-3": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "斯萊克 Slyeek 三代（FITPOD X SLYEEK 3）注油主機 省半注油組"
+    },
+    "hb21-slx-02-slyeek": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "斯萊克 Slyeek 二代 ＆ 四代方形注油主機 省半注油組"
+    },
+    "hb21-slx-03-slyeek-0-9-1-2-0-8-1-2": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "斯萊克 Slyeek 二代（0.9・1.2Ω）＆ 三代（0.8・1.2Ω）空倉 耐抽替換倉"
+    },
+    "hb21-air-01-airscream-airspops-pro-ii": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "Airscream AirsPops Pro II 氣泡二代主機套裝 省半注油組"
+    },
+    "hb21-air-02-airscream-airspops-pro-lite": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "Airscream AirsPops Pro Lite 氣泡輕量版主機 省半注油組"
+    },
+    "hb21-air-03-airscream-airspops-pro-1-0": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "Airscream AirsPops Pro 原廠倉 ＆ 1.0Ω 霧化芯 耐抽替換倉"
+    },
+    "hb21-aon-01-aone-zeus-0-6-0-8-1-2": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "AONE ZEUS 宙斯套裝注油主機 ＋ 空倉（0.6・0.8・1.2Ω） 省半注油組"
+    },
+    "hb21-eeq-01-eeq-eeq": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "EEQ 開放式注油主機 ＋ EEQ 專用空倉 省半注油組"
+    },
+    "hb21-mis-01-0-8-1-2-a3s-0-8": {
+      "catIdx": 7,
+      "catSlug": "hb21-cat-7",
+      "catName": "開放式注油與空倉",
+      "title": "大蠻牛倉（0.8・1.2Ω）＆ A3S 成品彈（0.8Ω） 耐抽替換倉"
+    },
+    "hb21-oth-01-zgar-15000": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "冰熊 ZGAR 卡帶換彈主機（搭 15000 口卡帶） 換彈現貨機"
+    },
+    "hb21-oth-02-dodo-500": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "DODO 一代通用主機（500支大貨款） 換彈現貨機"
+    },
+    "hb21-oth-03-swag": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "SWAG 皮革一代通用主機 換彈現貨機"
+    },
+    "hb21-oth-04-i-g": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "I.G 一代通用主機 換彈現貨機"
+    },
+    "hb21-oth-05-evo": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "EVO 鬼滅之刃聯名一代主機 換彈現貨機"
+    },
+    "hb21-oth-06-ninga": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "NINGA 動漫聯名一代主機 換彈現貨機"
+    },
+    "hb21-oth-07-diya": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "DIYA 叮啞一代主機 換彈現貨機"
+    },
+    "hb21-oth-08-up": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "UP 一代通用主機 換彈現貨機"
+    },
+    "hb21-oth-09-tnt-19": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "TNT 一代通用煙彈（19口味全齊） 人氣實價彈"
+    },
+    "hb21-oth-10-tutx": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "TUTX 一代通用煙彈 人氣實價彈"
+    },
+    "hb21-oth-11": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "廚師煙彈（買二送主機清倉活動組） 人氣實價彈"
+    },
+    "hb21-dsp-01-bia-35000": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "比亞 BIA 35000口超大口數拋棄式 省費高續航"
+    },
+    "hb21-dsp-02-geek-bar-pulse-x-25000": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "GEEK BAR Pulse X 25000口拋棄式 省費高續航"
+    },
+    "hb21-dsp-03-fashion-vape-16000": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "FASHION VAPE 16000口拋棄式 省費高續航"
+    },
+    "hb21-dsp-04-mo-12000": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "MO 魔盒 12000口拋棄式 省費高續航"
+    },
+    "hb21-dsp-05-salt-shaq-7000": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "鯊克 SALT SHAQ 7000口拋棄式 省費高續航"
+    },
+    "hb21-dsp-06-mso-7800": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "爅嘶 MSO 7800口拋棄式 省費高續航"
+    },
+    "hb21-dsp-07-mist-x-6500-chill-8800": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "MIST X 鴨嘴獸 6500口 ＆ CHILL 鴨嘴獸 8800口 省費高續航"
+    },
+    "hb21-dsp-08-xiaoke-7500-8500": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "梟客 XIAOKE 7500口 ＆ 8500口拋棄式 省費高續航"
+    },
+    "hb21-dsp-09-meme-7000-limi-7000": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "MEME 7000口 ＆ LIMI 7000口拋棄式 省費高續航"
+    },
+    "hb21-dsp-10-6000": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "油侍 6000口拋棄式（日本都道府縣茶果味） 省費高續航"
+    },
+    "hb21-dsp-11-5000-inf-7500-vaka-7500": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "風暴 5000口（買五送一）＆ INF 7500口 ＆ VAKA 奶茶杯 7500口 省費高續航"
+    },
+    "hb21-dsp-12-hebat-15000-bang-60000-7500": {
+      "catIdx": 8,
+      "catSlug": "hb21-cat-8",
+      "catName": "大口數差旅拋棄式",
+      "title": "喜貝 HEBAT 15000口 ＆ BANG 60000口 ＆ 叮啞 7500口 省費高續航"
+    },
+    "hb21-oil-01-salt-shaq-40mg-40mg-35mg": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "鯊克 SALT SHAQ 40mg ＆ 鯊蒂 40mg ＆ 彩鯊克 35mg 30mL實價瓶"
+    },
+    "hb21-oil-02-dr-hi-salt-lbs-30ml": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "鹽博士一代 DR ＆ 二代 Hi Salt LBS 30mL 30mL實價瓶"
+    },
+    "hb21-oil-03-teacream": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "萃茶／翠茶 Teacream 全系（超涼／微涼／水果茶） 30mL實價瓶"
+    },
+    "hb21-oil-04-30ml-30mg": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "小茶山 30mL ・ 30mg 台灣純茶煙油 30mL實價瓶"
+    },
+    "hb21-oil-05-sandi-fancha-30ml-35mg": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "SANDI FANCHA 梵茶 30mL ・ 35mg 茶韻煙油 30mL實價瓶"
+    },
+    "hb21-oil-06-five-pawns-30ml": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "Five Pawns 五子棋 30mL 美國旗艦煙油 30mL實價瓶"
+    },
+    "hb21-oil-07-sandi-mclin-30ml-35mg": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "SANDI MCLIN 米其林 30mL ・ 35mg 甜點菸草煙油 30mL實價瓶"
+    },
+    "hb21-oil-08-royale-puff-40ml": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "ROYALE PUFF 皇家 40mL 大容量煙油 30mL實價瓶"
+    },
+    "hb21-oil-09-inca-30ml": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "INCA 星冰樂系列 30mL 煙油 30mL實價瓶"
+    },
+    "hb21-oil-10-tnt-35mg-30ml": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "TNT 35mg 經典純菸草系列 30mL 30mL實價瓶"
+    },
+    "hb21-oil-11-airscream-313-30ml": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "Airscream 英國氣泡 313 數字系列 30mL 30mL實價瓶"
+    },
+    "hb21-oil-12-30ml-30mg": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "油侍 30mL ・ 30mg 日系風味煙油 30mL實價瓶"
+    },
+    "hb21-oil-13-bia-30ml-35-50mg-0mg": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "比亞 BIA 30mL 煙油（35–50mg ＆ 0mg 無丁版） 30mL實價瓶"
+    },
+    "hb21-oil-14-lh-lhvapemy-30ml-0mg-35mg": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "LH 馬油（LHVAPEMY 30mL 0mg／35mg） 30mL實價瓶"
+    },
+    "hb21-oil-15-hot-head-30ml": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "Hot Head 暴脾氣 30mL 煙油 30mL實價瓶"
+    },
+    "hb21-oil-16-the-chef-s-brew-30ml": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "THE CHEF'S BREW 廚師 30mL 煙油 30mL實價瓶"
+    },
+    "hb21-oil-17-spaceman-30ml-35mg": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "SPACEMAN 太空人 30mL ・ 35mg 煙油 30mL實價瓶"
+    },
+    "hb21-oil-18-genesis-30ml-0-30-50mg": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "GENESIS 創世紀 30mL（0 ・ 30 ・ 50mg） 30mL實價瓶"
+    },
+    "hb21-oil-19-samele-pure-fruit-summit": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "SAMELE 冰釀 ＆ Pure Fruit 純粹果物 ＆ SUMMIT 薄荷 30mL實價瓶"
+    },
+    "hb21-oil-20-maple-leaf-airwaves-frozen-x": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "Maple Leaf 楓葉 ＆ Airwaves 口香糖 ＆ Frozen X ＆ 日本結冰碳酸 30mL實價瓶"
+    },
+    "hb21-oil-21-0mg-30cc-30cc": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "0mg 調配涼感添加劑（冰角涼劑 30cc ／ 美國犀牛 30cc） 30mL實價瓶"
+    },
+    "hb21-oil-22-eeq-30cc-35mg": {
+      "catIdx": 9,
+      "catSlug": "hb21-cat-9",
+      "catName": "人氣換彈與30mL丁鹽",
+      "title": "EEQ 系列 30cc ・ 35mg 純菸草煙油 30mL實價瓶"
+    }
+  }
+}

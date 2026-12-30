@@ -1,0 +1,4742 @@
+{
+  "generatedAt": "2026-12-28",
+  "standard": "KTskill V3.3 (152-SKU Live Warehouse Master DB — Vape + Heated Tobacco)",
+  "localizationPolicy": {
+    "chatLanguage": "zh-CN (简体中文)",
+    "siteLanguagePolicy": "按目标地区采用本地语言（台湾站严格 100% 台湾繁体中文 zh-TW；香港站 zh-HK；日本站 ja-JP；欧美站 en-US）"
+  },
+  "scopeIncluded": [
+    "device",
+    "pod",
+    "refillable",
+    "empty_pod",
+    "disposable",
+    "oil",
+    "hnb_device",
+    "hnb_stick"
+  ],
+  "scopeExcluded": [
+    "日本岛内纸烟",
+    "机场免税纸烟",
+    "和成天下/富有天下槟榔",
+    "好欢螺/李子柒螺蛳粉",
+    "I.G 鼻吸棒"
+  ],
+  "summary": {
+    "totalLiveProducts": 152,
+    "vapeProducts": 131,
+    "hnbProducts": 21,
+    "readyExistingCdnImages": 70,
+    "readyHarvested1024Images": 82,
+    "totalImagedProducts": 152,
+    "missingImages": 0,
+    "coveragePct": 100,
+    "categoryCounts": {
+      "hnb_device": 16,
+      "hnb_stick": 5,
+      "pod": 14,
+      "device": 23,
+      "disposable": 28,
+      "empty_pod": 18,
+      "refillable": 21,
+      "oil": 27
+    },
+    "firstPartyUploadedCdnImages": 82,
+    "maxCdnUrlChars": 86,
+    "allUrlsUnder203": true
+  },
+  "brandDepthRanking": [
+    {
+      "brandGroup": "精品煙油生態",
+      "totalLines": 22,
+      "readyImgs": 15,
+      "needImgs": 7,
+      "categories": [
+        "oil"
+      ],
+      "sampleProducts": [
+        "鯊克 SALT SHAQ 40mg ＆ 鯊蒂 40mg ＆ 彩鯊克 35mg",
+        "鹽博士一代 DR ＆ 二代 Hi Salt LBS 30mL",
+        "萃茶／翠茶 Teacream 全系（超涼／微涼／水果茶）",
+        "小茶山 30mL / 30mg 台灣純茶煙油",
+        "SANDI FANCHA 梵茶 30mL / 35mg 茶韻煙油"
+      ]
+    },
+    {
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "totalLines": 14,
+      "readyImgs": 2,
+      "needImgs": 12,
+      "categories": [
+        "refillable",
+        "empty_pod"
+      ],
+      "sampleProducts": [
+        "VOOPOO ARGUS G2 30W 阿格斯彩屏主機",
+        "VOOPOO ARGUS 一體成型頂注空倉（0.4/0.7/1.2Ω）",
+        "VOOPOO VMATE E 皮革防塵蓋主機",
+        "VOOPOO VMATE 空倉（0.4/0.7/1.0Ω）",
+        "Uwell Caliburn G4 咖哩棒四代注油主機"
+      ]
+    },
+    {
+      "brandGroup": "MEHA/其他換彈",
+      "totalLines": 12,
+      "readyImgs": 5,
+      "needImgs": 7,
+      "categories": [
+        "pod",
+        "device"
+      ],
+      "sampleProducts": [
+        "MEHA 魅嗨一代 ＆ 五代煙彈",
+        "冰熊 ZGAR 卡帶換彈主機（搭 15000 口卡帶）",
+        "DODO 一代通用主機（500支大貨款）",
+        "SWAG 皮革一代通用主機",
+        "I.G 一代通用主機"
+      ]
+    },
+    {
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "totalLines": 12,
+      "readyImgs": 4,
+      "needImgs": 8,
+      "categories": [
+        "empty_pod",
+        "refillable"
+      ],
+      "sampleProducts": [
+        "OXVA 小蠻牛原廠空倉（0.4/0.6/0.8/1.2Ω）",
+        "小蠻牛通配空倉（ARMOR / 袋裝三入 / BIA 副廠）",
+        "OAX2 ＆ itpod O-Shadow SE 小蠻牛通用主機",
+        "斯萊克 Slyeek 三代（FITPOD X SLYEEK 3）注油主機",
+        "斯萊克 Slyeek 二代 ＆ 四代方形注油主機"
+      ]
+    },
+    {
+      "brandGroup": "大口數拋棄式矩陣",
+      "totalLines": 12,
+      "readyImgs": 7,
+      "needImgs": 5,
+      "categories": [
+        "disposable"
+      ],
+      "sampleProducts": [
+        "比亞 BIA 35000口超大口數拋棄式",
+        "GEEK BAR Pulse X 25000口拋棄式",
+        "FASHION VAPE 16000口拋棄式",
+        "MO 魔盒 12000口拋棄式",
+        "鯊克 SALT SHAQ 7000口拋棄式"
+      ]
+    },
+    {
+      "brandGroup": "SP2S",
+      "totalLines": 9,
+      "readyImgs": 9,
+      "needImgs": 0,
+      "categories": [
+        "pod",
+        "device",
+        "disposable",
+        "empty_pod"
+      ],
+      "sampleProducts": [
+        "SP2S 一代通用煙彈（含英文版／A2倉現貨）",
+        "SP2S 鈦金屬主機（Legend S 傳奇鈦）",
+        "SP2S 國際版／英文版一代主機",
+        "SP2S Pro 陽極噴砂／國際發光主機",
+        "SP2S 一代經典主機"
+      ]
+    },
+    {
+      "brandGroup": "RELX悅刻",
+      "totalLines": 9,
+      "readyImgs": 6,
+      "needImgs": 3,
+      "categories": [
+        "device",
+        "refillable",
+        "empty_pod",
+        "pod",
+        "disposable",
+        "oil"
+      ],
+      "sampleProducts": [
+        "RELX 悅刻 E2 主機（二段調壓）",
+        "RELX PRIME 悅刻開放式煙油主機",
+        "RELX PRIME 開放式空倉（0.6Ω／0.8Ω）",
+        "RELX 悅刻六代煙彈（四五六代通用）",
+        "RELX Creator 悅刻積木 22000口（主機／煙彈／套裝全齊）"
+      ]
+    },
+    {
+      "brandGroup": "Dotmod",
+      "totalLines": 9,
+      "readyImgs": 1,
+      "needImgs": 8,
+      "categories": [
+        "refillable",
+        "empty_pod",
+        "disposable"
+      ],
+      "sampleProducts": [
+        "Dotmod DotPod Max Lite 60W 注油主機套裝",
+        "Dotmod DotPod Plus 35W 彩屏注油主機套裝",
+        "Dotmod DotPod GO 3000mAh 磁吸充電盒套裝",
+        "Dotmod DotPod Pro 35W OLED 注油主機",
+        "Dotmod DotPod Lite 30W 輕量注油主機"
+      ]
+    },
+    {
+      "brandGroup": "ILIA哩亞",
+      "totalLines": 7,
+      "readyImgs": 7,
+      "needImgs": 0,
+      "categories": [
+        "device",
+        "pod",
+        "disposable",
+        "oil"
+      ],
+      "sampleProducts": [
+        "ILIA 哩亞一代普通主機",
+        "ILIA 哩亞皮革主機（含新版二段式調壓）",
+        "ILIA Ultra 5 五代主機",
+        "ILIA 哩亞一代通用煙彈",
+        "ILIA 哩亞五代煙彈"
+      ]
+    },
+    {
+      "brandGroup": "東京魔盒/帝刻",
+      "totalLines": 7,
+      "readyImgs": 2,
+      "needImgs": 5,
+      "categories": [
+        "device",
+        "pod",
+        "disposable",
+        "oil",
+        "refillable",
+        "empty_pod"
+      ],
+      "sampleProducts": [
+        "Tokyo Mohoo Box 東京魔盒主機",
+        "Tokyo Mohoo Box 東京魔盒煙彈（45 口味全齊）",
+        "東京魔盒拋棄式（40+ 口味含無涼＆極冰冰沙）",
+        "東京魔盒 30mL 丁鹽煙油",
+        "TOKYO 東京一代通用煙彈"
+      ]
+    },
+    {
+      "brandGroup": "IQOS/TEREA",
+      "totalLines": 6,
+      "readyImgs": 0,
+      "needImgs": 6,
+      "categories": [
+        "hnb_device",
+        "hnb_stick"
+      ],
+      "sampleProducts": [
+        "IQOS ILUMA i PRIME 旗艦感應加熱主機",
+        "IQOS ILUMA i 標準版感應加熱主機",
+        "IQOS ILUMA i ONE 一體式加熱主機",
+        "日本版 TEREA 感應加熱煙彈（爆珠／原味／黑冰全系）",
+        "韓國版 TEREA 感應加熱煙彈（強涼爆珠／花果全系）"
+      ]
+    },
+    {
+      "brandGroup": "KIS5鎧斯",
+      "totalLines": 6,
+      "readyImgs": 5,
+      "needImgs": 1,
+      "categories": [
+        "device",
+        "pod",
+        "disposable"
+      ],
+      "sampleProducts": [
+        "KIS5 鎧斯一代主機（含鈦色／寶寶色）",
+        "KIS5 鎧斯一代煙彈（糖果）",
+        "KIS5 鎧斯五代專用主機",
+        "KIS5 鎧斯五代專用煙彈（2.8mL）",
+        "KIS5 鎧斯 6500口拋棄式"
+      ]
+    },
+    {
+      "brandGroup": "LANA拉娜",
+      "totalLines": 6,
+      "readyImgs": 6,
+      "needImgs": 0,
+      "categories": [
+        "pod",
+        "device",
+        "disposable"
+      ],
+      "sampleProducts": [
+        "LANA 拉娜一代透明發光煙彈",
+        "LANA 拉娜皮革主機",
+        "LANA 拉娜 7000口拋棄式",
+        "LANA Zolt 8000口拋棄式",
+        "LANA 拉娜 9000口拋棄式"
+      ]
+    },
+    {
+      "brandGroup": "SPUMY思邦迷",
+      "totalLines": 6,
+      "readyImgs": 1,
+      "needImgs": 5,
+      "categories": [
+        "device",
+        "pod",
+        "disposable",
+        "oil"
+      ],
+      "sampleProducts": [
+        "SPUMY Relpod 四五六代通用主機",
+        "SPUMY Relpod 四五六代通用煙彈（2.5mL）",
+        "SPUMY 7500口（特規滿二送主機）",
+        "SPUMY TR 12000口拋棄式",
+        "SPUMY 蘇打系列 30mL 煙油"
+      ]
+    },
+    {
+      "brandGroup": "HiTASTE二回機",
+      "totalLines": 5,
+      "readyImgs": 0,
+      "needImgs": 5,
+      "categories": [
+        "hnb_device"
+      ],
+      "sampleProducts": [
+        "HiTASTE F2 3200mAh 經典二回機",
+        "HiTASTE L1 輕量通勤二回機",
+        "HiTASTE K3 3200mAh 雙模式彩屏二回機",
+        "HiTASTE E40 Pro 旗艦感應二回機（50支超長續航）",
+        "HiTASTE F3 升級款二回機"
+      ]
+    },
+    {
+      "brandGroup": "Fasoul二回機",
+      "totalLines": 4,
+      "readyImgs": 0,
+      "needImgs": 4,
+      "categories": [
+        "hnb_device"
+      ],
+      "sampleProducts": [
+        "Fasoul C2 皮革質感 TEREA 二回機（一彈兩抽）",
+        "Fasoul Q1 Pro 液晶全屏二回機",
+        "Fasoul STELLAR 3D 星空曲面屏二回機",
+        "Fasoul Mate Air（Rejo Mate Air）3D 熱氣流二回機"
+      ]
+    },
+    {
+      "brandGroup": "Ploom/GLO",
+      "totalLines": 4,
+      "readyImgs": 0,
+      "needImgs": 4,
+      "categories": [
+        "hnb_device",
+        "hnb_stick"
+      ],
+      "sampleProducts": [
+        "Ploom AURA 第四代藍牙智慧加熱主機",
+        "Ploom 七星（MEVIUS）＆ 駱駝（CAMEL）加熱煙彈",
+        "EVO 加熱煙彈（Ploom 專用爆珠系列）",
+        "GLO HYPER PRO ＆ PRO+ 螢幕加熱主機"
+      ]
+    },
+    {
+      "brandGroup": "其他二回機",
+      "totalLines": 2,
+      "readyImgs": 0,
+      "needImgs": 2,
+      "categories": [
+        "hnb_device"
+      ],
+      "sampleProducts": [
+        "SIXHILLS1 全家通用二回機",
+        "IRAVE 二回機（黑色大貨款）"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "code": "HNB-01",
+      "brandGroup": "IQOS/TEREA",
+      "cat": "hnb_device",
+      "nameZhTW": "IQOS ILUMA i PRIME 旗艦感應加熱主機",
+      "warehouses": [
+        "倉2"
+      ],
+      "stockNote": "冰鋒藍3/午夜黑5/BEYOND靛藍1",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 4280,
+      "specs": [
+        "Smartcore 電磁感應免清潔",
+        "側邊觸控螢幕＋Pause 暫停模式",
+        "滿電約 20 支連續吸用",
+        "專用 TEREA / SENTIA 煙彈"
+      ],
+      "antiMismatch": "僅適用 TEREA/SENTIA 感應彈，不可插舊款針式煙彈或 Ploom/GLO 彈",
+      "searchQueryForImg": "IQOS ILUMA i PRIME official product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/85636f2d3f314c5ed170534560679004.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-01.jpg",
+      "harvestSourceUrl": "https://kaipeng.com.tw/wp-content/uploads/2026/12/PDP_iluma_i_prime_product_card_1.png",
+      "sourcePixelDim": "620x620",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 145131,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-02",
+      "brandGroup": "IQOS/TEREA",
+      "cat": "hnb_device",
+      "nameZhTW": "IQOS ILUMA i 標準版感應加熱主機",
+      "warehouses": [
+        "倉2"
+      ],
+      "stockNote": "冰鋒藍3/午夜黑2/酒紅1/青葉綠1",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 3280,
+      "specs": [
+        "Smartcore 無刀片感應加熱",
+        "觸控狀態屏＋暫停功能",
+        "滿電約 20 支",
+        "專用 TEREA / SENTIA"
+      ],
+      "antiMismatch": "專用 TEREA 感應彈，與 Ploom/GLO 互不相容",
+      "searchQueryForImg": "IQOS ILUMA i standard kit product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/78e66d0354de00f2269a7d8c9b05155e.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-02.jpg",
+      "harvestSourceUrl": "https://kaipeng.com.tw/wp-content/uploads/2026/07/IQOS-ILUMA-i-主機_台灣現貨.png",
+      "sourcePixelDim": "843x842",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 247235,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-03",
+      "brandGroup": "IQOS/TEREA",
+      "cat": "hnb_device",
+      "nameZhTW": "IQOS ILUMA i ONE 一體式加熱主機",
+      "warehouses": [
+        "倉2",
+        "倉9"
+      ],
+      "stockNote": "午夜黑24/電光紫4（大量現貨）",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 2480,
+      "specs": [
+        "輕巧一體成型",
+        "滿電約 20 支連續抽",
+        "自動啟動感應加熱",
+        "專用 TEREA / SENTIA"
+      ],
+      "antiMismatch": "一體機無外盒充電艙，專用 TEREA 彈",
+      "searchQueryForImg": "IQOS ILUMA i ONE midnight black violet product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/3552fd54ad751233c7fd5a44e7f712da.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-03.jpg",
+      "harvestSourceUrl": "https://kaipeng.com.tw/wp-content/uploads/2026/12/IQOSILUMAiONEBEYONDLE-pmi.png",
+      "sourcePixelDim": "600x600",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 110183,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-04",
+      "brandGroup": "IQOS/TEREA",
+      "cat": "hnb_stick",
+      "nameZhTW": "日本版 TEREA 感應加熱煙彈（爆珠／原味／黑冰全系）",
+      "warehouses": [
+        "倉1",
+        "倉2",
+        "倉9"
+      ],
+      "stockNote": "20+ 口味數百條／單包大貨（綠洲/日光/花香/藍莓/麝香葡萄/黑薄荷爆珠等）",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 2580,
+      "specs": [
+        "日本原裝 TEREA（整條 10 包／倉9支援單包）",
+        "內置金屬感應片",
+        "專用 IQOS ILUMA / 二回機"
+      ],
+      "antiMismatch": "不可用於舊款 IQOS 3 DUO 針式機，僅供 ILUMA 與 TEREA 二回機使用",
+      "searchQueryForImg": "IQOS TEREA Japan Oasis Pearl Sun Pearl product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/277726278d523f56edd381b47511515e.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-04.jpg",
+      "harvestSourceUrl": "https://kaipeng.com.tw/wp-content/uploads/2026/06/terea-japan-edition-collection-banner-1000x1000-1.jpg",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 152570,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-05",
+      "brandGroup": "IQOS/TEREA",
+      "cat": "hnb_stick",
+      "nameZhTW": "韓國版 TEREA 感應加熱煙彈（強涼爆珠／花果全系）",
+      "warehouses": [
+        "倉1",
+        "倉2",
+        "倉9"
+      ],
+      "stockNote": "15+ 口味超大量大貨（綠洲390+/日光173+/黑冰莓果182+）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 2350,
+      "specs": [
+        "韓國原裝 TEREA（整條 10 包／倉9支援單包）",
+        "涼感更強、高 CP 爆珠口味",
+        "專用 IQOS ILUMA / 二回機"
+      ],
+      "antiMismatch": "僅供 ILUMA 與 TEREA 相容二回機使用",
+      "searchQueryForImg": "IQOS TEREA Korea Oasis Pearl Black Purple product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/a12739c34e14259b3a9639426b9d2db9.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-05.jpg",
+      "harvestSourceUrl": "https://kaipeng.com.tw/wp-content/uploads/2026/06/terea-korea-edition-detail-banner-1000x1000-1.jpg",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 179331,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-06",
+      "brandGroup": "IQOS/TEREA",
+      "cat": "hnb_stick",
+      "nameZhTW": "亞洲版 TEREA 感應加熱煙彈（丁香／太陽爆珠）",
+      "warehouses": [
+        "倉1"
+      ],
+      "stockNote": "太陽爆珠 2 條（其餘待補）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 2150,
+      "specs": [
+        "亞洲版高性價比 TEREA",
+        "專用 IQOS ILUMA / 二回機"
+      ],
+      "antiMismatch": "口味結構與日韓版略有差異，下單前核對版本",
+      "searchQueryForImg": "IQOS TEREA Asia Sun Pearl clove product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/3b28a4efacc41e5b8251d21ac8b773c3.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-06.jpg",
+      "harvestSourceUrl": "https://kaipeng.com.tw/wp-content/uploads/2026/06/erea-asia-edition-collection-banner-1000x1000-1.jpg",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 142944,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-07",
+      "brandGroup": "Fasoul二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "Fasoul C2 皮革質感 TEREA 二回機（一彈兩抽）",
+      "warehouses": [
+        "倉2",
+        "倉9"
+      ],
+      "stockNote": "9色 130+ 支超大現貨（灰28/棕23/薄荷綠16/黑15/藍14/天藍10/粉10）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 2880,
+      "specs": [
+        "1850mAh 電池",
+        "96g 金屬＋皮革機身",
+        "滿電約 20 支",
+        "支援 TEREA 一彈兩抽省一半耗材費"
+      ],
+      "antiMismatch": "專為 IQOS TEREA/SENTIA 設計，支援全新彈與複吸殘支",
+      "searchQueryForImg": "Fasoul C2 heated tobacco device product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/29539a8f469836c7a153316d87afee75.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-07.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/10/Fasoul_C2_二回機_宣傳主圖.jpg",
+      "sourcePixelDim": "1000x1000",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 238894,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-08",
+      "brandGroup": "Fasoul二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "Fasoul Q1 Pro 液晶全屏二回機",
+      "warehouses": [
+        "倉2"
+      ],
+      "stockNote": "黑15 / 白13 現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 2250,
+      "specs": [
+        "1800mAh 電池（83g）",
+        "全屏液晶顯示",
+        "Regular(16口)/Eco(12口)雙模式",
+        "相容 TEREA 一彈兩抽"
+      ],
+      "antiMismatch": "僅相容 TEREA/SENTIA，限用 5V/1A 慢充",
+      "searchQueryForImg": "Fasoul Q1 Pro device TEREA product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/80acb85be7fdeba8c7208cdc90080220.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-08.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/10/現貨-Fasoul-Q1加熱煙機-商品主圖_Terea專用現貨.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 77971,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-09",
+      "brandGroup": "Fasoul二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "Fasoul STELLAR 3D 星空曲面屏二回機",
+      "warehouses": [
+        "倉2",
+        "倉3"
+      ],
+      "stockNote": "5色 27支現貨（星際黑/珍珠白/水晶紅/淺天藍/寶石藍）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 2380,
+      "specs": [
+        "1950mAh 大電池",
+        "3D 星空曲面屏",
+        "最高約 25 支續航、25 秒預熱",
+        "相容 TEREA 一彈兩抽"
+      ],
+      "antiMismatch": "僅相容 TEREA/SENTIA",
+      "searchQueryForImg": "Fasoul Stellar 3D screen device product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/d27bc6b817d9a8b57026704b5299d608.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-09.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/10/Fasoul-STELLAR-3D回機_主圖.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 104784,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-10",
+      "brandGroup": "Fasoul二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "Fasoul Mate Air（Rejo Mate Air）3D 熱氣流二回機",
+      "warehouses": [
+        "倉2"
+      ],
+      "stockNote": "4色 16支現貨（黎明銀/午夜灰/極光紫/日落金）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 2780,
+      "specs": [
+        "1600mAh 輕量鋁合金",
+        "3D 熱氣流均勻加熱",
+        "滿電約 20 支",
+        "相容 TEREA 一彈兩抽"
+      ],
+      "antiMismatch": "僅相容 TEREA/SENTIA",
+      "searchQueryForImg": "Fasoul Mate Air Rejo heated device product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/0e391dd9cecbc5f1c1f844d4b731794e.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-10.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/10/Fasoul-Mate-Air-二回機-宣傳主圖-1000x1000-1.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 76427,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-11",
+      "brandGroup": "HiTASTE二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "HiTASTE F2 3200mAh 經典二回機",
+      "warehouses": [
+        "倉2",
+        "倉3"
+      ],
+      "stockNote": "5色 165支超大現貨（銀55/黑金53/灰47/紫9）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 1980,
+      "specs": [
+        "3200mAh 超大電池",
+        "滿電約 30 支",
+        "支援 TEREA 一彈兩抽高 CP",
+        "限用 5V/1A 慢充"
+      ],
+      "antiMismatch": "專供 TEREA/SENTIA，不可插舊款針式彈",
+      "searchQueryForImg": "HiTASTE F2 TEREA compatible device product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/655b52101a9a1d61e1ea5da5662b6187.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-11.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/10/HiTASTE_F2_二回機_四款顏色介紹.jpg",
+      "sourcePixelDim": "1000x1000",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 144774,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-12",
+      "brandGroup": "HiTASTE二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "HiTASTE L1 輕量通勤二回機",
+      "warehouses": [
+        "倉2",
+        "倉3"
+      ],
+      "stockNote": "4色 92支大貨（黑36/粉32/白21/綠3）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 1580,
+      "specs": [
+        "輕量化隨身機身",
+        "滿電約 26 支",
+        "雙段加熱一彈兩抽",
+        "相容 TEREA"
+      ],
+      "antiMismatch": "專供 TEREA/SENTIA",
+      "searchQueryForImg": "HiTASTE L1 TEREA device product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/efe94ce07ae671066114c5b6b05a073d.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-12.jpg",
+      "harvestSourceUrl": "https://kaipeng.com.tw/wp-content/uploads/2026/10/HiTASTE-L1-二回機_白色主機_商品主圖.jpg",
+      "sourcePixelDim": "1000x1000",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 52148,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-13",
+      "brandGroup": "HiTASTE二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "HiTASTE K3 3200mAh 雙模式彩屏二回機",
+      "warehouses": [
+        "倉2"
+      ],
+      "stockNote": "4色 52支現貨（黑23/綠13/銀8/紫8）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 2150,
+      "specs": [
+        "3200mAh 大電池",
+        "M1 新彈／M2 複吸雙階段模式",
+        "液晶螢幕、約 30 支續航"
+      ],
+      "antiMismatch": "專供 TEREA/SENTIA",
+      "searchQueryForImg": "HiTASTE K3 TEREA device product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/39c5b5bebc3dbb433489943d7394d839.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-13.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/12/HITASTE-K3二回機_四色可選_台灣現貨.jpg",
+      "sourcePixelDim": "1600x1600",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 144275,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-14",
+      "brandGroup": "HiTASTE二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "HiTASTE E40 Pro 旗艦感應二回機（50支超長續航）",
+      "warehouses": [
+        "倉2",
+        "倉3"
+      ],
+      "stockNote": "5色現貨（黑7/綠4/灰2/銀1/藍可出）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 2280,
+      "specs": [
+        "3200mAh 旗艦電池",
+        "最高約 50 支續航",
+        "無刀片電磁感應＋LED 屏＋烘乾除濕模式"
+      ],
+      "antiMismatch": "專供 TEREA/SENTIA",
+      "searchQueryForImg": "HiTASTE E40 Pro induction device product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/4044eca9d7c49acc66e692d3cf4abec7.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-14.jpg",
+      "harvestSourceUrl": "https://kaipeng.com.tw/wp-content/uploads/2026/10/HiTaste-E40-Pro_二回機_藍色單桿展示.png",
+      "sourcePixelDim": "720x720",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 39368,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-15",
+      "brandGroup": "HiTASTE二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "HiTASTE F3 升級款二回機",
+      "warehouses": [
+        "倉2"
+      ],
+      "stockNote": "4色均可出（黑/灰/橙/紫）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 2080,
+      "specs": [
+        "F2 升級迭代款",
+        "多色鋁合金外觀",
+        "支援 TEREA 一彈兩抽"
+      ],
+      "antiMismatch": "專供 TEREA/SENTIA",
+      "searchQueryForImg": "HiTASTE F3 heated tobacco device product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/c4c7603c6208205c37c306db2205432d.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-15.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/12/HITASTE-F3-二回機_四色參考圖_台灣現貨供應.jpg",
+      "sourcePixelDim": "1000x1000",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 136588,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-16",
+      "brandGroup": "其他二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "SIXHILLS1 全家通用二回機",
+      "warehouses": [
+        "倉3"
+      ],
+      "stockNote": "5色 103支大貨（極簡白31/尊貴黑22/澄橙21/亮紅20/夢幻紫9）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 1680,
+      "specs": [
+        "高人氣二回機",
+        "支援 TEREA 複吸",
+        "5款潮流配色"
+      ],
+      "antiMismatch": "限用 5V/1A 充電，勿與非規格煙彈混用",
+      "searchQueryForImg": "SIXHILLS1 heated tobacco device product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/ce2ccbb59d6f1205f32e458a566f2f2e.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-16.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/12/SIXHILL_S1_二回機_二次加熱煙主機推薦_六色可選.png",
+      "sourcePixelDim": "843x837",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 281513,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-17",
+      "brandGroup": "其他二回機",
+      "cat": "hnb_device",
+      "nameZhTW": "IRAVE 二回機（黑色大貨款）",
+      "warehouses": [
+        "倉9"
+      ],
+      "stockNote": "黑色 180 支大貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 1580,
+      "specs": [
+        "高 CP 入門二回機",
+        "相容 TEREA 煙彈一彈兩抽"
+      ],
+      "antiMismatch": "限用 5V/1A 慢充",
+      "searchQueryForImg": "IRAVE heated tobacco device TEREA product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/401d12bb4e66c75f7cb10aeceb7a2fa8.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-17.jpg",
+      "harvestSourceUrl": "https://jry2.xiaoke89.com/wp-content/uploads/2026/05/IRAVE加熱煙機-scaled.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 188301,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-18",
+      "brandGroup": "Ploom/GLO",
+      "cat": "hnb_device",
+      "nameZhTW": "Ploom AURA 第四代藍牙智慧加熱主機",
+      "warehouses": [
+        "倉2"
+      ],
+      "stockNote": "3色 35支現貨（黑12/玫瑰金12/海軍藍11，備註價+100）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 2180,
+      "specs": [
+        "約 2000mAh 電池（19–27 支續航）",
+        "4 種加熱模式＋藍牙 App 自訂",
+        "插入自動預熱",
+        "專用 EVO / MEVIUS 七星 / CAMEL 駱駝煙彈"
+      ],
+      "antiMismatch": "僅對應 JT Ploom 煙彈（七星/駱駝/EVO），與 IQOS TEREA 互不相容！",
+      "searchQueryForImg": "Ploom AURA device JTI navy black rose gold product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/3354b0154e7fb45629f4cd9901fcded9.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-18.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/12/JT-Ploom-AURA__加熱煙主機_商品主圖.png",
+      "sourcePixelDim": "1254x1254",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 192698,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-19",
+      "brandGroup": "Ploom/GLO",
+      "cat": "hnb_stick",
+      "nameZhTW": "Ploom 七星（MEVIUS）＆ 駱駝（CAMEL）加熱煙彈",
+      "warehouses": [
+        "倉1"
+      ],
+      "stockNote": "七星6味30條現貨（濃郁原味9/西洋梨6/濃原味5/藍莓5/麝香葡萄4）＋駱駝藍莓4",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 2480,
+      "specs": [
+        "日本 JT 原裝 Ploom 專用彈（10包/條）",
+        "爆珠果香與七星經典原味"
+      ],
+      "antiMismatch": "僅適用 Ploom X / Ploom AURA，不可插 IQOS",
+      "searchQueryForImg": "Ploom MEVIUS CAMEL sticks Japan product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/e159fc941e71819e2b296eab756bf272.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-19.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/12/PLOOM七星、駱駝_商品主圖.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 207851,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-20",
+      "brandGroup": "Ploom/GLO",
+      "cat": "hnb_stick",
+      "nameZhTW": "EVO 加熱煙彈（Ploom 專用爆珠系列）",
+      "warehouses": [
+        "倉1"
+      ],
+      "stockNote": "香蕉爆珠10 / 草莓巧克力薄荷爆珠8 現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 2550,
+      "specs": [
+        "JT 新世代 EVO 專用加熱彈",
+        "特色香蕉／草莓巧克力薄荷爆珠"
+      ],
+      "antiMismatch": "屬 Ploom 加熱菸彈，請勿與電子煙『EVO 鬼滅之刃主機』混淆！",
+      "searchQueryForImg": "EVO Ploom tobacco sticks banana berry product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/7745bedcca157aa04fd7af00e701d819.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-20.jpg",
+      "harvestSourceUrl": "https://dpa69.com/wp-content/uploads/2026/10/ploom-evo.jpeg",
+      "sourcePixelDim": "447x447",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 84863,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "HNB-21",
+      "brandGroup": "Ploom/GLO",
+      "cat": "hnb_device",
+      "nameZhTW": "GLO HYPER PRO ＆ PRO+ 螢幕加熱主機",
+      "warehouses": [
+        "倉2"
+      ],
+      "stockNote": "PRO 黑7/藍6 ＋ PRO+ 黑2 現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 2580,
+      "specs": [
+        "HeatSelect 標準／Boost 雙模式",
+        "EASYVIEW 高亮螢幕",
+        "15 秒快速預熱、約 20 次續航",
+        "專用 neo 系列粗支加熱彈"
+      ],
+      "antiMismatch": "僅適用 GLO neo 煙彈，與 IQOS TEREA / Ploom 互不相容",
+      "searchQueryForImg": "GLO HYPER PRO device black blue product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/6e326b7015ab9ed2da16d1da3d40a8d3.jpg",
+      "local1024Path": "image-library/standardized_1024/HNB-21.jpg",
+      "harvestSourceUrl": "https://jry2.xiaoke89.com/wp-content/uploads/2026/05/glo-hyper-pro主機.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 84554,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "SP2-01",
+      "brandGroup": "SP2S",
+      "cat": "pod",
+      "nameZhTW": "SP2S 一代通用煙彈（含英文版／A2倉現貨）",
+      "warehouses": [
+        "倉2",
+        "倉4",
+        "倉5",
+        "倉6",
+        "倉9",
+        "A2倉"
+      ],
+      "stockNote": "六倉聯動大貨（20+ 熱門口味有貨）",
+      "existingSid": 1,
+      "hasExcelImg": false,
+      "basePriceTwd": 330,
+      "specs": [
+        "一代通用槽口 3顆裝",
+        "2.0mL 陶瓷芯"
+      ],
+      "antiMismatch": "不適用 New Max 專彈主機",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/001_SP2S_%E7%85%99%E5%BD%88_(%E4%B8%80%E4%BB%A3%E9%80%9A%E7%94%A8%E7%85%99%E5%BD%88)/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614939654.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "SP2-02",
+      "brandGroup": "SP2S",
+      "cat": "device",
+      "nameZhTW": "SP2S 鈦金屬主機（Legend S 傳奇鈦）",
+      "warehouses": [
+        "倉6",
+        "倉9"
+      ],
+      "stockNote": "倉6 13色全現貨＋倉9多色現貨",
+      "existingSid": 41,
+      "hasExcelImg": false,
+      "basePriceTwd": 620,
+      "specs": [
+        "電鍍鈦防指紋",
+        "380mAh",
+        "快插拔3次切 8W/9W",
+        "一代通用"
+      ],
+      "antiMismatch": "與 New Max 專彈互不相容",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/041_SP2S%E9%88%A6%E9%87%91%E5%B1%AC%E4%B8%BB%E6%A9%9F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614954458.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "SP2-03",
+      "brandGroup": "SP2S",
+      "cat": "device",
+      "nameZhTW": "SP2S 國際版／英文版一代主機",
+      "warehouses": [
+        "倉5",
+        "倉6",
+        "倉9"
+      ],
+      "stockNote": "三倉 10+ 色現貨",
+      "existingSid": 40,
+      "hasExcelImg": false,
+      "basePriceTwd": 580,
+      "specs": [
+        "一代通用槽口",
+        "380mAh Type-C 5V/1A"
+      ],
+      "antiMismatch": "一代槽口，不插五六代彈",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/040_SP2S_%E5%9C%8B%E9%9A%9B%E7%89%88%E4%B8%BB%E6%A9%9F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614953483.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "SP2-04",
+      "brandGroup": "SP2S",
+      "cat": "device",
+      "nameZhTW": "SP2S Pro 陽極噴砂／國際發光主機",
+      "warehouses": [
+        "倉4",
+        "倉9"
+      ],
+      "stockNote": "倉9 星空藍61/森翠綠1、倉4 2色現貨",
+      "existingSid": 120,
+      "hasExcelImg": false,
+      "basePriceTwd": 550,
+      "specs": [
+        "陽極噴砂親膚手感",
+        "一代通用槽口"
+      ],
+      "antiMismatch": "一代通用，限用 5V/1A",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/120_SP2S_PRO%E4%B8%80%E4%BB%A3%E9%9B%BB%E5%AD%90%E7%85%99%E4%B8%BB%E6%A9%9F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615209166.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "SP2-05",
+      "brandGroup": "SP2S",
+      "cat": "device",
+      "nameZhTW": "SP2S 一代經典主機",
+      "warehouses": [
+        "倉2",
+        "倉4",
+        "倉9"
+      ],
+      "stockNote": "多倉黑/白/黑武士/丁香紫現貨",
+      "existingSid": 3,
+      "hasExcelImg": false,
+      "basePriceTwd": 520,
+      "specs": [
+        "一代通用入門主機",
+        "限用 5V/1A 慢充"
+      ],
+      "antiMismatch": "一代通用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/003_SP2S%E4%B8%80%E4%BB%A3%E4%B8%BB%E6%A9%9F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614940106.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "SP2-06",
+      "brandGroup": "SP2S",
+      "cat": "device",
+      "nameZhTW": "SP2S 聖誕限定版主機",
+      "warehouses": [
+        "倉9"
+      ],
+      "stockNote": "山染青12/鈦藍5/黑武士1 現貨",
+      "existingSid": 13,
+      "hasExcelImg": false,
+      "basePriceTwd": 600,
+      "specs": [
+        "限定配色外觀",
+        "一代通用磁吸接口"
+      ],
+      "antiMismatch": "限定配色庫存售完不補",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/013_SP2S_%E8%81%96%E8%AA%95%E9%99%90%E5%AE%9A%E7%89%88%E4%B8%BB%E6%A9%9F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614945780.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "SP2-07",
+      "brandGroup": "SP2S",
+      "cat": "disposable",
+      "nameZhTW": "SP2S GLO 7000口拋棄式電子煙",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "13 口味全現貨",
+      "existingSid": 23,
+      "hasExcelImg": false,
+      "basePriceTwd": 350,
+      "specs": [
+        "標稱 7000 口",
+        "Type-C 5V/1A 可充"
+      ],
+      "antiMismatch": "一體成型不可注油",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_CDN_EXISTING",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/023_SP2S_GLO_7000%E5%8F%A3%E4%B8%80%E6%AC%A1%E6%80%A7%E9%9B%BB%E5%AD%90%E7%85%99%E6%8B%8B%E6%A3%84%E5%BC%8F/01_main_recomposed.jpg",
+      "finalImageType": "existing_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/6b9cb3a6a4bdc82e/fe83302bea2c2c2cc863703e3b1dec39.jpg",
+      "urlLengthChars": 86,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "SP2-08",
+      "brandGroup": "SP2S",
+      "cat": "disposable",
+      "nameZhTW": "SP2S 12000口大口數拋棄式",
+      "warehouses": [
+        "倉7"
+      ],
+      "stockNote": "可樂/檸檬海鹽/鐵觀音/菸草 現貨",
+      "existingSid": 86,
+      "hasExcelImg": false,
+      "basePriceTwd": 450,
+      "specs": [
+        "標稱 12000 口",
+        "0.65 係數差旅長續航"
+      ],
+      "antiMismatch": "限用 5V/1A 慢充",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_CDN_EXISTING",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/086_SP2S%E6%8B%8B%E6%A3%84%E5%BC%8F12000%E5%8F%A3%E4%B8%80%E6%AC%A1%E6%80%A7%E9%9B%BB%E5%AD%90%E7%85%99/01_main_recomposed.jpg",
+      "finalImageType": "existing_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/6b9cb3a6a4bdc82e/5e234cac845791e7364c2ccbdb97d972.jpg",
+      "urlLengthChars": 86,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "SP2-09",
+      "brandGroup": "SP2S",
+      "cat": "empty_pod",
+      "nameZhTW": "一代通用注油空倉全系（TUTX 1.3/1.6ml・LANA 1.6ml・2.0ml側灌・五代1.2ml）",
+      "warehouses": [
+        "倉3"
+      ],
+      "stockNote": "7 款全數有貨",
+      "existingSid": 85,
+      "hasExcelImg": false,
+      "basePriceTwd": 320,
+      "specs": [
+        "1.3/1.6/2.0mL 發光與不發光版",
+        "陶瓷芯注油八分滿靜置 10 分鐘"
+      ],
+      "antiMismatch": "務必區分一代通用空倉 vs 五代 1.2ml 底注空倉",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/085_SP2S_%E6%80%9D%E5%8D%9A%E7%91%9E%E4%B8%80%E4%BB%A31.3ml%E7%A9%BA%E7%85%99%E5%BD%88/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615151633.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "RLX-01",
+      "brandGroup": "RELX悅刻",
+      "cat": "device",
+      "nameZhTW": "RELX 悅刻 E2 主機（二段調壓）",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "黑／灰 現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 650,
+      "specs": [
+        "380mAh",
+        "二段功率切換",
+        "相容 4/5/6 代 2.0mL 煙彈",
+        "限用 5V/1A"
+      ],
+      "antiMismatch": "六代 Infinity 2 待補貨期間首選悅刻官方現貨機",
+      "searchQueryForImg": "RELX Essential 2 E2 pod device black grey product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/0365f134002692dda5bf3fd891497867.jpg",
+      "local1024Path": "image-library/standardized_1024/RLX-01.jpg",
+      "harvestSourceUrl": "https://dpa69.com/wp-content/uploads/2026/12/relx-essential-2-1-w70-48232.jpg",
+      "sourcePixelDim": "2048x2048",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 31909,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "RLX-02",
+      "brandGroup": "RELX悅刻",
+      "cat": "refillable",
+      "nameZhTW": "RELX PRIME 悅刻開放式煙油主機",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "啞黑／灰藍 現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 1150,
+      "specs": [
+        "1000mAh",
+        "最高 35W",
+        "2–3mL 雙網格開放空倉",
+        "限用 5V/1A"
+      ],
+      "antiMismatch": "開放注油主機，不可插封閉式 4/5/6 代彈",
+      "searchQueryForImg": "RELX Prime open pod kit matte black blue product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/f163ed72911430443c8acd7784e2487c.jpg",
+      "local1024Path": "image-library/standardized_1024/RLX-02.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/09/RELX-Prime-Kit-註油主機套裝.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 148691,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "RLX-03",
+      "brandGroup": "RELX悅刻",
+      "cat": "empty_pod",
+      "nameZhTW": "RELX PRIME 開放式空倉（0.6Ω／0.8Ω）",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "0.6Ω / 0.8Ω 全有貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 380,
+      "specs": [
+        "Dual Mesh 雙網芯",
+        "0.6Ω / 0.8Ω 兩阻值"
+      ],
+      "antiMismatch": "僅適用 RELX PRIME 開放主機",
+      "searchQueryForImg": "RELX Prime replacement pod cartridge 0.6 0.8 ohm product image",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/0648c50f39f091787e8a8d96ca6545c4.jpg",
+      "local1024Path": "image-library/standardized_1024/RLX-03.jpg",
+      "harvestSourceUrl": "https://dpa69.com/wp-content/uploads/2026/08/relx-prime-pro-cartridge-0-8ohm-featured-2048.png",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 87964,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "RLX-04",
+      "brandGroup": "RELX悅刻",
+      "cat": "pod",
+      "nameZhTW": "RELX 悅刻六代煙彈（四五六代通用）",
+      "warehouses": [
+        "倉6",
+        "倉8",
+        "倉9"
+      ],
+      "stockNote": "倉6/9 橘子汽水/香芋/黃金奇異果/樹頂蘋果/海鹽/芒果/草莓等有貨",
+      "existingSid": 50,
+      "hasExcelImg": false,
+      "basePriceTwd": 420,
+      "specs": [
+        "2.0mL 迷宮防漏",
+        "適用 4/5/6 代與 E2 主機"
+      ],
+      "antiMismatch": "不可插一代通用主機",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/050_RELX_%E6%82%85%E5%88%BB%E5%85%AD%E4%BB%A3%E7%85%99%E5%BD%88_(Pod_Pro_2)/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614956339.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "RLX-05",
+      "brandGroup": "RELX悅刻",
+      "cat": "disposable",
+      "nameZhTW": "RELX Creator 悅刻積木 22000口（主機／煙彈／套裝全齊）",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "19 口味＋積木主機＋3 款套裝全現貨",
+      "existingSid": 42,
+      "hasExcelImg": false,
+      "basePriceTwd": 480,
+      "specs": [
+        "拼接換彈 22000 口",
+        "12–22W 五段調壓",
+        "限用 5V/1A"
+      ],
+      "antiMismatch": "積木專用拼接系統，獨立於六代小煙",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/042_RELX_Creator_22000_%E6%82%85%E5%88%BB%E7%A9%8D%E6%9C%A8%E9%9B%BB%E5%AD%90%E7%85%99/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614954593.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "RLX-06",
+      "brandGroup": "RELX悅刻",
+      "cat": "disposable",
+      "nameZhTW": "RELX 悅刻 X-BOX 換彈式 16000口（主機＋29口味全齊）",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "29 口味＋5 色主機全現貨",
+      "existingSid": 45,
+      "hasExcelImg": false,
+      "basePriceTwd": 420,
+      "specs": [
+        "X-BOX 大倉換彈系統",
+        "29 款人氣茶果冰味"
+      ],
+      "antiMismatch": "X-BOX 專屬卡槽，不可與積木混插",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_CDN_EXISTING",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/045_RELX_X-BOX_%E6%8F%9B%E5%BD%88%E5%BC%8F%E9%9B%BB%E5%AD%90%E7%85%99%EF%BC%88%E4%B8%BB%E6%A9%9F%2B%E7%85%99%E5%BD%88%EF%BC%89%E6%8B%8B%E6%A3%84%E5%BC%8F/01_main_recomposed.jpg",
+      "finalImageType": "existing_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/6b9cb3a6a4bdc82e/8e34d6898acbb47e33c0ab02c188a57c.jpg",
+      "urlLengthChars": 86,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "RLX-07",
+      "brandGroup": "RELX悅刻",
+      "cat": "disposable",
+      "nameZhTW": "RELX 悅刻 SG 12000口拋棄式",
+      "warehouses": [
+        "倉2",
+        "倉6",
+        "倉8",
+        "倉11其他"
+      ],
+      "stockNote": "倉6/11 13 口味全現貨",
+      "existingSid": 27,
+      "hasExcelImg": false,
+      "basePriceTwd": 380,
+      "specs": [
+        "標稱 12000 口",
+        "Type-C 5V/1A 可充"
+      ],
+      "antiMismatch": "一體拋棄不可換彈",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/027_RELX_Smash_Go_12000_%E4%B8%80%E6%AC%A1%E6%80%A7%E9%9B%BB%E5%AD%90%E7%85%99/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614950283.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "RLX-08",
+      "brandGroup": "RELX悅刻",
+      "cat": "disposable",
+      "nameZhTW": "RELX 悅刻 GA 8000口拋棄式",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "藍莓菸草／經典菸草 現貨",
+      "existingSid": 10,
+      "hasExcelImg": false,
+      "basePriceTwd": 360,
+      "specs": [
+        "標稱 8000 口",
+        "經典菸草系列現貨"
+      ],
+      "antiMismatch": "一體拋棄式",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/010_RELX_GA8000_%E4%B8%80%E6%AC%A1%E6%80%A7%E9%9B%BB%E5%AD%90%E7%85%99%E6%8B%8B%E6%A3%84%E5%BC%8F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614944667.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "RLX-09",
+      "brandGroup": "RELX悅刻",
+      "cat": "oil",
+      "nameZhTW": "RELX 悅刻 30mL / 35mg 丁鹽煙油",
+      "warehouses": [
+        "倉3",
+        "倉6"
+      ],
+      "stockNote": "倉6 5口味＋倉3 2口味現貨",
+      "existingSid": 43,
+      "hasExcelImg": false,
+      "basePriceTwd": 430,
+      "specs": [
+        "30mL / 35mg 丁鹽",
+        "適用 0.8–1.2Ω 開放式注油小煙"
+      ],
+      "antiMismatch": "開放式專用煙油，不可灌入封閉一次彈",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/043_RELX%E7%85%99%E6%B2%B9/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614954614.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "DOT-01",
+      "brandGroup": "Dotmod",
+      "cat": "refillable",
+      "nameZhTW": "Dotmod DotPod Max Lite 60W 注油主機套裝",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "stockNote": "6 色全現貨",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 1680,
+      "specs": [
+        "2100mAh 超大電池",
+        "5–60W 可調",
+        "5.0mL 大油倉",
+        "相容 0.4/0.6/1.0Ω 一體芯"
+      ],
+      "antiMismatch": "使用 Max 專屬倉芯，與 DotPod 2mL 倉互不相容",
+      "searchQueryForImg": "Dotmod DotPod Max Lite kit official product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/ec2228a95eff480798bb4f6852136d66.jpg",
+      "local1024Path": "image-library/standardized_1024/DOT-01.jpg",
+      "harvestSourceUrl": "https://dpa69.com/wp-content/uploads/2026/12/dpa-savoy-card-v1-47029-w70-48839.jpg",
+      "sourcePixelDim": "2048x2048",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 67223,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "DOT-02",
+      "brandGroup": "Dotmod",
+      "cat": "refillable",
+      "nameZhTW": "Dotmod DotPod Plus 35W 彩屏注油主機套裝",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "stockNote": "4 色現貨（灰金/暗灰/松石綠/薰衣草紫）",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 1480,
+      "specs": [
+        "1500mAh",
+        "35W 彩屏",
+        "3.0mL 五層防漏倉",
+        "0.4/0.8/1.2Ω"
+      ],
+      "antiMismatch": "僅對應 DotPod Plus 3.0mL 專屬空倉",
+      "searchQueryForImg": "Dotmod DotPod Plus pod kit official product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/01475f261b3b218d2196b38b31f4579e.jpg",
+      "local1024Path": "image-library/standardized_1024/DOT-02.jpg",
+      "harvestSourceUrl": "https://dpa69.com/wp-content/uploads/2026/05/dotmod-dotpod-plus-neihandianchi-3dc63cbf.jpg",
+      "sourcePixelDim": "1110x1110",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 47432,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "DOT-03",
+      "brandGroup": "Dotmod",
+      "cat": "refillable",
+      "nameZhTW": "Dotmod DotPod GO 3000mAh 磁吸充電盒套裝",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "5 色全現貨（灰/銀/黑/藍/紅）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 1880,
+      "specs": [
+        "主機 650mAh ＋ 磁吸盒 2350mAh ＝ 3000mAh",
+        "16–22W 自動匹配",
+        "2.0mL DotPod 通用倉"
+      ],
+      "antiMismatch": "與 Pro/Lite 共用 2.0mL 空倉",
+      "searchQueryForImg": "Dotmod DotPod Go powerbank kit product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/329180fffe48bd62a65b3825e0c22d6d.jpg",
+      "local1024Path": "image-library/standardized_1024/DOT-03.jpg",
+      "harvestSourceUrl": "https://lana-candy.com/wp-content/uploads/2026/04/Dotmod-佩特里-DotPod-GO-主機.jpg",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 104949,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "DOT-04",
+      "brandGroup": "Dotmod",
+      "cat": "refillable",
+      "nameZhTW": "Dotmod DotPod Pro 35W OLED 注油主機",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "藍／棕／橘 現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 1380,
+      "specs": [
+        "1000mAh",
+        "5–35W OLED 屏",
+        "2.0mL 側注倉（0.6/0.8/1.0Ω）"
+      ],
+      "antiMismatch": "使用 DotPod 2.0mL 通用倉",
+      "searchQueryForImg": "Dotmod DotPod Pro pod kit official product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/465f1e678f95ccd0da886fd902162266.jpg",
+      "local1024Path": "image-library/standardized_1024/DOT-04.jpg",
+      "harvestSourceUrl": "https://dpa69.com/wp-content/uploads/2026/08/dotmod-dotpod-featured-2048.png",
+      "sourcePixelDim": "2048x2048",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 55103,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "DOT-05",
+      "brandGroup": "Dotmod",
+      "cat": "refillable",
+      "nameZhTW": "Dotmod DotPod Lite 30W 輕量注油主機",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "咖啡金／黃銅金 現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 1120,
+      "specs": [
+        "1000mAh",
+        "最高 30W 無鍵自動調壓",
+        "2.0mL 側注倉（0.6/0.8/1.0Ω）"
+      ],
+      "antiMismatch": "與 Pro/GO 共用 2.0mL 倉",
+      "searchQueryForImg": "Dotmod DotPod Lite pod kit gold product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/7d2a0ae3716329f1371f540db63f9d3b.jpg",
+      "local1024Path": "image-library/standardized_1024/DOT-05.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/12/DotPod-Lite註油主機-佩德里註油式主機.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 89790,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "DOT-06",
+      "brandGroup": "Dotmod",
+      "cat": "empty_pod",
+      "nameZhTW": "Dotmod DotPod 通用空倉（0.6/0.8/1.0Ω）",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "全阻值現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 420,
+      "specs": [
+        "2.0mL 側注網芯空倉",
+        "通用 Pro / Lite / GO / S / Nano"
+      ],
+      "antiMismatch": "不適用於 Max 與 Plus",
+      "searchQueryForImg": "Dotmod DotPod replacement pods 0.6 0.8 1.0 ohm product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/d3040cb8e7e064d228ca0998f9e6a1b9.jpg",
+      "local1024Path": "image-library/standardized_1024/DOT-06.jpg",
+      "harvestSourceUrl": "https://dpa69.com/wp-content/uploads/2026/08/dotmod-dotpod-cartridge-2pcs-featured-2048.png",
+      "sourcePixelDim": "2048x2048",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 111924,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "DOT-07",
+      "brandGroup": "Dotmod",
+      "cat": "empty_pod",
+      "nameZhTW": "Dotmod DotPod Plus 空倉（0.4/0.8/1.2Ω 二入）",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "stockNote": "全阻值現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 440,
+      "specs": [
+        "3.0mL 五層防漏結構",
+        "0.4/0.8/1.2Ω 二入"
+      ],
+      "antiMismatch": "僅適用 DotPod Plus",
+      "searchQueryForImg": "Dotmod DotPod Plus replacement pods 3ml product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/6803cb5a72bf0a3ec538cadcd7a305ea.jpg",
+      "local1024Path": "image-library/standardized_1024/DOT-07.jpg",
+      "harvestSourceUrl": "https://dpa69.com/wp-content/uploads/2026/12/dpa69-product-w70-48773.jpg",
+      "sourcePixelDim": "2048x2048",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 78852,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "DOT-08",
+      "brandGroup": "Dotmod",
+      "cat": "empty_pod",
+      "nameZhTW": "Dotmod DotPod Max 一體成型倉芯（0.4/0.6/1.0Ω 二入）",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "stockNote": "全阻值現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 460,
+      "specs": [
+        "5.0mL 大容量一體芯",
+        "0.4/0.6/1.0Ω 二入"
+      ],
+      "antiMismatch": "僅適用 DotPod Max / Max Lite",
+      "searchQueryForImg": "Dotmod DotPod Max pods 5ml 0.4 0.6 1.0 product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/25b2da3141c94dc13015934022527367.jpg",
+      "local1024Path": "image-library/standardized_1024/DOT-08.jpg",
+      "harvestSourceUrl": "https://dpa69.com/wp-content/uploads/2025/09/dotMod_dotPod_Max_Replacement_Pod_0.6ohm_Product_2048.png",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 99470,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "DOT-09",
+      "brandGroup": "Dotmod",
+      "cat": "disposable",
+      "nameZhTW": "DOT PLUS 8000口拋棄式電子煙",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "13 口味全現貨",
+      "existingSid": 109,
+      "hasExcelImg": false,
+      "basePriceTwd": 350,
+      "specs": [
+        "標稱 8000 口",
+        "限用 5V/1A"
+      ],
+      "antiMismatch": "拋棄式非開放主機",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/109_Dotplus%E6%8B%8B%E6%A3%84%E5%BC%8F%E9%9B%BB%E5%AD%90%E7%85%99/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615181608.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "ILI-01",
+      "brandGroup": "ILIA哩亞",
+      "cat": "device",
+      "nameZhTW": "ILIA 哩亞一代普通主機",
+      "warehouses": [
+        "倉3",
+        "倉8",
+        "倉11其他"
+      ],
+      "stockNote": "三倉 10+ 色現貨",
+      "existingSid": 11,
+      "hasExcelImg": false,
+      "basePriceTwd": 500,
+      "specs": [
+        "一代通用槽口",
+        "380mAh 5V/1A"
+      ],
+      "antiMismatch": "一代槽口，不插五代彈",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/011_ILIA%E4%B8%80%E4%BB%A3%E6%8F%9B%E5%BD%88%E9%9C%A7%E5%8C%96%E6%A1%BF%E4%B8%BB%E6%A9%9F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614944854.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "ILI-02",
+      "brandGroup": "ILIA哩亞",
+      "cat": "device",
+      "nameZhTW": "ILIA 哩亞皮革主機（含新版二段式調壓）",
+      "warehouses": [
+        "倉3",
+        "倉8"
+      ],
+      "stockNote": "倉3 260+ 支大貨、倉8 新舊皮革色現貨",
+      "existingSid": 6,
+      "hasExcelImg": false,
+      "basePriceTwd": 600,
+      "specs": [
+        "皮革手感包覆",
+        "新版支援二段功率",
+        "一代通用"
+      ],
+      "antiMismatch": "不適用五代專彈",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/006_ILIA%E9%9D%A9%E8%AA%BF%E7%B3%BB%E5%88%97%E4%B8%BB%E6%A9%9F-%E7%9A%AE%E9%9D%A9%E6%AC%BE/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614942527.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "ILI-03",
+      "brandGroup": "ILIA哩亞",
+      "cat": "device",
+      "nameZhTW": "ILIA Ultra 5 五代主機",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "星河藍 現貨",
+      "existingSid": 114,
+      "hasExcelImg": false,
+      "basePriceTwd": 540,
+      "specs": [
+        "4/5 代通配雙向氣流",
+        "限用 5V/1A"
+      ],
+      "antiMismatch": "五代槽口，不插一代彈",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/114_ILIAUltra5%E4%BA%94%E4%BB%A3%E4%B8%BB%E6%A9%9F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615188249.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "ILI-04",
+      "brandGroup": "ILIA哩亞",
+      "cat": "pod",
+      "nameZhTW": "ILIA 哩亞一代通用煙彈",
+      "warehouses": [
+        "倉2",
+        "倉6"
+      ],
+      "stockNote": "芒果現貨（多味補貨中）",
+      "existingSid": 15,
+      "hasExcelImg": false,
+      "basePriceTwd": 300,
+      "specs": [
+        "透明發光設計",
+        "一代通用 3入"
+      ],
+      "antiMismatch": "一代專用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_CDN_EXISTING",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/015_ILIA_%E4%B8%80%E4%BB%A3%E9%80%9A%E7%94%A8%E7%85%99%E5%BD%88%EF%BC%88%E9%80%8F%E6%98%8E%E7%99%BC%E5%85%89%E8%A8%AD%E8%A8%88%EF%BC%89/01_main_recomposed.jpg",
+      "finalImageType": "existing_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/6b9cb3a6a4bdc82e/b32cdde15e8b5d8fdd9a50b27fc51cbd.jpg",
+      "urlLengthChars": 86,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "ILI-05",
+      "brandGroup": "ILIA哩亞",
+      "cat": "pod",
+      "nameZhTW": "ILIA 哩亞五代煙彈",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "寶藏荔枝/百香果汁/麝香葡萄/幸運菸草 現貨",
+      "existingSid": 4,
+      "hasExcelImg": false,
+      "basePriceTwd": 320,
+      "specs": [
+        "五代專用槽口",
+        "3顆裝"
+      ],
+      "antiMismatch": "不可插一代機",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/004_ILIA%E4%BA%94%E4%BB%A3%E7%85%99%E5%BD%88/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614941653.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "ILI-06",
+      "brandGroup": "ILIA哩亞",
+      "cat": "disposable",
+      "nameZhTW": "ILIA BAR 4 哩亞四代 6500口拋棄式",
+      "warehouses": [
+        "倉2",
+        "倉3"
+      ],
+      "stockNote": "倉3 12 口味＋倉2 4 口味現貨",
+      "existingSid": 28,
+      "hasExcelImg": false,
+      "basePriceTwd": 320,
+      "specs": [
+        "標稱 6500 口",
+        "限用 5V/1A"
+      ],
+      "antiMismatch": "一體拋棄式",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_CDN_EXISTING",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/028_ILIA_BAR_4_%E5%93%A9%E4%BA%9E%E5%9B%9B%E4%BB%A3%E4%B8%80%E6%AC%A1%E6%80%A7%E9%9B%BB%E5%AD%90%E7%85%996500%E5%8F%A3/01_main_recomposed.jpg",
+      "finalImageType": "existing_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/6b9cb3a6a4bdc82e/e69f9203ef81f71ec564faa280fd88b6.jpg",
+      "urlLengthChars": 86,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "ILI-07",
+      "brandGroup": "ILIA哩亞",
+      "cat": "oil",
+      "nameZhTW": "YOKO（ILIA 哩亞）30mL 煙油（買五送一）",
+      "warehouses": [
+        "倉3"
+      ],
+      "stockNote": "17 口味數百瓶超大現貨",
+      "existingSid": 39,
+      "hasExcelImg": false,
+      "basePriceTwd": 380,
+      "specs": [
+        "30mL 丁鹽煙油",
+        "倉3 熱賣多件優惠"
+      ],
+      "antiMismatch": "開放式小煙專用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/039_ILIA%E7%85%99%E6%B2%B9/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614953485.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "KIS-01",
+      "brandGroup": "KIS5鎧斯",
+      "cat": "device",
+      "nameZhTW": "KIS5 鎧斯一代主機（含鈦色／寶寶色）",
+      "warehouses": [
+        "倉9"
+      ],
+      "stockNote": "12 色 400+ 支超大現貨",
+      "existingSid": 47,
+      "hasExcelImg": false,
+      "basePriceTwd": 580,
+      "specs": [
+        "一代通用槽口",
+        "鈦色／寶寶色全系"
+      ],
+      "antiMismatch": "不插五代專彈",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/047_KIS5_KISS%E4%B8%BB%E6%A9%9F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614955369.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "KIS-02",
+      "brandGroup": "KIS5鎧斯",
+      "cat": "pod",
+      "nameZhTW": "KIS5 鎧斯一代煙彈（糖果）",
+      "warehouses": [
+        "倉9"
+      ],
+      "stockNote": "13 口味數千盒超大現貨",
+      "existingSid": 46,
+      "hasExcelImg": false,
+      "basePriceTwd": 360,
+      "specs": [
+        "一代通用 3顆裝"
+      ],
+      "antiMismatch": "一代專用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/046_KIS5_Kiss%E7%85%99%E5%BD%88/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614955528.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "KIS-03",
+      "brandGroup": "KIS5鎧斯",
+      "cat": "device",
+      "nameZhTW": "KIS5 鎧斯五代專用主機",
+      "warehouses": [
+        "倉9"
+      ],
+      "stockNote": "9 色 300+ 支超大現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 620,
+      "specs": [
+        "專利磁吸防漏接口",
+        "專搭 KIS5 五代 2.8mL 煙彈",
+        "限用 5V/1A"
+      ],
+      "antiMismatch": "五代專用接口，絕不與一代彈混插",
+      "searchQueryForImg": "KIS5 鎧斯五代主機 台灣 獨立站 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/03e7f5409bac4fccaf3efb5acaa71ee0.jpg",
+      "local1024Path": "image-library/standardized_1024/KIS-03.jpg",
+      "harvestSourceUrl": "https://i0.wp.com/tntcndy.com/wp-content/uploads/2025/08/LINE_ALBUM_Kis5_241129_8.jpg?fit=1536%2C853&ssl=1",
+      "sourcePixelDim": "1536x853",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 91163,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "KIS-04",
+      "brandGroup": "KIS5鎧斯",
+      "cat": "pod",
+      "nameZhTW": "KIS5 鎧斯五代專用煙彈（2.8mL）",
+      "warehouses": [
+        "倉9"
+      ],
+      "stockNote": "15 口味數千盒超大現貨",
+      "existingSid": 22,
+      "hasExcelImg": false,
+      "basePriceTwd": 550,
+      "specs": [
+        "2.8mL 大容量雙迴路防漏",
+        "僅適用 KIS5 五代主機"
+      ],
+      "antiMismatch": "不適用一代機",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/022_KIS5_KISS%E4%BA%94%E4%BB%A3%E7%85%99%E5%BD%88/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614948860.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "KIS-05",
+      "brandGroup": "KIS5鎧斯",
+      "cat": "disposable",
+      "nameZhTW": "KIS5 鎧斯 6500口拋棄式",
+      "warehouses": [
+        "倉2",
+        "倉9",
+        "倉11其他"
+      ],
+      "stockNote": "倉11 18 口味全現貨＋倉2/9現貨",
+      "existingSid": 36,
+      "hasExcelImg": false,
+      "basePriceTwd": 340,
+      "specs": [
+        "標稱 6500 口",
+        "限用 5V/1A"
+      ],
+      "antiMismatch": "倉11版價格＋30 須留意定價",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/036_KIS5%E6%8B%8B%E6%A3%84%E5%BC%8F6500%E5%8F%A3/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614952901.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "KIS-06",
+      "brandGroup": "KIS5鎧斯",
+      "cat": "disposable",
+      "nameZhTW": "哇酷 WAGOO × KIS5 聯名 6500口拋棄式",
+      "warehouses": [
+        "倉2",
+        "倉9"
+      ],
+      "stockNote": "倉9 7 口味 600+ 支（含無丁葡萄）",
+      "existingSid": 31,
+      "hasExcelImg": false,
+      "basePriceTwd": 340,
+      "specs": [
+        "標稱 6500 口",
+        "含 0mg 無丁葡萄選項"
+      ],
+      "antiMismatch": "一體拋棄式",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_CDN_EXISTING",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/031_%E5%93%87%E9%85%B7WAGOO_%26_KIS5%E8%81%AF%E5%90%8D6500%E5%8F%A3%E6%8B%8B%E6%A3%84%E5%BC%8F%E9%9B%BB%E5%AD%90%E7%85%99/01_main_recomposed.jpg",
+      "finalImageType": "existing_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/6b9cb3a6a4bdc82e/bbb1aa792b518dc09a09fa426f1dca2b.jpg",
+      "urlLengthChars": 86,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "LAN-01",
+      "brandGroup": "LANA拉娜",
+      "cat": "pod",
+      "nameZhTW": "LANA 拉娜一代透明發光煙彈",
+      "warehouses": [
+        "倉5",
+        "倉6"
+      ],
+      "stockNote": "倉5 21 口味全現貨＋倉6多味現貨",
+      "existingSid": 9,
+      "hasExcelImg": false,
+      "basePriceTwd": 280,
+      "specs": [
+        "透明發光陶瓷芯",
+        "一代通用 3入"
+      ],
+      "antiMismatch": "一代專用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/009_LANA%E7%85%99%E5%BD%88/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614943254.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "LAN-02",
+      "brandGroup": "LANA拉娜",
+      "cat": "device",
+      "nameZhTW": "LANA 拉娜皮革主機",
+      "warehouses": [
+        "倉4"
+      ],
+      "stockNote": "G紅 少量現貨",
+      "existingSid": 12,
+      "hasExcelImg": false,
+      "basePriceTwd": 580,
+      "specs": [
+        "皮革包覆一代通用主機"
+      ],
+      "antiMismatch": "一代專用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/012_LANA%E7%9A%AE%E9%9D%A9%E4%B8%BB%E6%A9%9F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614944122.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "LAN-03",
+      "brandGroup": "LANA拉娜",
+      "cat": "disposable",
+      "nameZhTW": "LANA 拉娜 7000口拋棄式",
+      "warehouses": [
+        "倉9"
+      ],
+      "stockNote": "14 口味全現貨",
+      "existingSid": 102,
+      "hasExcelImg": false,
+      "basePriceTwd": 320,
+      "specs": [
+        "標稱 7000 口",
+        "Type-C 5V/1A"
+      ],
+      "antiMismatch": "一體拋棄",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/102_LANA%E6%8B%8B%E6%A3%84%E5%BC%8F%E9%9B%BB%E5%AD%90%E7%85%99/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615173319.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "LAN-04",
+      "brandGroup": "LANA拉娜",
+      "cat": "disposable",
+      "nameZhTW": "LANA Zolt 8000口拋棄式",
+      "warehouses": [
+        "倉4",
+        "倉6"
+      ],
+      "stockNote": "雙倉現貨",
+      "existingSid": 20,
+      "hasExcelImg": false,
+      "basePriceTwd": 330,
+      "specs": [
+        "標稱 8000 口",
+        "Type-C 5V/1A"
+      ],
+      "antiMismatch": "一體拋棄",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/020_Lana_Zolt_8000_Puffs_(Lana%E6%8B%89%E5%A8%9C)/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614947764.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "LAN-05",
+      "brandGroup": "LANA拉娜",
+      "cat": "disposable",
+      "nameZhTW": "LANA 拉娜 9000口拋棄式",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "6 口味現貨",
+      "existingSid": 115,
+      "hasExcelImg": false,
+      "basePriceTwd": 360,
+      "specs": [
+        "標稱 9000 口",
+        "限用 5V/1A"
+      ],
+      "antiMismatch": "一體拋棄",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/115_LANA_Ultra_II%E6%8B%8B%E6%A3%84%E5%BC%8F%E9%9B%BB%E5%AD%90%E7%85%99/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615189110.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "LAN-06",
+      "brandGroup": "LANA拉娜",
+      "cat": "device",
+      "nameZhTW": "LANA 15000口直桿換彈主機",
+      "warehouses": [
+        "倉7"
+      ],
+      "stockNote": "灰/藍/綠 3色現貨（彈補貨中）",
+      "existingSid": 143,
+      "hasExcelImg": false,
+      "basePriceTwd": 420,
+      "specs": [
+        "15000 口大倉換彈主機"
+      ],
+      "antiMismatch": "須搭 15000 專彈",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/142_LANA_15000%E5%8F%A3_%E7%9B%B4%E6%A1%BF%E6%8F%9B%E5%BD%88%E5%BC%8F%E7%85%99%E5%BD%88/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615693230.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "MEH-01",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "pod",
+      "nameZhTW": "MEHA 魅嗨一代 ＆ 五代煙彈",
+      "warehouses": [
+        "倉6",
+        "倉9"
+      ],
+      "stockNote": "倉6 五代4味＋倉6/9 一代菸草現貨",
+      "existingSid": 19,
+      "hasExcelImg": false,
+      "basePriceTwd": 310,
+      "specs": [
+        "一代／五代雙規格"
+      ],
+      "antiMismatch": "務必區分一代槽口與五代槽口",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/019_Meha%E9%AD%85%E5%97%A8%E7%85%99%E5%BD%883%E9%A1%86%E8%A3%9D/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614947620.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "TOK-01",
+      "brandGroup": "東京魔盒/帝刻",
+      "cat": "device",
+      "nameZhTW": "Tokyo Mohoo Box 東京魔盒主機",
+      "warehouses": [
+        "倉6",
+        "倉8"
+      ],
+      "stockNote": "雙倉 10+ 色現貨",
+      "existingSid": 37,
+      "hasExcelImg": false,
+      "basePriceTwd": 400,
+      "specs": [
+        "盒式換彈主機",
+        "磁吸大倉接口"
+      ],
+      "antiMismatch": "專搭東京魔盒煙彈，與開放式『東京帝刻』不同",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/037_Tokyo_Mohoo_Box_%E6%9D%B1%E4%BA%AC%E9%AD%94%E7%9B%92%E4%B8%BB%E6%A9%9F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614952185.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "TOK-02",
+      "brandGroup": "東京魔盒/帝刻",
+      "cat": "pod",
+      "nameZhTW": "Tokyo Mohoo Box 東京魔盒煙彈（45 口味全齊）",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "45 口味（含 7 款無涼款）全現貨！",
+      "existingSid": 7,
+      "hasExcelImg": false,
+      "basePriceTwd": 420,
+      "specs": [
+        "大容量預注盒式煙彈",
+        "45 款冷涼與無涼經典味"
+      ],
+      "antiMismatch": "專搭東京魔盒主機",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/007_Tokyo_Mohoo_Box_%E6%9D%B1%E4%BA%AC%E9%AD%94%E7%9B%92%E7%85%99%E5%BD%88/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614942747.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "TOK-03",
+      "brandGroup": "東京魔盒/帝刻",
+      "cat": "disposable",
+      "nameZhTW": "東京魔盒拋棄式（40+ 口味含無涼＆極冰冰沙）",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "40+ 口味全現貨！",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 420,
+      "specs": [
+        "一體大容量拋棄式",
+        "含優格冰沙與無涼菸草系列",
+        "限用 5V/1A"
+      ],
+      "antiMismatch": "與可換彈東京魔盒煙彈區分",
+      "searchQueryForImg": "東京魔盒 拋棄式 電子煙 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/c7c5b960919aa849a7bbc867acf997e4.jpg",
+      "local1024Path": "image-library/standardized_1024/TOK-03.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/01/煙彈2-2.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 246225,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "TOK-04",
+      "brandGroup": "東京魔盒/帝刻",
+      "cat": "oil",
+      "nameZhTW": "東京魔盒 30mL 丁鹽煙油",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "14 口味全現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 390,
+      "specs": [
+        "30mL 丁鹽小煙油",
+        "還原龍井茶/白葡萄/紅牛/礦泉水等 14 味"
+      ],
+      "antiMismatch": "開放式小煙專用",
+      "searchQueryForImg": "東京魔盒 30ml 煙油 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/5d692b13a0285855af10fb3975813005.jpg",
+      "local1024Path": "image-library/standardized_1024/TOK-04.jpg",
+      "harvestSourceUrl": "https://voopootw.com/wp-content/uploads/2026/08/東京魔盒-Tokyo-Mohoo-小煙油.png",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 291552,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "TOK-05",
+      "brandGroup": "東京魔盒/帝刻",
+      "cat": "pod",
+      "nameZhTW": "TOKYO 東京一代通用煙彈",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "9 口味全現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 310,
+      "specs": [
+        "一代標準槽口",
+        "9 款經典茶果味"
+      ],
+      "antiMismatch": "屬一代標準煙彈，勿與東京魔盒混淆",
+      "searchQueryForImg": "TOKYO 東京 一代通用煙彈 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/140a9e574f551b2db54d473059afa23a.jpg",
+      "local1024Path": "image-library/standardized_1024/TOK-05.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/01/煙彈3-1.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 224861,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "TOK-06",
+      "brandGroup": "東京魔盒/帝刻",
+      "cat": "refillable",
+      "nameZhTW": "TOKYO 東京帝刻開放式煙油主機套裝",
+      "warehouses": [
+        "倉6",
+        "倉11主機"
+      ],
+      "stockNote": "雙倉 5 色全現貨",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 780,
+      "specs": [
+        "開放式注油小煙主機",
+        "配 0.6Ω / 0.8Ω 專屬空倉",
+        "限用 5V/1A"
+      ],
+      "antiMismatch": "開放注油機，不插魔盒預注彈",
+      "searchQueryForImg": "TOKYO 東京帝刻 開放式主機 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/b5091721922e06d98b527b971f4e3022.jpg",
+      "local1024Path": "image-library/standardized_1024/TOK-06.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/12/東京帝刻注油主機套裝-tokyo-tiko東京帝刻主機.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 175003,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "TOK-07",
+      "brandGroup": "東京魔盒/帝刻",
+      "cat": "empty_pod",
+      "nameZhTW": "TOKYO 東京帝刻開放式空倉（0.6Ω／0.8Ω）",
+      "warehouses": [
+        "倉6",
+        "倉11主機"
+      ],
+      "stockNote": "雙倉全阻值現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 340,
+      "specs": [
+        "0.6Ω / 0.8Ω 開放空倉"
+      ],
+      "antiMismatch": "僅適用東京帝刻開放主機",
+      "searchQueryForImg": "TOKYO 東京帝刻 空倉 0.6 0.8 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/8888a57f63b2eb5d3c0f5282392762b6.jpg",
+      "local1024Path": "image-library/standardized_1024/TOK-07.jpg",
+      "harvestSourceUrl": "https://lana-candy.com/wp-content/uploads/2026/02/TOKYO-TIKO-東京帝刻-加油式小煙主機煙彈-0.6Ω（3入）-1.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 77974,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "SPM-01",
+      "brandGroup": "SPUMY思邦迷",
+      "cat": "device",
+      "nameZhTW": "SPUMY Relpod 四五六代通用主機",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "5 色全現貨（閃耀黑/冰晶白/鈦銀灰/日落橘/夜軍綠）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 580,
+      "specs": [
+        "四五六代通用磁吸槽口",
+        "限用 5V/1A"
+      ],
+      "antiMismatch": "四五六代槽口，不可插一代彈",
+      "searchQueryForImg": "SPUMY Relpod 主機 台灣 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/f6e39ed6b9161b42b9c59dc25f371ea6.jpg",
+      "local1024Path": "image-library/standardized_1024/SPM-01.jpg",
+      "harvestSourceUrl": "https://lana-candy.com/wp-content/uploads/2026/02/Spumy思邦迷-五代主機-主機-寶石藍.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 29259,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "SPM-02",
+      "brandGroup": "SPUMY思邦迷",
+      "cat": "pod",
+      "nameZhTW": "SPUMY Relpod 四五六代通用煙彈（2.5mL）",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "8 口味現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 420,
+      "specs": [
+        "2.5mL 高密度陶瓷芯",
+        "相容 RELX 4/5/6代與 SPUMY 主機"
+      ],
+      "antiMismatch": "不插一代主機",
+      "searchQueryForImg": "SPUMY Relpod 煙彈 四五六代通用 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/c0abd9016787e7c0c72275bc16c80daa.jpg",
+      "local1024Path": "image-library/standardized_1024/SPM-02.jpg",
+      "harvestSourceUrl": "https://lana-candy.com/wp-content/uploads/2026/02/Spumy思邦迷-五代主機.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 138249,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "SPM-03",
+      "brandGroup": "SPUMY思邦迷",
+      "cat": "disposable",
+      "nameZhTW": "SPUMY 7500口（特規滿二送主機）",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "10 口味全現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 360,
+      "specs": [
+        "標稱 7500 口特規換彈組",
+        "滿二送主機促銷"
+      ],
+      "antiMismatch": "特規換彈結構",
+      "searchQueryForImg": "SPUMY 7500口 電子煙 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/cefaaf19f565921b2ae3545b38b747df.jpg",
+      "local1024Path": "image-library/standardized_1024/SPM-03.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/10/SPUMY-clix-斯邦迷拋棄式電子煙7500口.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 73497,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "SPM-04",
+      "brandGroup": "SPUMY思邦迷",
+      "cat": "disposable",
+      "nameZhTW": "SPUMY TR 12000口拋棄式",
+      "warehouses": [
+        "倉6",
+        "倉11其他"
+      ],
+      "stockNote": "倉11 芒果／酸蘋果 現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 420,
+      "specs": [
+        "標稱 12000 口大續航"
+      ],
+      "antiMismatch": "一體拋棄",
+      "searchQueryForImg": "SPUMY TR12000 拋棄式 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/72b9ade2fcc59b962715f7b36fce47be.jpg",
+      "local1024Path": "image-library/standardized_1024/SPM-04.jpg",
+      "harvestSourceUrl": "https://jingdu-marinade.com.tw/wp-content/uploads/2026/11/spumy-tr12000.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 228478,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "SPM-05",
+      "brandGroup": "SPUMY思邦迷",
+      "cat": "oil",
+      "nameZhTW": "SPUMY 蘇打系列 30mL 煙油",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "4 口味現貨",
+      "existingSid": 126,
+      "hasExcelImg": false,
+      "basePriceTwd": 450,
+      "specs": [
+        "30mL 氣泡蘇打系丁鹽"
+      ],
+      "antiMismatch": "開放式小煙專用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/126_SPUMY%E6%80%9D%E9%82%A6%E8%BF%B7%E8%98%87%E6%89%93%E7%85%99%E6%B2%B9/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615214259.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "SPM-06",
+      "brandGroup": "SPUMY思邦迷",
+      "cat": "oil",
+      "nameZhTW": "SPUMY 系列 40mL 大容量煙油",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "17 口味全現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 490,
+      "specs": [
+        "40mL 超值大容量",
+        "17 款茶果沙士風味"
+      ],
+      "antiMismatch": "與 30mL 蘇打系列獨立定價",
+      "searchQueryForImg": "SPUMY 40ml 煙油 台灣 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/966e87a632b39c5fbeae68018261289e.jpg",
+      "local1024Path": "image-library/standardized_1024/SPM-06.jpg",
+      "harvestSourceUrl": "https://lana-candy.com/wp-content/uploads/2026/04/Spumy-煙油.jpg",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 229756,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "VOO-01",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "refillable",
+      "nameZhTW": "VOOPOO ARGUS G2 30W 阿格斯彩屏主機",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "6 色現貨",
+      "existingSid": 59,
+      "hasExcelImg": false,
+      "basePriceTwd": 1180,
+      "specs": [
+        "1000mAh",
+        "30W / 0.96 吋 TFT 彩屏",
+        "Smart/Super/ECO 三模式",
+        "iCOSM 頂注防漏"
+      ],
+      "antiMismatch": "使用 ARGUS 空倉，不與 VMATE 混用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/059_VOOPOO_ARGUS_G2/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614960726.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "VOO-02",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "empty_pod",
+      "nameZhTW": "VOOPOO ARGUS 一體成型頂注空倉（0.4/0.7/1.2Ω）",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "0.4/0.7/1.2Ω 現貨",
+      "existingSid": 58,
+      "hasExcelImg": false,
+      "basePriceTwd": 360,
+      "specs": [
+        "3.0mL iCOSM 防漏空倉",
+        "通用 ARGUS Pod 全系"
+      ],
+      "antiMismatch": "不適用於 VMATE",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/058_VOOPOO_ARGUS_Top_Fill_V2%E7%A9%BA%E5%80%89/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614959471.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "VOO-03",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "refillable",
+      "nameZhTW": "VOOPOO VMATE E 皮革防塵蓋主機",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "10 色全現貨！",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 1180,
+      "specs": [
+        "1200mAh",
+        "20W",
+        "3.0mL",
+        "5A 抗菌防塵蓋＋皮革機身"
+      ],
+      "antiMismatch": "使用 VMATE 空倉，不與 ARGUS 混用",
+      "searchQueryForImg": "VOOPOO VMATE E leather pod kit official product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/48592ecc3f16257cc7d06923dc255859.jpg",
+      "local1024Path": "image-library/standardized_1024/VOO-03.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/12/VOOPOO-VMATE-E-小煙主機.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 144680,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "VOO-04",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "empty_pod",
+      "nameZhTW": "VOOPOO VMATE 空倉（0.4/0.7/1.0Ω）",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "全阻值現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 360,
+      "specs": [
+        "3.0mL",
+        "0.4/0.7/1.0Ω 全阻值"
+      ],
+      "antiMismatch": "僅適用 VMATE 全系列",
+      "searchQueryForImg": "VOOPOO VMATE top fill cartridge 0.4 0.7 1.0 product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/5a9636b037fd00f60f05b36b7c4be554.jpg",
+      "local1024Path": "image-library/standardized_1024/VOO-04.jpg",
+      "harvestSourceUrl": "https://voopootw.com/wp-content/uploads/2026/12/VOOPOO-VMATE-0.7烟弹.png",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 102621,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "UWL-01",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "refillable",
+      "nameZhTW": "Uwell Caliburn G4 咖哩棒四代注油主機",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "紋金/黃 現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 1180,
+      "specs": [
+        "1300mAh",
+        "最高 35W",
+        "向下相容 G3/GPP 頂注倉",
+        "Pro-FOCS 茶果還原"
+      ],
+      "antiMismatch": "不適用舊版 G2 換芯倉",
+      "searchQueryForImg": "Uwell Caliburn G4 pod kit official product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/2a9cd142558ad38af2b0092e222cffd8.jpg",
+      "local1024Path": "image-library/standardized_1024/UWL-01.jpg",
+      "harvestSourceUrl": "https://dpa69.com/wp-content/uploads/2026/12/uwell-caliburn-g4-pro-white-device-product-2048-w70-47873.jpg",
+      "sourcePixelDim": "2048x2048",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 39593,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "UWL-02",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "empty_pod",
+      "nameZhTW": "Uwell Caliburn G3/G4 通用空倉（0.4/0.6/0.9Ω）",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "全阻值現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 380,
+      "specs": [
+        "Pro-FOCS 網狀芯",
+        "通用 G3 / G3 Pro / GK3 / G4"
+      ],
+      "antiMismatch": "不適用 Explorer/G2",
+      "searchQueryForImg": "Uwell Caliburn G3 G4 GPP replacement pods product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/78914158c0b63828a30cc66081ad3b50.jpg",
+      "local1024Path": "image-library/standardized_1024/UWL-02.jpg",
+      "harvestSourceUrl": "https://dpa69.com/wp-content/uploads/2026/12/uwell-caliburn-gpp-1-2ohm-3ml-3pcs-product-2048-w70-47872.jpg",
+      "sourcePixelDim": "2048x2048",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 74305,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "UWL-03",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "refillable",
+      "nameZhTW": "Uwell Caliburn Explorer 雙油倉切換主機",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "灰/黑/藍粉 3色現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 1150,
+      "specs": [
+        "1000mAh",
+        "32W",
+        "獨家雙獨立油倉一鍵切換雙味",
+        "相容 G/G2 霧化芯"
+      ],
+      "antiMismatch": "採倉芯分離雙倉設計",
+      "searchQueryForImg": "Uwell Caliburn Explorer dual pod kit product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/e5045f95bcf5fa670315700c3fc4da9a.jpg",
+      "local1024Path": "image-library/standardized_1024/UWL-03.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/12/uwell-caliburn-EXPLORER-POD咖喱棒註油主機.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 166864,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "UWL-04",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "empty_pod",
+      "nameZhTW": "Uwell Caliburn Explorer 雙空倉（2入）＆ G2 霧化芯（0.8/1.0Ω 4入）",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "空倉＋0.8/1.0Ω 芯全有貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 380,
+      "specs": [
+        "雙腔空倉 2入",
+        "G2 霧化芯 4入"
+      ],
+      "antiMismatch": "僅適配 Explorer / G2 系列",
+      "searchQueryForImg": "Uwell Caliburn Explorer empty pod G2 coils product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/324e8d9619811d4fd848bdb5d63d2ec2.jpg",
+      "local1024Path": "image-library/standardized_1024/UWL-04.jpg",
+      "harvestSourceUrl": "https://voopootw.com/wp-content/uploads/2026/08/Uwell-Caliburn-G2-咖哩棒煙彈空倉·成品芯.png",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 111791,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "ASP-01",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "refillable",
+      "nameZhTW": "Aspire Fluffi 酪梨寶寶 1500mAh 注油主機",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "5 色現貨（紫/白/黑/黃/鈦藍）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 1080,
+      "specs": [
+        "1500mAh 大續航",
+        "5–20W 可調",
+        "防護蓋＋0.6/1.0Ω 網芯倉"
+      ],
+      "antiMismatch": "品牌為 Aspire Fluffi，請勿與舊庫 VAPTIO 混淆",
+      "searchQueryForImg": "Aspire Fluffi 1500mAh pod kit official product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/a3758315bf236f01be71c4459ba1654d.jpg",
+      "local1024Path": "image-library/standardized_1024/ASP-01.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/12/酪梨寶寶-aspire-fluffi-註油主機.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 95942,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "ASP-02",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "empty_pod",
+      "nameZhTW": "Aspire Fluffi 酪梨寶寶空倉（0.6/1.0Ω 2入）",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "0.6/1.0Ω 全有貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 320,
+      "specs": [
+        "3.5mL 一體網芯空倉",
+        "0.6/1.0Ω 2入"
+      ],
+      "antiMismatch": "僅適用 Aspire Fluffi",
+      "searchQueryForImg": "Aspire Fluffi replacement pods 0.6 1.0 product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/a166b819498c9cb2701c644b4656065f.jpg",
+      "local1024Path": "image-library/standardized_1024/ASP-02.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/08/Aspire-Fluffi-酪梨寶寶原廠替換空煙彈_一盒兩入-1.png",
+      "sourcePixelDim": "1254x1254",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 175844,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "ASP-03",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "refillable",
+      "nameZhTW": "Aspire Minican 4 輕巧注油主機套裝",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "stockNote": "8 色全現貨",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 680,
+      "specs": [
+        "700mAh",
+        "三段恆壓",
+        "3.0mL 頂注 0.8Ω 通用全 Minican 倉"
+      ],
+      "antiMismatch": "入門高 CP 輕量機",
+      "searchQueryForImg": "Aspire Minican 4 pod kit official product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/e2680c607d8a36df3fd6cb90890066f2.jpg",
+      "local1024Path": "image-library/standardized_1024/ASP-03.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/12/Aspire-Minican-4-套裝主機.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 123799,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "ASP-04",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "empty_pod",
+      "nameZhTW": "Aspire Minican 4 空倉（0.8Ω 二入）",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "stockNote": "0.8Ω 現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 290,
+      "specs": [
+        "3.0mL 頂注 0.8Ω 二入"
+      ],
+      "antiMismatch": "通用 Minican 全系",
+      "searchQueryForImg": "Aspire Minican 4 top fill pods 0.8 ohm product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/77bb3702178720b6250a451723844e8f.jpg",
+      "local1024Path": "image-library/standardized_1024/ASP-04.jpg",
+      "harvestSourceUrl": "https://www.vapestore.co.uk/cdn/shop/files/aspire_minican_replacement_pods_-_box_and_blister_pack_of_pods_1_1.jpg?v=1729047239",
+      "sourcePixelDim": "500x500",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 83854,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "GKV-01",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "refillable",
+      "nameZhTW": "GeekVape PEAK 巔峰 20W 注油主機套裝",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "stockNote": "5 色全現貨",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 880,
+      "specs": [
+        "1300mAh",
+        "15–20W 三段調壓",
+        "4.0mL 超大油倉",
+        "0.8Ω"
+      ],
+      "antiMismatch": "配對 PEAK 4mL 專屬頂注倉",
+      "searchQueryForImg": "GeekVape Peak 20W pod kit official product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/4607fbc9c69afb82e6642c207e1fc29d.jpg",
+      "local1024Path": "image-library/standardized_1024/GKV-01.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/12/GeekVape-PEAK-巔峰-20W-Pod-套裝主機.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 73817,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "GKV-02",
+      "brandGroup": "VOOPOO/Uwell/Aspire",
+      "cat": "empty_pod",
+      "nameZhTW": "GeekVape PEAK 20W 空倉（0.8Ω 二入）",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "stockNote": "0.8Ω 現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 320,
+      "specs": [
+        "4.0mL 頂注 0.8Ω 二入"
+      ],
+      "antiMismatch": "僅適用 GeekVape PEAK",
+      "searchQueryForImg": "GeekVape Peak replacement pod 4ml 0.8 ohm product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/d555fb8478549d4ff96ed97054848b71.jpg",
+      "local1024Path": "image-library/standardized_1024/GKV-02.jpg",
+      "harvestSourceUrl": "https://vepaheaven.com/wp-content/uploads/2025/07/S__85172253.jpg",
+      "sourcePixelDim": "800x800",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 47626,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "OXV-01",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "empty_pod",
+      "nameZhTW": "OXVA 小蠻牛原廠空倉（0.4/0.6/0.8/1.2Ω）",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "stockNote": "4 阻值全現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 360,
+      "specs": [
+        "OXVA 原廠頂注防漏倉",
+        "0.4/0.6/0.8/1.2Ω 全阻值"
+      ],
+      "antiMismatch": "通用 Xlim Pro/Pro 2/SQ Pro/SQ Pro 2 及通配機",
+      "searchQueryForImg": "OXVA Xlim V3 top fill replacement pods 0.4 0.6 0.8 1.2 product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/09fab50473d178e532d4e49708ef1191.jpg",
+      "local1024Path": "image-library/standardized_1024/OXV-01.jpg",
+      "harvestSourceUrl": "https://dpa69.com/wp-content/uploads/2025/11/OXVA_XLIM_Top_Fill_Cartridge_3ml_3PCS_Product_2048.png",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 136409,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "OXV-02",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "empty_pod",
+      "nameZhTW": "小蠻牛通配空倉（ARMOR / 袋裝三入 / BIA 副廠）",
+      "warehouses": [
+        "倉2",
+        "倉3",
+        "倉8",
+        "倉11主機"
+      ],
+      "stockNote": "四倉海量現貨（倉2袋裝188盒＋倉11 ARMOR全阻值＋倉8 BIA）",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 280,
+      "specs": [
+        "相容 OXVA Xlim 全系列",
+        "高 CP 副廠 0.4/0.6/0.8/1.2Ω"
+      ],
+      "antiMismatch": "誠實標註副廠通配屬性",
+      "searchQueryForImg": "ARMOR Xlim compatible pod cartridge product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/8a23804f0096b2039d51ea1b6abb0ee1.jpg",
+      "local1024Path": "image-library/standardized_1024/OXV-02.jpg",
+      "harvestSourceUrl": "https://jingdu-marinade.com.tw/wp-content/uploads/2026/11/OXVA-小蠻牛空煙彈.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 111564,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "OXV-03",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "refillable",
+      "nameZhTW": "OAX2 ＆ itpod O-Shadow SE 小蠻牛通用主機",
+      "warehouses": [
+        "倉2",
+        "倉11主機"
+      ],
+      "stockNote": "倉2 OAX2 6色90支＋倉11 itpod 2色現貨",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 620,
+      "specs": [
+        "相容 OXVA Xlim 原廠／ARMOR 全阻值空倉",
+        "限用 5V/1A"
+      ],
+      "antiMismatch": "誠實標註小蠻牛通用平替主機，非 OXVA 原廠",
+      "searchQueryForImg": "itpod O-Shadow SE OAX2 pod kit product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/99c5139299d0e86a0003078fa81f0087.jpg",
+      "local1024Path": "image-library/standardized_1024/OXV-03.jpg",
+      "harvestSourceUrl": "https://voopootw.com/wp-content/uploads/2026/08/SnapInsta.to_493101990_1219745073492604_5308494976903678603_n.jpg",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 136513,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "SLX-01",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "refillable",
+      "nameZhTW": "斯萊克 Slyeek 三代（FITPOD X SLYEEK 3）注油主機",
+      "warehouses": [
+        "倉3",
+        "倉8",
+        "倉11主機"
+      ],
+      "stockNote": "三倉 14 色超大現貨",
+      "existingSid": 98,
+      "hasExcelImg": true,
+      "basePriceTwd": 750,
+      "specs": [
+        "一般版與碳纖版全色",
+        "搭 0.8/1.2Ω 三代空倉"
+      ],
+      "antiMismatch": "三代與二代空倉不可混用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/098_%E6%96%AF%E8%90%8A%E5%85%8B%E4%B8%89%E4%BB%A3%E6%B3%A8%E6%B2%B9%E4%B8%BB%E6%A9%9F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615166805.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "SLX-02",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "refillable",
+      "nameZhTW": "斯萊克 Slyeek 二代 ＆ 四代方形注油主機",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "四代 3 色全有貨、二代藍綠有貨",
+      "existingSid": 100,
+      "hasExcelImg": false,
+      "basePriceTwd": 850,
+      "specs": [
+        "二代細長／四代方形大電量"
+      ],
+      "antiMismatch": "請核對對應世代空倉",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/100_%E6%96%AF%E8%90%8A%E5%85%8B%E5%9B%9B%E4%BB%A3%E6%B3%A8%E6%B2%B9%E4%B8%BB%E6%A9%9F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615171695.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "SLX-03",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "empty_pod",
+      "nameZhTW": "斯萊克 Slyeek 二代（0.9/1.2Ω）＆ 三代（0.8/1.2Ω）空倉",
+      "warehouses": [
+        "倉8",
+        "倉11主機"
+      ],
+      "stockNote": "雙倉全阻值現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 340,
+      "specs": [
+        "二代 0.9/1.2Ω",
+        "三代 0.8/1.2Ω"
+      ],
+      "antiMismatch": "二代與三代接口獨立",
+      "searchQueryForImg": "SLYEEK 斯萊克 二代 三代 空倉 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/5c8d528b4a3057e188e1d9c9f42db1d7.jpg",
+      "local1024Path": "image-library/standardized_1024/SLX-03.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/08/斯萊克一代空倉-1.jpg",
+      "sourcePixelDim": "1280x1280",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 127141,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "AIR-01",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "refillable",
+      "nameZhTW": "Airscream AirsPops Pro II 氣泡二代主機套裝",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "stockNote": "灰/黃＋原廠倉/1.0芯現貨",
+      "existingSid": 72,
+      "hasExcelImg": true,
+      "basePriceTwd": 680,
+      "specs": [
+        "氣泡經典二代",
+        "倉芯分離 1.0Ω"
+      ],
+      "antiMismatch": "日常主要更換 1.0Ω 替換芯",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_CDN_EXISTING",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/072_Airscream_Airspops_Pro_II_%E8%8B%B1%E5%9C%8B%E6%B0%A3%E6%B3%A12%E4%BB%A3_%E4%B8%BB%E6%A9%9F%E5%A5%97%E8%A3%9D/01_main_recomposed.jpg",
+      "finalImageType": "existing_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/6b9cb3a6a4bdc82e/eb171edcb5d3c20667313c969392ea4b.jpg",
+      "urlLengthChars": 86,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "AIR-02",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "refillable",
+      "nameZhTW": "Airscream AirsPops Pro Lite 氣泡輕量版主機",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "5 色全現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 520,
+      "specs": [
+        "700mAh",
+        "3.7V 恆壓",
+        "2.0mL 倉芯分離 1.0Ω"
+      ],
+      "antiMismatch": "平價換芯小煙",
+      "searchQueryForImg": "Airscream AirsPops Pro Lite pod kit product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/bcb9660e4a33ec5fca1b7a1363afd18c.jpg",
+      "local1024Path": "image-library/standardized_1024/AIR-02.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/12/氣泡主機AIRSCREAM-AIRSPOPS-PRO-LITE.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 73965,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "AIR-03",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "empty_pod",
+      "nameZhTW": "Airscream AirsPops Pro 原廠倉 ＆ 1.0Ω 霧化芯",
+      "warehouses": [
+        "倉8",
+        "倉11主機"
+      ],
+      "stockNote": "雙倉現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 350,
+      "specs": [
+        "通用 Pro II / Pro Lite",
+        "1.0Ω 成品芯"
+      ],
+      "antiMismatch": "倉芯分離結構",
+      "searchQueryForImg": "Airscream AirsPops Pro 1.0 ohm coil pod product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/e992a327e78c0cf6454be81c6b00db9e.jpg",
+      "local1024Path": "image-library/standardized_1024/AIR-03.jpg",
+      "harvestSourceUrl": "https://dpa69.com/wp-content/uploads/2026/08/airspops-pro-cartridge-featured-2048-1.png",
+      "sourcePixelDim": "2048x2048",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 62285,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "AON-01",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "refillable",
+      "nameZhTW": "AONE ZEUS 宙斯套裝注油主機 ＋ 空倉（0.6/0.8/1.2Ω）",
+      "warehouses": [
+        "倉11主機"
+      ],
+      "stockNote": "7 色主機＋3 阻值空倉全現貨",
+      "existingSid": 44,
+      "hasExcelImg": true,
+      "basePriceTwd": 720,
+      "specs": [
+        "開放式注油套裝",
+        "0.6/0.8/1.2Ω 三入空倉"
+      ],
+      "antiMismatch": "開放式系統，限用 5V/1A",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/044_Aone_Vape_Zeus_%E5%AE%99%E6%96%AF%E5%B0%8F%E7%85%99%E4%B8%BB%E6%A9%9F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614955114.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "EEQ-01",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "refillable",
+      "nameZhTW": "EEQ 開放式注油主機 ＋ EEQ 專用空倉",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "4 色主機＋空倉全現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 650,
+      "specs": [
+        "輕巧注油系統＋專屬空倉"
+      ],
+      "antiMismatch": "搭 EEQ 專屬倉與 EEQ 菸草油",
+      "searchQueryForImg": "EEQ 開放式主機 電子煙 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/2605a07b127c9b8eec2280605c2c0377.jpg",
+      "local1024Path": "image-library/standardized_1024/EEQ-01.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/10/EEQ註油式主機-EEQ注油式電子煙主機.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 76926,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "MIS-01",
+      "brandGroup": "小蠻牛/斯萊克/開放生態",
+      "cat": "empty_pod",
+      "nameZhTW": "大蠻牛倉（0.8/1.2Ω）＆ A3S 成品彈（0.8Ω）",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 320,
+      "specs": [
+        "進階老機耗材空倉"
+      ],
+      "antiMismatch": "核對原機型號購買",
+      "searchQueryForImg": "A3S 0.8 ohm pod cartridge product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/d7a73cba8ec014c25645ee434e73e7a5.jpg",
+      "local1024Path": "image-library/standardized_1024/MIS-01.jpg",
+      "harvestSourceUrl": "https://vepaheaven.com/wp-content/uploads/2025/02/0.6Ω-2ML_NeXLIM-CARTRIDGE_-Dual-Mesh3.jpg",
+      "sourcePixelDim": "2000x2000",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 115824,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "OTH-01",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "device",
+      "nameZhTW": "冰熊 ZGAR 卡帶換彈主機（搭 15000 口卡帶）",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "4 色主機＋10 味卡帶全現貨",
+      "existingSid": 103,
+      "hasExcelImg": false,
+      "basePriceTwd": 420,
+      "specs": [
+        "磁吸拼接卡帶系統",
+        "15000 口超長續航"
+      ],
+      "antiMismatch": "專用卡帶槽口",
+      "searchQueryForImg": "ZGAR 冰熊卡帶 15000口 主機 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/103_ZGAR%E5%86%B0%E7%86%8A%E6%8B%8B%E6%A3%84%E5%BC%8F%E9%9B%BB%E5%AD%90%E7%85%99/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615173981.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OTH-02",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "device",
+      "nameZhTW": "DODO 一代通用主機（500支大貨款）",
+      "warehouses": [
+        "倉11其他"
+      ],
+      "stockNote": "5 色各 100＝500 支超大現貨",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 420,
+      "specs": [
+        "一代通用磁吸接口",
+        "高 CP 入門備機"
+      ],
+      "antiMismatch": "一代槽口",
+      "searchQueryForImg": "DODO 一代通用 電子煙主機 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/439aa7520719c4ac6e311f15911f8110.jpg",
+      "local1024Path": "image-library/standardized_1024/OTH-02.jpg",
+      "harvestSourceUrl": "https://chht.com.tw/wp-content/uploads/2026/12/DODO-一代主機.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 145173,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "OTH-03",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "device",
+      "nameZhTW": "SWAG 皮革一代通用主機",
+      "warehouses": [
+        "倉7"
+      ],
+      "stockNote": "6 色皮革全現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 580,
+      "specs": [
+        "皮革工藝機身",
+        "一代通用"
+      ],
+      "antiMismatch": "一代槽口",
+      "searchQueryForImg": "SWAG 皮革 電子煙主機 一代通用 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/d32423c581ab93c3d34dab94343129e4.jpg",
+      "local1024Path": "image-library/standardized_1024/OTH-03.jpg",
+      "harvestSourceUrl": "https://jingdu-marinade.com.tw/wp-content/uploads/2026/11/swag主機.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 127417,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "OTH-04",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "device",
+      "nameZhTW": "I.G 一代通用主機",
+      "warehouses": [
+        "倉3",
+        "倉9"
+      ],
+      "stockNote": "6 色 85 支現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 480,
+      "specs": [
+        "一代通用",
+        "6 潮流色"
+      ],
+      "antiMismatch": "一代槽口",
+      "searchQueryForImg": "IG 一代通用 電子煙主機 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/32e6fb1aa387262d12aa351abc917ef2.jpg",
+      "local1024Path": "image-library/standardized_1024/OTH-04.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/12/I.G電子煙主機-I.G一代電子煙主機.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 123810,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "OTH-05",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "device",
+      "nameZhTW": "EVO 鬼滅之刃聯名一代主機",
+      "warehouses": [
+        "倉5"
+      ],
+      "stockNote": "7 款動漫色全現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 560,
+      "specs": [
+        "動漫聯名一代通用主機"
+      ],
+      "antiMismatch": "電子煙主機，非加熱菸彈 EVO",
+      "searchQueryForImg": "EVO 鬼滅之刃 電子煙主機 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/66da599b2b39f1c90c9d8ece268a3e9c.jpg",
+      "local1024Path": "image-library/standardized_1024/OTH-05.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/09/INF-無限-EVO-鬼滅之刃聯名款-電子煙主機.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 135030,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "OTH-06",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "device",
+      "nameZhTW": "NINGA 動漫聯名一代主機",
+      "warehouses": [
+        "倉5"
+      ],
+      "stockNote": "6 款動漫色現貨",
+      "existingSid": 24,
+      "hasExcelImg": false,
+      "basePriceTwd": 550,
+      "specs": [
+        "海賊王/火影/哆啦A夢/庫洛米一代機"
+      ],
+      "antiMismatch": "一代通用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/024_NINGA%E9%9B%BB%E5%AD%90%E7%85%99%E4%B8%BB%E6%A9%9F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614949194.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OTH-07",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "device",
+      "nameZhTW": "DIYA 叮啞一代主機",
+      "warehouses": [
+        "倉9"
+      ],
+      "stockNote": "寶寶白35/寶寶黑30/寶寶橙2 現貨",
+      "existingSid": 113,
+      "hasExcelImg": false,
+      "basePriceTwd": 380,
+      "specs": [
+        "一代入門主機"
+      ],
+      "antiMismatch": "一代通用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/113_DIYA%E5%85%A5%E9%96%80%E9%9B%BB%E5%AD%90%E7%85%99%E4%B8%BB%E6%A9%9F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615186128.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OTH-08",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "device",
+      "nameZhTW": "UP 一代通用主機",
+      "warehouses": [
+        "倉5"
+      ],
+      "stockNote": "4 色現貨（單獨出庫）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 450,
+      "specs": [
+        "一代通用"
+      ],
+      "antiMismatch": "倉5單獨出庫",
+      "searchQueryForImg": "UP 電子煙主機 一代通用 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/1564ba8a487042fa33d2be4de4eae2a3.jpg",
+      "local1024Path": "image-library/standardized_1024/OTH-08.jpg",
+      "harvestSourceUrl": "https://jingdu-marinade.com.tw/wp-content/uploads/2026/11/叮啞-DIYA-U.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 95202,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "OTH-09",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "pod",
+      "nameZhTW": "TNT 一代通用煙彈（19口味全齊）",
+      "warehouses": [
+        "倉11其他"
+      ],
+      "stockNote": "19 口味全現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 290,
+      "specs": [
+        "一代通用 3入",
+        "19 款人氣果茶味"
+      ],
+      "antiMismatch": "一代專用",
+      "searchQueryForImg": "TNT 一代煙彈 糖果 台灣 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/1357a7c4f916c7ebc6e2d5e509bf8c5a.jpg",
+      "local1024Path": "image-library/standardized_1024/OTH-09.jpg",
+      "harvestSourceUrl": "https://i0.wp.com/tntcndy.com/wp-content/uploads/2025/04/S__28213331_0.jpg?fit=750%2C750&ssl=1",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 93308,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "OTH-10",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "pod",
+      "nameZhTW": "TUTX 一代通用煙彈",
+      "warehouses": [
+        "倉2",
+        "倉9"
+      ],
+      "stockNote": "西瓜454/龍井306/菸草109/冰棍106 大貨",
+      "existingSid": 14,
+      "hasExcelImg": false,
+      "basePriceTwd": 300,
+      "specs": [
+        "一代通用 3入"
+      ],
+      "antiMismatch": "一代專用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/014_TUTX%E7%85%99%E5%BD%88/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614945689.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OTH-11",
+      "brandGroup": "MEHA/其他換彈",
+      "cat": "pod",
+      "nameZhTW": "廚師煙彈（買二送主機清倉活動組）",
+      "warehouses": [
+        "倉3"
+      ],
+      "stockNote": "9 口味＋4 色主機數百件清倉",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 320,
+      "specs": [
+        "買二送主機特惠清倉組"
+      ],
+      "antiMismatch": "專屬槽口，不與一代混插",
+      "searchQueryForImg": "廚師 電子煙 換彈 主機 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/ec87473a56bacbb93cf2ddfdf28a094e.jpg",
+      "local1024Path": "image-library/standardized_1024/OTH-11.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/12/一次性電子煙｜廚師佳釀-7000口拋棄式電子煙.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 139705,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "DSP-01",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "比亞 BIA 35000口超大口數拋棄式",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "8 口味全現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 620,
+      "specs": [
+        "標稱 35000 口",
+        "850mAh Type-C 可充",
+        "大小霧氣調節"
+      ],
+      "antiMismatch": "機身略重，限用 5V/1A 慢充",
+      "searchQueryForImg": "BIA 比亞 35000口 拋棄式電子煙 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/79c32d7f9500b84e8db5a5d49a4d4d95.jpg",
+      "local1024Path": "image-library/standardized_1024/DSP-01.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/08/韓國爆款_一次性電子煙｜Bia-35000口-產品圖片.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 178958,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "DSP-02",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "GEEK BAR Pulse X 25000口拋棄式",
+      "warehouses": [
+        "倉3"
+      ],
+      "stockNote": "8 口味全現貨",
+      "existingSid": 53,
+      "hasExcelImg": false,
+      "basePriceTwd": 680,
+      "specs": [
+        "標稱 25000 口",
+        "Dual Mesh 雙網芯＋曲面全屏"
+      ],
+      "antiMismatch": "限用 5V/1A",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/053_GEEK_BAR_Pulse_X_25000%E6%8B%8B%E6%A3%84%E5%BC%8F/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614957486.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "DSP-03",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "FASHION VAPE 16000口拋棄式",
+      "warehouses": [
+        "倉11其他"
+      ],
+      "stockNote": "20 口味全現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 460,
+      "specs": [
+        "標稱 16000 口",
+        "20 款茶果冰味"
+      ],
+      "antiMismatch": "一體成型不可注油",
+      "searchQueryForImg": "FASHION VAPE 16000 puffs disposable product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/6125ecff59a9013e4f45b70a59766b13.jpg",
+      "local1024Path": "image-library/standardized_1024/DSP-03.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/12/FASHION-VAPE-16000一次性拋棄式電子煙.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 43210,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "DSP-04",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "MO 魔盒 12000口拋棄式",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "19 口味全現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 410,
+      "specs": [
+        "標稱 12000 口 / 約 15mL",
+        "含麥香奶茶／冬瓜茶"
+      ],
+      "antiMismatch": "與東京魔盒小煙彈區分",
+      "searchQueryForImg": "MO魔盒 12000口 拋棄式 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/bf1796a60c11b5533e30138e74748db7.jpg",
+      "local1024Path": "image-library/standardized_1024/DSP-04.jpg",
+      "harvestSourceUrl": "https://tokyo-mohoo.com/wp-content/uploads/2025/11/東京魔盒煙彈.png",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 88599,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "DSP-05",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "鯊克 SALT SHAQ 7000口拋棄式",
+      "warehouses": [
+        "倉3"
+      ],
+      "stockNote": "11 口味數百支超大現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 360,
+      "specs": [
+        "標稱 7000 口",
+        "500mAh / 1.0Ω"
+      ],
+      "antiMismatch": "一體拋棄式，與鯊克 30mL 油區分",
+      "searchQueryForImg": "SALT SHAQ 鯊克 7000口 拋棄式 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/2f748db860475dd2ee87a266f207e4d8.jpg",
+      "local1024Path": "image-library/standardized_1024/DSP-05.jpg",
+      "harvestSourceUrl": "https://jingdu-marinade.com.tw/wp-content/uploads/2026/11/一次性電子煙｜SHAQ-7000口.webp",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 190337,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "DSP-06",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "爅嘶 MSO 7800口拋棄式",
+      "warehouses": [
+        "倉4",
+        "倉8"
+      ],
+      "stockNote": "倉8 16 口味全現貨",
+      "existingSid": 26,
+      "hasExcelImg": false,
+      "basePriceTwd": 330,
+      "specs": [
+        "標稱 7800 口"
+      ],
+      "antiMismatch": "一體拋棄",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/026_MSO_7800%E5%8F%A3%E6%8B%8B%E6%A3%84%E5%BC%8F%E9%9B%BB%E5%AD%90%E7%85%99/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614950147.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "DSP-07",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "MIST X 鴨嘴獸 6500口 ＆ CHILL 鴨嘴獸 8800口",
+      "warehouses": [
+        "倉6",
+        "倉7"
+      ],
+      "stockNote": "倉6 MIST X 14 味全貨＋倉7 CHILL 3 味現貨",
+      "existingSid": 69,
+      "hasExcelImg": false,
+      "basePriceTwd": 360,
+      "specs": [
+        "鴨嘴獸吸嘴人體工學",
+        "6500 / 8800 口"
+      ],
+      "antiMismatch": "一體拋棄",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_CDN_EXISTING",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/069_MIST_X_%E9%B4%A8%E5%98%B4%E7%8D%B86500%E5%8F%A3%E6%8B%8B%E6%A3%84%E5%BC%8F%E9%9B%BB%E5%AD%90%E7%85%99/01_main_recomposed.jpg",
+      "finalImageType": "existing_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/6b9cb3a6a4bdc82e/1586fcada8986e89642d6be9a5398144.jpg",
+      "urlLengthChars": 86,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "DSP-08",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "梟客 XIAOKE 7500口 ＆ 8500口拋棄式",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "7500口 11味＋8500口 7味現貨",
+      "existingSid": 49,
+      "hasExcelImg": false,
+      "basePriceTwd": 330,
+      "specs": [
+        "7500 / 8500 口雙版本"
+      ],
+      "antiMismatch": "一體拋棄",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/049_XIAOKE%E6%A2%9F%E5%AE%A27500%E5%8F%A3%E6%8B%8B%E6%A3%84%E5%BC%8F%E9%9B%BB%E5%AD%90%E7%85%99/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614956785.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "DSP-09",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "MEME 7000口 ＆ LIMI 7000口拋棄式",
+      "warehouses": [
+        "倉4",
+        "倉9"
+      ],
+      "stockNote": "倉9 MEME 13 味大貨＋倉4 LIMI 12 味大貨",
+      "existingSid": 82,
+      "hasExcelImg": false,
+      "basePriceTwd": 320,
+      "specs": [
+        "標稱 7000 口入門大貨"
+      ],
+      "antiMismatch": "一體拋棄",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/082_MEME_7000_Puffs_%E6%8B%8B%E6%A3%84%E5%BC%8F%E9%9B%BB%E5%AD%90%E7%85%99/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615148343.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "DSP-10",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "油侍 6000口拋棄式（日本都道府縣茶果味）",
+      "warehouses": [
+        "倉11其他"
+      ],
+      "stockNote": "9 口味現貨",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 340,
+      "specs": [
+        "標稱 6000 口 / 650mAh",
+        "日系限定風味"
+      ],
+      "antiMismatch": "短途輕量差旅款",
+      "searchQueryForImg": "日本油侍 6000口 拋棄式 電子煙 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/de07281b0b2c38064287d2f48137f320.jpg",
+      "local1024Path": "image-library/standardized_1024/DSP-10.jpg",
+      "harvestSourceUrl": "https://voopootw.com/wp-content/uploads/2026/12/油侍6000口.png",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 284856,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "DSP-11",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "風暴 5000口（買五送一）＆ INF 7500口 ＆ VAKA 奶茶杯 7500口",
+      "warehouses": [
+        "倉4",
+        "倉5",
+        "倉6"
+      ],
+      "stockNote": "倉5 風暴12味＋倉4 VAKA 4味＋倉6 INF 3味現貨",
+      "existingSid": 141,
+      "hasExcelImg": false,
+      "basePriceTwd": 290,
+      "specs": [
+        "5000–7500 口平價引流組合"
+      ],
+      "antiMismatch": "短途輕量款",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/140_INF%E7%84%A1%E9%99%907500%E5%8F%A3%E6%8B%8B%E6%A3%84%E5%BC%8F%E9%9B%BB%E5%AD%90%E7%85%99/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/fb7a24228e10ab8753376da61bcc6138.jpg",
+      "urlLengthChars": 86,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "DSP-12",
+      "brandGroup": "大口數拋棄式矩陣",
+      "cat": "disposable",
+      "nameZhTW": "喜貝 HEBAT 15000口 ＆ BANG 60000口 ＆ 叮啞 7500口",
+      "warehouses": [
+        "倉4",
+        "倉9"
+      ],
+      "stockNote": "倉9 喜貝86支＋倉4 少量現貨",
+      "existingSid": 61,
+      "hasExcelImg": false,
+      "basePriceTwd": 450,
+      "specs": [
+        "15000 / 60000 口升級續航"
+      ],
+      "antiMismatch": "BANG 60000 機身偏重",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/061_HEBAT%E5%96%9C%E8%B2%9D10000%E5%8F%A3%E6%8B%8B%E6%A3%84%E5%BC%8F%E9%9B%BB%E5%AD%90%E7%85%99/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614961894.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OIL-01",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "鯊克 SALT SHAQ 40mg ＆ 鯊蒂 40mg ＆ 彩鯊克 35mg",
+      "warehouses": [
+        "倉3",
+        "倉8",
+        "倉10"
+      ],
+      "stockNote": "三倉 35+ 口味超大量現貨（倉8鯊蒂可無縫平替限購鯊克）",
+      "existingSid": 73,
+      "hasExcelImg": false,
+      "basePriceTwd": 360,
+      "specs": [
+        "30mL / 35–40mg 丁鹽",
+        "50:50 黃金黏度",
+        "茶果涼感全面"
+      ],
+      "antiMismatch": "40mg 擊喉較強，建議 0.8–1.2Ω；倉10出貨10天優先走倉3/倉8",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/073_SALT_SHAQ_%E9%AF%8A%E5%85%8B%E7%85%99%E6%B2%B9/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615144327.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OIL-02",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "鹽博士一代 DR ＆ 二代 Hi Salt LBS 30mL",
+      "warehouses": [
+        "倉3",
+        "倉4",
+        "倉10"
+      ],
+      "stockNote": "倉3/倉10 15+ 口味大貨",
+      "existingSid": 54,
+      "hasExcelImg": false,
+      "basePriceTwd": 450,
+      "specs": [
+        "二代 LBS 技術 20mg 做出 35mg 擊喉",
+        "推冰綠茶/芭樂檸檬茶/絕對零度"
+      ],
+      "antiMismatch": "優先走倉3現貨",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/054_%E9%B9%BD%E5%8D%9A%E5%A3%AB%E4%BA%8C%E4%BB%A3%E7%B3%BB%E5%88%97%E7%85%99%E6%B2%B9/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614957203.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OIL-03",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "萃茶／翠茶 Teacream 全系（超涼／微涼／水果茶）",
+      "warehouses": [
+        "倉6",
+        "倉8",
+        "倉11油"
+      ],
+      "stockNote": "三倉 15+ 口味全現貨",
+      "existingSid": 62,
+      "hasExcelImg": true,
+      "basePriceTwd": 520,
+      "specs": [
+        "30mL 純茶與果茶",
+        "低甜減積碳、單倉多撐 40%"
+      ],
+      "antiMismatch": "建議 0.8–1.2Ω 表現茶韻",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/062_Teacream_%E8%90%83%E8%8C%B6%E7%85%99%E6%B2%B9/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615141117.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OIL-04",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "小茶山 30mL / 30mg 台灣純茶煙油",
+      "warehouses": [
+        "倉8",
+        "倉11油"
+      ],
+      "stockNote": "雙倉 8 款茶香全現貨（高山雲霧/日月潭紅茶/安溪鐵觀音等）",
+      "existingSid": 65,
+      "hasExcelImg": true,
+      "basePriceTwd": 460,
+      "specs": [
+        "30mL / 30mg",
+        "無糖清爽茶韻"
+      ],
+      "antiMismatch": "開放式小煙專用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/065_%E5%B0%8F%E8%8C%B6%E5%B1%B1%E7%85%99%E6%B2%B9_(Little_Tea_Mountain)/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615143234.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OIL-05",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "SANDI FANCHA 梵茶 30mL / 35mg 茶韻煙油",
+      "warehouses": [
+        "倉8",
+        "倉11油"
+      ],
+      "stockNote": "倉11 6 味現貨（銀針白茶/青吉普洱/白桃烏龍等）",
+      "existingSid": 133,
+      "hasExcelImg": true,
+      "basePriceTwd": 540,
+      "specs": [
+        "30mL / 35mg",
+        "銀針白茶高人氣茶油"
+      ],
+      "antiMismatch": "開放式小煙專用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_CDN_EXISTING",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/133_SANDI_FANCHA%E6%A2%B5%E8%8C%B6%E9%8A%80%E9%87%9D%E7%99%BD%E8%8C%B6%E6%B6%BC%E6%84%9F%E7%85%99%E6%B2%B9/01_main_recomposed.jpg",
+      "finalImageType": "existing_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/6b9cb3a6a4bdc82e/3ea0b8f79cfd5e2134612805c4ccf722.jpg",
+      "urlLengthChars": 86,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OIL-06",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "Five Pawns 五子棋 30mL 美國旗艦煙油",
+      "warehouses": [
+        "倉11油"
+      ],
+      "stockNote": "10 款經典名作全現貨！",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 680,
+      "specs": [
+        "30mL / 30mg",
+        "美國頂級木質菸草甜點特調（旋轉苦行僧/甜紅茶/奶奶檸檬蛋糕等）"
+      ],
+      "antiMismatch": "美油層次厚重，建議獨立空倉品鑑",
+      "searchQueryForImg": "Five Pawns 30ml salt nic e-liquid product photo",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/be7947a4cb6af48a0fe6b99018c96626.jpg",
+      "local1024Path": "image-library/standardized_1024/OIL-06.jpg",
+      "harvestSourceUrl": "https://vepaheaven.com/wp-content/uploads/2026/08/S__12288014_0.jpg",
+      "sourcePixelDim": "1280x1280",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 62789,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "OIL-07",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "SANDI MCLIN 米其林 30mL / 35mg 甜點菸草煙油",
+      "warehouses": [
+        "倉8",
+        "倉11油"
+      ],
+      "stockNote": "雙倉 8 口味全現貨（爆米花/謎團煙草/起司蛋糕/檸檬蛋塔）",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 580,
+      "specs": [
+        "30mL / 35–36mg",
+        "奶香甜點與菸草雙強"
+      ],
+      "antiMismatch": "奶香甜點較易積碳，建議 5–7 天檢視空倉",
+      "searchQueryForImg": "SANDI MCLIN 米其林 30ml 煙油 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/a2f8ed85496802a265472e138a1371b1.jpg",
+      "local1024Path": "image-library/standardized_1024/OIL-07.jpg",
+      "harvestSourceUrl": "https://kis5kai.com/wp-content/uploads/2026/05/米其林水果系列瓶裝油-1.jpg",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 161428,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "OIL-08",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "ROYALE PUFF 皇家 40mL 大容量煙油",
+      "warehouses": [
+        "倉6",
+        "倉11油"
+      ],
+      "stockNote": "雙倉 7 口味全現貨（胡椒博士/日落晚風/朗姆燻痕等）",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 520,
+      "specs": [
+        "40mL 超值大容量 / 30mg",
+        "7 款特調風味"
+      ],
+      "antiMismatch": "大容量請陰涼避光保存",
+      "searchQueryForImg": "ROYALE PUFF 皇家 40ml 煙油 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/a3bf060fdfed77be937a5613ecd47fbf.jpg",
+      "local1024Path": "image-library/standardized_1024/OIL-08.jpg",
+      "harvestSourceUrl": "https://voopootw.com/wp-content/uploads/2026/08/ROYALE-PUFF-皇家煙油.png",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 215245,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "OIL-09",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "INCA 星冰樂系列 30mL 煙油",
+      "warehouses": [
+        "倉6",
+        "倉11油"
+      ],
+      "stockNote": "雙倉現貨（巧克力/抹茶星冰樂）",
+      "existingSid": null,
+      "hasExcelImg": true,
+      "basePriceTwd": 520,
+      "specs": [
+        "30mL / 30–35mg",
+        "冰沙星冰樂飲品風味"
+      ],
+      "antiMismatch": "奶香冰沙調建議 0.8Ω",
+      "searchQueryForImg": "INCA 星冰樂 30ml 煙油 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/063f590e26533b0eb49e0be2000aecef.jpg",
+      "local1024Path": "image-library/standardized_1024/OIL-09.jpg",
+      "harvestSourceUrl": "https://vepaheaven.com/wp-content/uploads/2025/07/6509898b4fd374001a7f6730.jpeg",
+      "sourcePixelDim": "1182x1181",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 303869,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "OIL-10",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "TNT 35mg 經典純菸草系列 30mL",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "7 口味現貨（888葡萄萬寶路/428古香雪茄/857爆冰黑煙等）",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 460,
+      "specs": [
+        "30mL / 35mg",
+        "專攻不甜不涼／微甜還原菸草"
+      ],
+      "antiMismatch": "老菸槍專屬純菸草調，非甜果系",
+      "searchQueryForImg": "TNT 35mg 菸草 30ml 煙油 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/4009a9913823c773464bd52dd5d15073.jpg",
+      "local1024Path": "image-library/standardized_1024/OIL-10.jpg",
+      "harvestSourceUrl": "https://voopootw.com/wp-content/uploads/2026/12/TNT煙油.png",
+      "sourcePixelDim": "1024x1024",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 287118,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "OIL-11",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "Airscream 英國氣泡 313 數字系列 30mL",
+      "warehouses": [
+        "倉3",
+        "倉11油"
+      ],
+      "stockNote": "倉11 18 口味全現貨＋倉3多味現貨",
+      "existingSid": 139,
+      "hasExcelImg": true,
+      "basePriceTwd": 620,
+      "specs": [
+        "30mL 英國經典數字調油",
+        "2號雪茄威士忌／4號冰川葡萄／13號荔枝覆盆子等"
+      ],
+      "antiMismatch": "搭 AirsPops 1.0Ω 最佳",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/139_AIRSCREAM%E8%8B%B1%E5%9C%8B%E6%B0%A3%E6%B3%A1313%E7%B3%BB%E5%88%97%E7%85%99%E6%B2%B9/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615691768.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OIL-12",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "油侍 30mL / 30mg 日系風味煙油",
+      "warehouses": [
+        "倉11油"
+      ],
+      "stockNote": "12 口味全現貨（瀨戶田檸檬/青森青蘋果/秋田鐵觀音/北海道綠豆）",
+      "existingSid": 66,
+      "hasExcelImg": true,
+      "basePriceTwd": 490,
+      "specs": [
+        "30mL / 30mg",
+        "日系產地特選果茶調"
+      ],
+      "antiMismatch": "開放式專用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/066_%E6%97%A5%E6%9C%AC%E6%B2%B9%E4%BE%8D%E8%97%9D%E5%A6%93%E7%85%99%E6%B2%B9/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615143922.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OIL-13",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "比亞 BIA 30mL 煙油（35–50mg ＆ 0mg 無丁版）",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "30+ 口味全現貨（含 0mg 選項）",
+      "existingSid": 63,
+      "hasExcelImg": false,
+      "basePriceTwd": 360,
+      "specs": [
+        "30mL / 0mg・35mg・50mg",
+        "高涼果茶全系"
+      ],
+      "antiMismatch": "50mg 濃度極高，新手勿輕試",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/063_BIA_%E6%AF%94%E4%BA%9E%E7%85%99%E6%B2%B9/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615142170.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OIL-14",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "LH 馬油（LHVAPEMY 30mL 0mg／35mg）",
+      "warehouses": [
+        "倉3",
+        "倉8",
+        "倉11油"
+      ],
+      "stockNote": "三倉全口味數百瓶大貨",
+      "existingSid": 67,
+      "hasExcelImg": false,
+      "basePriceTwd": 430,
+      "specs": [
+        "30mL / 0mg・35mg",
+        "馬來經典果飲調"
+      ],
+      "antiMismatch": "開放式專用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/067_LH%E7%85%99%E6%B2%B9/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615144249.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OIL-15",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "Hot Head 暴脾氣 30mL 煙油",
+      "warehouses": [
+        "倉3",
+        "倉4",
+        "倉10"
+      ],
+      "stockNote": "倉3/倉10 15+ 口味大貨",
+      "existingSid": 76,
+      "hasExcelImg": false,
+      "basePriceTwd": 420,
+      "specs": [
+        "30mL 濃郁茶果菸草調"
+      ],
+      "antiMismatch": "優先走倉3現貨",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/076_Hot_Head%E6%9A%B4%E8%84%BE%E6%B0%A3%E7%85%99%E6%B2%B9/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615145858.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OIL-16",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "THE CHEF'S BREW 廚師 30mL 煙油",
+      "warehouses": [
+        "倉3"
+      ],
+      "stockNote": "20 口味大貨",
+      "existingSid": 18,
+      "hasExcelImg": false,
+      "basePriceTwd": 480,
+      "specs": [
+        "30mL / 20 款甜點果味菸草"
+      ],
+      "antiMismatch": "開放式專用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/018_THE_CHEF'S_BREW_%E5%BB%9A%E5%B8%AB%E7%85%99%E6%B2%B9/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614947579.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OIL-17",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "SPACEMAN 太空人 30mL / 35mg 煙油",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "22 口味全現貨",
+      "existingSid": 129,
+      "hasExcelImg": false,
+      "basePriceTwd": 450,
+      "specs": [
+        "30mL / 35mg",
+        "22 款水果茶飲菸草"
+      ],
+      "antiMismatch": "開放式專用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/129_SPACEMAN%E5%A4%AA%E7%A9%BA%E4%BA%BA%E7%85%99%E6%B2%B9/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615677588.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OIL-18",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "GENESIS 創世紀 30mL（0 / 30 / 50mg）",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "21 口味全現貨",
+      "existingSid": 136,
+      "hasExcelImg": false,
+      "basePriceTwd": 480,
+      "specs": [
+        "30mL 多濃度可選",
+        "能量飲／茶果系"
+      ],
+      "antiMismatch": "留意選擇濃度",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/136_GENESIS%E5%89%B5%E4%B8%96%E7%B4%80%E7%85%99%E6%B2%B9/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615684163.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OIL-19",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "SAMELE 冰釀 ＆ Pure Fruit 純粹果物 ＆ SUMMIT 薄荷",
+      "warehouses": [
+        "倉6"
+      ],
+      "stockNote": "合計 32 口味全現貨",
+      "existingSid": 56,
+      "hasExcelImg": false,
+      "basePriceTwd": 490,
+      "specs": [
+        "30mL 三大清涼果物薄荷系列"
+      ],
+      "antiMismatch": "開放式專用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/056_SAMELE_%E5%86%B0%E9%87%80%E7%85%99%E6%B2%B9_30ml%EF%BC%8F30mg/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796614958556.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OIL-20",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "Maple Leaf 楓葉 ＆ Airwaves 口香糖 ＆ Frozen X ＆ 日本結冰碳酸",
+      "warehouses": [
+        "倉8",
+        "倉11油"
+      ],
+      "stockNote": "20 口味全現貨",
+      "existingSid": 128,
+      "hasExcelImg": true,
+      "basePriceTwd": 520,
+      "specs": [
+        "30mL 經典楓葉VCT／綠箭口香糖／碳酸飲料"
+      ],
+      "antiMismatch": "開放式專用",
+      "searchQueryForImg": null,
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "https://yangguangtai02-droid.github.io/taiwan-project-images/03_recomposed_gallery/128_%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%A5%93%E8%91%89%E7%85%99%E6%B2%B9/01_main_recomposed.jpg",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/36e589c546477389/1796615676235.jpg",
+      "urlLengthChars": 67,
+      "local1024Path": null,
+      "harvestSourceUrl": null,
+      "pixelDim": "1024x1024"
+    },
+    {
+      "code": "OIL-21",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "0mg 調配涼感添加劑（冰角涼劑 30cc ／ 美國犀牛 30cc）",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "雙款現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 320,
+      "specs": [
+        "30cc / 0mg 無丁高濃縮涼劑",
+        "滴入 2–3 滴自由調控涼度"
+      ],
+      "antiMismatch": "嚴禁未稀釋純抽！",
+      "searchQueryForImg": "RTVP 冰角涼劑 30ml 0mg 添加劑 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/a6d7741994e9504b2fd2247ef9525b67.jpg",
+      "local1024Path": "image-library/standardized_1024/OIL-21.jpg",
+      "harvestSourceUrl": "https://vepaheaven.com/wp-content/uploads/2025/07/6500b3529a5b0a107cc42e04.jpeg",
+      "sourcePixelDim": "496x496",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 137609,
+      "urlLengthChars": 86
+    },
+    {
+      "code": "OIL-22",
+      "brandGroup": "精品煙油生態",
+      "cat": "oil",
+      "nameZhTW": "EEQ 系列 30cc / 35mg 純菸草煙油",
+      "warehouses": [
+        "倉8"
+      ],
+      "stockNote": "4 款純菸草全現貨",
+      "existingSid": null,
+      "hasExcelImg": false,
+      "basePriceTwd": 420,
+      "specs": [
+        "30cc / 35mg",
+        "黑乃/VCT/經典/雪茄"
+      ],
+      "antiMismatch": "純菸草系建議 1.0–1.2Ω",
+      "searchQueryForImg": "EEQ 30ml 35mg 菸草煙油 商品圖",
+      "imageStatus": "READY_FIRST_PARTY_CDN_VERIFIED",
+      "existingMainImage": "",
+      "finalImageType": "first_party_shoppaas_cdn",
+      "finalImageRef": "https://cdn.shoppaas.com/uploads/f4637d1cfa74c485/969ecde5e9343d7797ceb381ccec0a28.jpg",
+      "local1024Path": "image-library/standardized_1024/OIL-22.jpg",
+      "harvestSourceUrl": "https://smath.tw/wp-content/uploads/2026/02/EEQ煙草.jpg",
+      "sourcePixelDim": "2048x2048",
+      "pixelDim": "1024x1024",
+      "standardizedBytes": 130147,
+      "urlLengthChars": 86
+    }
+  ]
+}

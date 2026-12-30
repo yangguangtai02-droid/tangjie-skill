@@ -1,0 +1,85 @@
+{
+  "packageName": "taiwan-kt-shoppaas-v33",
+  "version": "3.3.20261230",
+  "standard": "KTskill V3.3 (Google 2025-2026 Core / AI Mode / Anti-Swap-Test / Shopsiget Bento)",
+  "generatedAt": "2026-12-30T04:08:23.643Z",
+  "stats": {
+    "totalFiles": 258,
+    "totalMB": 59.11,
+    "maxSingleFile": "v33-five-stores\\pdp\\store_04_cp92_pdp.json",
+    "maxSingleFileMB": 2.76,
+    "github100MbLimitCompliant": true,
+    "hardcodedLocalPathsRemaining": 0
+  },
+  "stores": [
+    {
+      "id": "store_01_hb21",
+      "ns": "hb21",
+      "brand": "霧域加熱所",
+      "focus": "加熱菸二回機與預算對比",
+      "skus": 130,
+      "categories": 9,
+      "priceDeltaTwd": -15,
+      "widget": "hnb_budget",
+      "layout": "editorial_grid",
+      "referenceDomain": "https://pelx.shoppaas.com"
+    },
+    {
+      "id": "store_02_rf48",
+      "ns": "rf48",
+      "brand": "芯研注油倉",
+      "focus": "開放式注油主機與阻值瓦數",
+      "skus": 131,
+      "categories": 8,
+      "priceDeltaTwd": -10,
+      "widget": "ohm",
+      "layout": "editorial_grid_rev",
+      "referenceDomain": "https://dotarguspod.shoppaas.com"
+    },
+    {
+      "id": "store_03_te73",
+      "ns": "te73",
+      "brand": "茶韻霧化誌",
+      "focus": "30mL 丁鹽與台灣無糖茶韻",
+      "skus": 126,
+      "categories": 8,
+      "priceDeltaTwd": 5,
+      "widget": "tea",
+      "layout": "split_magazine",
+      "referenceDomain": "https://shaqteaoil.shoppaas.com"
+    },
+    {
+      "id": "store_04_cp92",
+      "ns": "cp92",
+      "brand": "潮彈通配站",
+      "focus": "一代/五代/六代換彈相容通配",
+      "skus": 133,
+      "categories": 8,
+      "priceDeltaTwd": 10,
+      "widget": "compat",
+      "layout": "bento_matrix",
+      "referenceDomain": "https://ilialanapod.shoppaas.com"
+    },
+    {
+      "id": "store_05_pf64",
+      "ns": "pf64",
+      "brand": "續航行旅社",
+      "focus": "大口數調壓拋棄式高鐵差旅",
+      "skus": 127,
+      "categories": 8,
+      "priceDeltaTwd": 15,
+      "widget": "puff",
+      "layout": "split_magazine_dark",
+      "referenceDomain": "https://geekbarbox.shoppaas.com"
+    }
+  ],
+  "verifiedGates": {
+    "gate1IntraSiteDup": "PASS (sameCatAvg 23.84%-25.36% < 35%, crossCatAvg 12.63%-13.93% < 20%, skeletons 35-40 >= 4)",
+    "gate2CrossStoreDup": "PASS (PDP max 18.37% < 25%, Blog max 4.43% < 5%)",
+    "gate3ContentSeoGeo": "PASS (647/647 PDPs = 100/100, 5/5 Pillar Blogs = 100/100, 41/41 Category Hubs = 100/100)",
+    "gate4PreDeployStrictV33": "PASS (140/140 showcase zero-overlap, 41/41 category cover zero-overlap, footers 32.1-33.5 KB < 38 KB, 0 legacy FP)",
+    "gate5LiveAudit": "PASS (5/5 HTTP 200, 0 legacy junk, 0 dead sections, clean English category slugs)",
+    "gate6TwnicDoH": "PASS (5/5 TWNIC RFC-8484 DoH 0% blocking)",
+    "gate7DualViewportVisual": "PASS (Desktop 1440x900 & Mobile 390x844, 0 broken images, max distortion <= 1.05, 0 horizontal overflow, LINE FAB zero footer overlap)"
+  }
+}

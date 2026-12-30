@@ -1,0 +1,24 @@
+{
+  "name": "taiwan-kt-shoppaas-v33",
+  "version": "3.3.20261230",
+  "private": true,
+  "description": "台灣 Shoppaas 五站全閉環建站包（KTskill V3.3 標準 × 152 款台庫主檔 × 647 篇異構 PDP × 41 篇分類中樞 × 5 篇旗艦支柱文 × Shopsiget Bento 主題 × Gate 1-7 自動驗收）",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "preview": "node scripts/serve_v33_previews.cjs",
+    "customize": "node scripts/customize_store_links.mjs",
+    "build:plan": "node scripts/rebuild_five_store_plan_130.mjs",
+    "build:pdps": "node scripts/generate_v33_500_pdps.mjs",
+    "build:blogs": "node scripts/generate_v33_blogs_and_cats.mjs",
+    "build:themes": "node scripts/generate_v33_shopsiget_themes.mjs",
+    "build:csv": "node scripts/export_v33_shopify_csv.mjs",
+    "build:packs": "node scripts/prepare_all5_deploy_packs.mjs",
+    "build:previews": "node scripts/build_previews_all5.cjs",
+    "gate1": "node ktskill/scripts/check_cross_store_dup.mjs --mode intra-pdp v33-five-stores/pdp/store_01_hb21_pdp.json v33-five-stores/pdp/store_02_rf48_pdp.json v33-five-stores/pdp/store_03_te73_pdp.json v33-five-stores/pdp/store_04_cp92_pdp.json v33-five-stores/pdp/store_05_pf64_pdp.json",
+    "gate2": "node ktskill/scripts/check_cross_store_dup.mjs --mode pdp --max-pct 25 v33-five-stores/pdp/store_01_hb21_pdp.json v33-five-stores/pdp/store_02_rf48_pdp.json v33-five-stores/pdp/store_03_te73_pdp.json v33-five-stores/pdp/store_04_cp92_pdp.json v33-five-stores/pdp/store_05_pf64_pdp.json",
+    "gate4": "node ktskill/scripts/pre_deploy_gate.mjs --themes-dir v33-five-stores/themes --strict-v33",
+    "gate6": "node ktskill/scripts/check_twnic_doh.mjs pelx.shoppaas.com dotarguspod.shoppaas.com shaqteaoil.shoppaas.com ilialanapod.shoppaas.com geekbarbox.shoppaas.com"
+  }
+}

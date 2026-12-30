@@ -1,0 +1,57 @@
+{
+  "planVersion": "KTskill V3.3 Warehouse-Synced Expansion Blueprint",
+  "createdAt": "2026-12-28",
+  "objective": "以 12 倉實際有現貨之純電子煙品項為核心，補齊現有 145 主庫缺口、剔除無倉位斷貨舊品，為下一步 V3.3 獨立站建置打造『零虛標、零斷貨、6 大品類完整』的 160–180 品新主庫。",
+  "recommendedMasterDbStrategy": {
+    "optionA_recommended": "建立『100% 實庫背書版 Master DB v3.3（約 145–160 品）』＝ 保留現有 145 主庫中 92 款有現貨核心品（含 SP2S 有貨款＋全套現貨圖庫） ＋ 優先補入 36 款 P0 倉庫現貨高毛利新品（補齊 Dotmod、Uwell G4/Explorer、Aspire Fluffi/Minican 4、GeekVape PEAK、VOOPOO VMATE E、RELX E2/Prime、KIS5 五代主機、SPUMY Relpod、比亞 35000口、FASHION VAPE 16000口、MO 魔盒 12000口、鯊克 7000口、Five Pawns 五子棋、ROYALE PUFF 40ml、MCLIN 米其林、TNT 菸草、鯊蒂、東京魔盒油、小蠻牛/Uwell/VOOPOO/Dotmod/斯萊克全系空倉） ＋ 17 款 P1 特色品。",
+    "sp2sCoreAdjustmentWarning": "現有 145 主庫的 19 款 SP2S 中，SP2S MAX 主機/專彈、Alpha、天王星、SP2S 煙油、5000口、GEM 9000口在本次 12 倉表中無庫存；若以本表為唯一出貨源，建站前需先確認 SP2S 缺貨款是否由外部備援倉發貨，或調整 SP2S 必保核心為倉庫實際有貨的 10–12 款（一代彈、英文版彈、一代/鈦/國際版/Pro/聖誕主機、7000口、12000口、一代空倉）。"
+  },
+  "fiveStoreV33AllocationPlan": [
+    {
+      "storeSlot": "A（精品開放注油＋美油旗艦站）",
+      "vertical": "e_liquid_and_refill",
+      "layout": "editorial_grid",
+      "funnelLayer": "L1_budget_and_cost",
+      "interactiveWidget": "ohm",
+      "heroNewProducts": ["Dotmod DotPod Max Lite", "Dotmod DotPod Plus", "Dotmod DotPod GO", "VOOPOO VMATE E", "Five Pawns 五子棋 30ml", "SANDI MCLIN 米其林", "OXVA/Dotmod/VMATE 全系空倉"]
+    },
+    {
+      "storeSlot": "B（超大口數拋棄式＋差旅續航站）",
+      "vertical": "high_puff_disposable",
+      "layout": "split_magazine",
+      "funnelLayer": "L6_travel_and_local_scenarios",
+      "interactiveWidget": "puff",
+      "heroNewProducts": ["比亞 BIA 35000口", "FASHION VAPE 16000口", "MO 魔盒 12000口", "鯊克 7000口", "東京魔盒拋棄式", "油侍 6000口", "冰熊 ZGAR 卡帶 15000口套裝"]
+    },
+    {
+      "storeSlot": "C（換彈主機＋跨代通配專精站）",
+      "vertical": "pod_compat_and_device",
+      "layout": "bento_matrix",
+      "funnelLayer": "L3_hardware_and_compatibility",
+      "interactiveWidget": "compat",
+      "heroNewProducts": ["KIS5 鎧斯五代主機", "RELX E2 二段調壓主機", "RELX PRIME 開放主機", "SPUMY Relpod 主機＋四五六代彈", "TNT 一代彈", "DODO/SWAG/I.G/EVO鬼滅 一代主機"]
+    },
+    {
+      "storeSlot": "D（茶香風味＋盲測品鑑選物站）",
+      "vertical": "tea_and_flavor_tasting",
+      "layout": "editorial_grid",
+      "funnelLayer": "L2_flavor_and_cooling",
+      "interactiveWidget": "tea",
+      "heroNewProducts": ["ROYALE PUFF 皇家 40ml", "INCA 星冰樂 30ml", "TNT 35mg 純菸草油", "鯊蒂 40mg", "東京魔盒 30ml 煙油", "0mg 冰角／犀牛涼感添加劑", "Uwell Caliburn Explorer 雙倉混抽機"]
+    },
+    {
+      "storeSlot": "E（霧化芯工藝＋高 CP 耗材站）",
+      "vertical": "coil_and_budget_lab",
+      "layout": "split_magazine",
+      "funnelLayer": "L5_flagship_comparisons",
+      "interactiveWidget": "ohm",
+      "heroNewProducts": ["Uwell Caliburn G4", "Aspire Fluffi 酪梨寶寶 1500mAh", "Aspire Minican 4", "GeekVape PEAK 20W", "TOKYO 東京帝刻開放主機", "小蠻牛通配主機(OAX2/itpod)＋ARMOR/袋裝副廠空倉", "斯萊克二三代空倉"]
+    }
+  ],
+  "nextStepPreBuildChecklist": [
+    "1. 確認發貨倉規則：確認無倉位之舊庫 45 款是否全面剔除，以及倉10（出貨10天）與倉5（UP單獨出庫）是否納入網站販售。",
+    "2. 補齊新品圖片資產：針對本次選入之 P0（32 款）與 P1（17 款）新電子煙，從 Excel 內嵌實拍圖（倉11主機／倉11油／倉11其他／倉8 已內含多張實拍圖！）或高畫質 1024×1024 原圖庫補齊主圖，上傳至第一方 CDN 並確保全部 URL <= 203 字元防 MySQL 1406。",
+    "3. 確認定價基準：核對每個 P0/P1 新品的批發成本與目標毛利，填入基準價後交由 KTskill V3.3 select_100_and_price.mjs 執行跨站 ±5/10/15 微調（0% 同價撞車）。",
+    "4. 依 V3.3 標準批量生成 6 品類異構 SSR PDP（Gate 1 同品類 <35% / 跨品類 <20% / 骨架 >=4、Gate 3 >=90分）與 8 大架構部落格，進入下一步建站。"
+  ]
+}
