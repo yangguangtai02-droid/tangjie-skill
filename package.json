@@ -16,6 +16,7 @@
     "build:csv": "node scripts/export_v33_shopify_csv.mjs",
     "build:packs": "node scripts/prepare_all5_deploy_packs.mjs",
     "build:previews": "node scripts/build_previews_all5.cjs",
+    "unpack:pdps": "node scripts/extract_all_647_pdp_html.mjs",
     "gate1": "node ktskill/scripts/check_cross_store_dup.mjs --mode intra-pdp v33-five-stores/pdp/store_01_hb21_pdp.json v33-five-stores/pdp/store_02_rf48_pdp.json v33-five-stores/pdp/store_03_te73_pdp.json v33-five-stores/pdp/store_04_cp92_pdp.json v33-five-stores/pdp/store_05_pf64_pdp.json",
     "gate2": "node ktskill/scripts/check_cross_store_dup.mjs --mode pdp --max-pct 25 v33-five-stores/pdp/store_01_hb21_pdp.json v33-five-stores/pdp/store_02_rf48_pdp.json v33-five-stores/pdp/store_03_te73_pdp.json v33-five-stores/pdp/store_04_cp92_pdp.json v33-five-stores/pdp/store_05_pf64_pdp.json",
     "gate4": "node ktskill/scripts/pre_deploy_gate.mjs --themes-dir v33-five-stores/themes --strict-v33",

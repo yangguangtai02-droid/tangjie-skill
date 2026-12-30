@@ -1,11 +1,11 @@
 {
   "packageName": "taiwan-kt-shoppaas-v33",
-  "version": "3.3.20261230",
+  "version": "3.3.1.20261230",
   "standard": "KTskill V3.3 (Google 2025-2026 Core / AI Mode / Anti-Swap-Test / Shopsiget Bento)",
-  "generatedAt": "2026-12-30T04:08:23.643Z",
+  "generatedAt": "2026-12-30T05:21:36.027Z",
   "stats": {
-    "totalFiles": 258,
-    "totalMB": 59.11,
+    "totalFiles": 426,
+    "totalMB": 76.7,
     "maxSingleFile": "v33-five-stores\\pdp\\store_04_cp92_pdp.json",
     "maxSingleFileMB": 2.76,
     "github100MbLimitCompliant": true,
@@ -81,5 +81,14 @@
     "gate5LiveAudit": "PASS (5/5 HTTP 200, 0 legacy junk, 0 dead sections, clean English category slugs)",
     "gate6TwnicDoH": "PASS (5/5 TWNIC RFC-8484 DoH 0% blocking)",
     "gate7DualViewportVisual": "PASS (Desktop 1440x900 & Mobile 390x844, 0 broken images, max distortion <= 1.05, 0 horizontal overflow, LINE FAB zero footer overlap)"
+  },
+  "assetsCoverage": {
+    "productImagesLocal": "152 / 152 (image-library/all_152_products/ + IMAGE_CATALOG.md)",
+    "brandSvgLogos": "10 / 10 (image-library/brand_logos_svg/)",
+    "pdpSeoGeoContent": "647 / 647 (v33-five-stores/pdp/*.json + shopify_csv + xlsx + unpack:pdps script)",
+    "categoryHubsSeoGeo": "41 / 41 (v33-five-stores/categories/)",
+    "pillarBlogsSeoGeo": "5 / 5 (v33-five-stores/blogs/)",
+    "v33CompleteManual": "12 / 12 Chapters (docs/V33_SEO_GEO_MANUAL.md)",
+    "seoGeoCompleteMap": "docs/SEO_GEO_COMPLETE_MAP.md"
   }
 }

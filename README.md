@@ -2,7 +2,7 @@
 
 > **零外部依賴（無需 `npm install`）｜開箱即用｜全套通過 Gate 1–7 實戰驗收**
 >
-> 本倉儲整合 **KTskill V3.3 台灣獨立站高規格內容與全站驗收終極標準**、**152 款台灣實庫主檔（131 款電子煙 ＋ 21 款加熱菸）**、**五站差異化輪推架構（126–133 款／站，0% 同價撞車）**，以及可直接導入 Shoppaas 後台（支援免費版 200 品額度）的 **647 篇 100/100 異構深度商品頁、41 篇分類選購中樞、5 篇旗艦支柱評測文、5 套 Shopsiget 高對比 Bento 主題（含 41/41 真實實拍分類封面與 4 處官方 LINE 跳轉按鈕）**。
+> 本倉儲收錄全部台灣建站核心資料——包含 **完整 12 章高規格內容與驗收標準手冊（[V33_SEO_GEO_MANUAL.md](./docs/V33_SEO_GEO_MANUAL.md)）**、**全部 152/152 款商品高清實拍圖庫（[IMAGE_CATALOG.md](./image-library/IMAGE_CATALOG.md)）與 10 張原創品牌向量 SVG Logo**、**全部 SEO/GEO 內容總索引（[SEO_GEO_COMPLETE_MAP.md](./docs/SEO_GEO_COMPLETE_MAP.md)）**、**KTskill V3.3 技能包**、**152 款台灣實庫主檔（131 款電子煙 ＋ 21 款加熱菸）**、**五站差異化輪推架構（126–133 款／站，0% 同價撞車）**，以及可直接導入 Shoppaas 後台的 **647 篇 100/100 異構深度商品頁、41 篇分類選購中樞、5 篇旗艦支柱評測文、5 套 Shopsiget 高對比 Bento 主題（含 41/41 真實實拍分類封面與 4 處官方 LINE 跳轉按鈕）**。
 
 ---
 
@@ -27,6 +27,8 @@ taiwan-kt-shoppaas-v33/
 ├── README.md                              # 本說明文件
 ├── package.json                           # 一鍵 npm 指令（無需安裝任何第三方套件）
 ├── docs/
+│   ├── V33_SEO_GEO_MANUAL.md              # ★ 台灣獨立站高規格 SEO/GEO 與全站驗收完整 12 章手冊
+│   ├── SEO_GEO_COMPLETE_MAP.md            # ★ 全部圖片、647 PDP、41 分類、5 支柱文與 JSON-LD 總索引
 │   ├── DEPLOYMENT_GUIDE.md                # Shoppaas 免費版/付費版完整上線操作手冊
 │   ├── 2026-12-28_google-algo-adaptation-report.md  # Google 2025–2026 演算法實時追蹤報告
 │   └── RELEASE_MANIFEST.json              # 全包檔案清點與 Gate 1–7 實測得分清冊
@@ -38,6 +40,7 @@ taiwan-kt-shoppaas-v33/
 ├── catalog-planning/                      # 152 款台灣實庫主檔 ＋ 五站差異化輪推規劃 JSON
 ├── scripts/                               # 100% 便攜化腳本（Windows/macOS/Linux 皆可直接跑）
 │   ├── customize_store_links.mjs          # ★ 一鍵替換自己的 LINE 連結與 5 站網域
+│   ├── extract_all_647_pdp_html.mjs       # ★ 一鍵解包全部 647 篇獨立 SEO/GEO PDP HTML ＋ Meta CSV
 │   ├── serve_v33_previews.cjs             # ★ 啟動本機即時預覽伺服器 (http://localhost:8765)
 │   ├── generate_v33_500_pdps.mjs          # 生成 647 篇 100/100 異構 PDP（6 品類骨架 + 5 路拉丁方）
 │   ├── generate_v33_blogs_and_cats.mjs    # 生成 5 篇支柱文 ＋ 41 篇分類中樞
@@ -51,14 +54,18 @@ taiwan-kt-shoppaas-v33/
 │   ├── xlsx/                              # 20 份已補丁 Shoppaas 官方 33 欄 Excel
 │   ├── blogs/                             # 5 篇 100/100 支柱評測文 HTML
 │   ├── categories/                        # 41 篇 100/100 分類選購中樞 HTML
-│   ├── pdp/                               # 647 篇異構商品頁 JSON ＋ 檢核報告
+│   ├── pdp/                               # 647 篇異構商品頁 JSON ＋ 5 篇獨立 HTML 範例
 │   ├── deploy_packs/                      # 全 5 站對稱部署清冊（含 SKU -> 分類 ID 對應表）
 │   ├── favicons/                          # 5 套獨立品牌 Favicon PNG
 │   ├── previews/                          # 全 5 站獨立靜態預覽頁 HTML
 │   ├── category_covers_41.json            # 41/41 互不重複第一方 CDN 分類封面清單
 │   └── all_5_stores_gate5_final_report.json
 └── image-library/
-    ├── standardized_1024/                 # 83 張標準化 1024×1024 高清實拍圖
+    ├── IMAGE_CATALOG.md                   # ★ 全部 152 款商品實拍圖文總覽表（GitHub 直接看圖）
+    ├── all_152_images_index.json          # 152/152 本地檔與第一方 CDN 網址完整對照 JSON
+    ├── all_152_products/                  # ★ 全部 152/152 款商品高清實拍圖完整備份
+    ├── brand_logos_svg/                   # 5 站 × 淺深色共 10 張原創品牌向量 SVG Logo
+    ├── standardized_1024/                 # 83 張標準化 1024×1024 精修圖
     └── contact_sheets/                    # 5 張視覺品控總覽拼圖
 ```
 
